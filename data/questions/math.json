@@ -1,0 +1,5655 @@
+[
+ {
+  "id": "math-001",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel est le résultat de 3/4 + 5/6 ?",
+  "choix": [
+   "4/3",
+   "19/12",
+   "15/24",
+   "8/10"
+  ],
+  "reponse": 1,
+  "explication": "Au dénominateur 12 : 9/12 + 10/12 = 19/12.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-002",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Calculer 2/3 × 9/4.",
+  "choix": [
+   "8/27",
+   "11/7",
+   "2/3",
+   "3/2"
+  ],
+  "reponse": 3,
+  "explication": "2 × 9 = 18 et 3 × 4 = 12, soit 18/12 = 3/2.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-003",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Un article coûte 12 000 FCFA. Son prix baisse de 15 %. Quel est le nouveau prix ?",
+  "choix": [
+   "10 200 FCFA",
+   "1 800 FCFA",
+   "11 850 FCFA",
+   "13 800 FCFA"
+  ],
+  "reponse": 0,
+  "explication": "La remise vaut 12 000 × 0,15 = 1 800. Le prix devient 10 200 FCFA.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-004",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Un prix augmente de 20 % puis baisse de 20 %. Quelle est la variation globale ?",
+  "choix": [
+   "Baisse de 4 %",
+   "Aucune variation",
+   "Baisse de 2 %",
+   "Hausse de 4 %"
+  ],
+  "reponse": 0,
+  "explication": "Coefficient global : 1,20 × 0,80 = 0,96, soit une baisse de 4 %.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-005",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Si 5 cahiers coûtent 1 750 FCFA, combien coûtent 8 cahiers ?",
+  "choix": [
+   "2 800 FCFA",
+   "3 150 FCFA",
+   "2 750 FCFA",
+   "2 450 FCFA"
+  ],
+  "reponse": 0,
+  "explication": "Un cahier coûte 350 FCFA, donc 8 coûtent 2 800 FCFA.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-006",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "6 ouvriers font un travail en 10 jours. Au même rythme, combien de jours faut-il à 15 ouvriers ?",
+  "choix": [
+   "6",
+   "25",
+   "5",
+   "4"
+  ],
+  "reponse": 3,
+  "explication": "Le travail représente 60 journées d'ouvrier : 60 ÷ 15 = 4 jours.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-007",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Résoudre : 3x - 7 = 20.",
+  "choix": [
+   "x = 8",
+   "x = 9",
+   "x = 27",
+   "x = 13/3"
+  ],
+  "reponse": 1,
+  "explication": "3x = 27, donc x = 9.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-008",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Résoudre : 5(x - 2) = 2x + 11.",
+  "choix": [
+   "x = 21",
+   "x = 3",
+   "x = 7",
+   "x = 13/3"
+  ],
+  "reponse": 2,
+  "explication": "5x - 10 = 2x + 11, donc 3x = 21 et x = 7.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-009",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "La solution du système x + y = 14 et x - y = 4 est :",
+  "choix": [
+   "x = 10 et y = 4",
+   "x = 8 et y = 6",
+   "x = 9 et y = 5",
+   "x = 5 et y = 9"
+  ],
+  "reponse": 2,
+  "explication": "En additionnant : 2x = 18, donc x = 9, puis y = 5.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-010",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Développer (x - 3)(x + 3).",
+  "choix": [
+   "x² - 9",
+   "x² - 6",
+   "x² + 9",
+   "x² - 6x + 9"
+  ],
+  "reponse": 0,
+  "explication": "Identité remarquable (a - b)(a + b) = a² - b².",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-011",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Développer (2x + 1)².",
+  "choix": [
+   "2x² + 4x + 1",
+   "4x² + 4x + 1",
+   "4x² + 1",
+   "4x² + 2x + 1"
+  ],
+  "reponse": 1,
+  "explication": "(a + b)² = a² + 2ab + b².",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-012",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Factoriser x² - 10x + 25.",
+  "choix": [
+   "(x + 5)²",
+   "(x - 5)²",
+   "(x - 5)(x + 5)",
+   "(x - 25)(x + 1)"
+  ],
+  "reponse": 1,
+  "explication": "C'est le carré d'une différence : x² - 2 × 5x + 5².",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-013",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Un triangle rectangle a des côtés de l'angle droit de 6 cm et 8 cm. Combien mesure l'hypoténuse ?",
+  "choix": [
+   "7 cm",
+   "14 cm",
+   "12 cm",
+   "10 cm"
+  ],
+  "reponse": 3,
+  "explication": "Pythagore : 36 + 64 = 100, et la racine de 100 est 10.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-014",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Dans un triangle rectangle, l'hypoténuse mesure 13 cm et un côté 5 cm. Combien mesure le troisième côté ?",
+  "choix": [
+   "8 cm",
+   "14 cm",
+   "12 cm",
+   "18 cm"
+  ],
+  "reponse": 2,
+  "explication": "13² - 5² = 169 - 25 = 144, soit 12².",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-015",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Dans un triangle, deux angles mesurent 47° et 68°. Combien mesure le troisième ?",
+  "choix": [
+   "65°",
+   "55°",
+   "115°",
+   "75°"
+  ],
+  "reponse": 0,
+  "explication": "La somme des angles vaut 180° : 180 - 47 - 68 = 65.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-016",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Un terrain rectangulaire mesure 40 m sur 25 m. Quelle est son aire ?",
+  "choix": [
+   "650 m²",
+   "10 000 m²",
+   "130 m²",
+   "1 000 m²"
+  ],
+  "reponse": 3,
+  "explication": "Aire = longueur × largeur = 40 × 25.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-017",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quelle est l'aire d'un disque de rayon 7 cm ? (prendre π = 22/7)",
+  "choix": [
+   "49 cm²",
+   "616 cm²",
+   "154 cm²",
+   "44 cm²"
+  ],
+  "reponse": 2,
+  "explication": "Aire = π × r² = 22/7 × 49 = 154.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-018",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel est le volume d'un cube de 5 cm d'arête ?",
+  "choix": [
+   "150 cm³",
+   "75 cm³",
+   "25 cm³",
+   "125 cm³"
+  ],
+  "reponse": 3,
+  "explication": "Volume = arête³ = 5 × 5 × 5.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-019",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Un cylindre a un rayon de 3 m et une hauteur de 10 m. Quel est son volume ?",
+  "choix": [
+   "90π m³",
+   "60π m³",
+   "900π m³",
+   "30π m³"
+  ],
+  "reponse": 0,
+  "explication": "V = π × r² × h = π × 9 × 10.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-020",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel est le PGCD de 84 et 126 ?",
+  "choix": [
+   "42",
+   "14",
+   "252",
+   "21"
+  ],
+  "reponse": 0,
+  "explication": "84 = 2² × 3 × 7 et 126 = 2 × 3² × 7. Le PGCD est 2 × 3 × 7.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-021",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel est le PPCM de 12 et 18 ?",
+  "choix": [
+   "216",
+   "6",
+   "36",
+   "72"
+  ],
+  "reponse": 2,
+  "explication": "12 = 2² × 3 et 18 = 2 × 3². Le PPCM est 2² × 3².",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-022",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Calculer 2^5 × 2^3.",
+  "choix": [
+   "32768",
+   "64",
+   "128",
+   "256"
+  ],
+  "reponse": 3,
+  "explication": "On ajoute les exposants : 2^8 = 256.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-023",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Simplifier √72.",
+  "choix": [
+   "2√6",
+   "36√2",
+   "6√2",
+   "8√3"
+  ],
+  "reponse": 2,
+  "explication": "72 = 36 × 2, donc √72 = 6√2.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-024",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Les notes d'un élève sont 8, 12, 15, 9 et 16. Quelle est sa moyenne ?",
+  "choix": [
+   "11",
+   "15",
+   "12",
+   "12,5"
+  ],
+  "reponse": 2,
+  "explication": "La somme vaut 60 et 60 ÷ 5 = 12.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-025",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quelle est la médiane de la série 3, 9, 4, 12, 7, 5 ?",
+  "choix": [
+   "6",
+   "5",
+   "8",
+   "7"
+  ],
+  "reponse": 0,
+  "explication": "Série ordonnée : 3, 4, 5, 7, 9, 12. La médiane est (5 + 7)/2 = 6.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-026",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Une voiture roule à 80 km/h pendant 2 h 30 min. Quelle distance parcourt-elle ?",
+  "choix": [
+   "240 km",
+   "200 km",
+   "160 km",
+   "184 km"
+  ],
+  "reponse": 1,
+  "explication": "2 h 30 = 2,5 h et 80 × 2,5 = 200 km.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-027",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Un car parcourt 150 km en 1 h 40 min. Quelle est sa vitesse moyenne ?",
+  "choix": [
+   "107 km/h",
+   "90 km/h",
+   "75 km/h",
+   "100 km/h"
+  ],
+  "reponse": 1,
+  "explication": "1 h 40 = 5/3 h, donc 150 ÷ 5/3 = 90 km/h.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-028",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "On place 200 000 FCFA à intérêt simple au taux annuel de 6 % pendant 9 mois. Quel est l'intérêt ?",
+  "choix": [
+   "108 000 FCFA",
+   "1 200 FCFA",
+   "12 000 FCFA",
+   "9 000 FCFA"
+  ],
+  "reponse": 3,
+  "explication": "I = 200 000 × 0,06 × 9/12 = 9 000 FCFA.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-029",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Soit f(x) = 2x - 5. Quel nombre a pour image 11 ?",
+  "choix": [
+   "6",
+   "8",
+   "3",
+   "17"
+  ],
+  "reponse": 1,
+  "explication": "On résout 2x - 5 = 11, soit x = 8.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-030",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel est le coefficient directeur de la droite passant par A(1 ; 2) et B(4 ; 11) ?",
+  "choix": [
+   "9",
+   "1/3",
+   "13/5",
+   "3"
+  ],
+  "reponse": 3,
+  "explication": "(11 - 2) ÷ (4 - 1) = 3.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-031",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "On lance un dé équilibré à six faces. Quelle est la probabilité d'obtenir un nombre pair ?",
+  "choix": [
+   "1/6",
+   "1/2",
+   "2/3",
+   "1/3"
+  ],
+  "reponse": 1,
+  "explication": "Trois faces paires sur six : 3/6 = 1/2.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-032",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Un sac contient 4 boules rouges et 6 boules vertes. On tire une boule. Probabilité qu'elle soit rouge ?",
+  "choix": [
+   "1/4",
+   "3/5",
+   "2/3",
+   "2/5"
+  ],
+  "reponse": 3,
+  "explication": "4 boules rouges sur 10 : 4/10 = 2/5.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-033",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Convertir 2,5 hectares en mètres carrés.",
+  "choix": [
+   "25 000 m²",
+   "250 m²",
+   "2 500 m²",
+   "250 000 m²"
+  ],
+  "reponse": 0,
+  "explication": "1 hectare vaut 10 000 m².",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-034",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Trois nombres entiers consécutifs ont pour somme 72. Quel est le plus grand ?",
+  "choix": [
+   "25",
+   "24",
+   "23",
+   "26"
+  ],
+  "reponse": 0,
+  "explication": "Les nombres sont 23, 24 et 25.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-035",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Le cosinus d'un angle de 60° vaut :",
+  "choix": [
+   "√3/2",
+   "1",
+   "1/2",
+   "√2/2"
+  ],
+  "reponse": 2,
+  "explication": "cos 60° = 0,5.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-036",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Sur une carte à l'échelle 1/50 000, 4 cm représentent :",
+  "choix": [
+   "20 km",
+   "5 km",
+   "2 km",
+   "200 m"
+  ],
+  "reponse": 2,
+  "explication": "4 × 50 000 = 200 000 cm, soit 2 km.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-037",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Résoudre dans les réels : x² - 5x + 6 = 0.",
+  "choix": [
+   "{1 ; 6}",
+   "{2 ; 3}",
+   "{-1 ; 6}",
+   "{-2 ; -3}"
+  ],
+  "reponse": 1,
+  "explication": "Delta = 25 - 24 = 1, les racines sont 2 et 3.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-038",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Combien de solutions réelles a l'équation x² + x + 1 = 0 ?",
+  "choix": [
+   "2",
+   "1",
+   "0",
+   "4"
+  ],
+  "reponse": 2,
+  "explication": "Delta = 1 - 4 = -3, négatif : aucune solution réelle.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-039",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle est la dérivée de f(x) = 3x² - 4x + 7 ?",
+  "choix": [
+   "f'(x) = 6x² - 4",
+   "f'(x) = 3x - 4",
+   "f'(x) = 6x - 4",
+   "f'(x) = 6x + 3"
+  ],
+  "reponse": 2,
+  "explication": "La dérivée de x² est 2x, celle d'une constante est nulle.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-040",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle est la dérivée de f(x) = x × ln(x), pour x > 0 ?",
+  "choix": [
+   "1/x",
+   "ln(x) + 1",
+   "x + ln(x)",
+   "ln(x)"
+  ],
+  "reponse": 1,
+  "explication": "(uv)' = u'v + uv' = ln(x) + x × 1/x.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-041",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle est la dérivée de f(x) = e^(2x) ?",
+  "choix": [
+   "e^(2x)/2",
+   "2e^(2x)",
+   "2x e^(2x-1)",
+   "e^(2x)"
+  ],
+  "reponse": 1,
+  "explication": "(e^u)' = u' e^u avec u = 2x.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-042",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Que vaut la limite de (3x² + 1)/(x² - 4) quand x tend vers +∞ ?",
+  "choix": [
+   "+∞",
+   "0",
+   "-1/4",
+   "3"
+  ],
+  "reponse": 3,
+  "explication": "On garde les termes de plus haut degré : 3x²/x² = 3.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-043",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Que vaut la limite de ln(x)/x quand x tend vers +∞ ?",
+  "choix": [
+   "e",
+   "0",
+   "1",
+   "+∞"
+  ],
+  "reponse": 1,
+  "explication": "Par croissance comparée, x l'emporte sur ln(x).",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-044",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Calculer l'intégrale de 2x entre 1 et 3.",
+  "choix": [
+   "9",
+   "4",
+   "8",
+   "10"
+  ],
+  "reponse": 2,
+  "explication": "Une primitive est x² : 9 - 1 = 8.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-045",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Calculer l'intégrale de 1/x entre 1 et e.",
+  "choix": [
+   "0",
+   "e",
+   "1",
+   "e - 1"
+  ],
+  "reponse": 2,
+  "explication": "Une primitive est ln(x) : ln(e) - ln(1) = 1.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-046",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Simplifier ln(8) - ln(2).",
+  "choix": [
+   "ln(16)",
+   "ln(6)",
+   "4",
+   "ln(4)"
+  ],
+  "reponse": 3,
+  "explication": "ln(a) - ln(b) = ln(a/b).",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-047",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Résoudre : ln(x) = 2.",
+  "choix": [
+   "x = e²",
+   "x = ln(2)",
+   "x = 2e",
+   "x = 100"
+  ],
+  "reponse": 0,
+  "explication": "L'exponentielle est la réciproque de ln.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-048",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Une suite arithmétique a pour premier terme u0 = 5 et pour raison 3. Que vaut u10 ?",
+  "choix": [
+   "38",
+   "30",
+   "35",
+   "32"
+  ],
+  "reponse": 2,
+  "explication": "u10 = u0 + 10 × 3 = 35.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-049",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Une suite géométrique a pour premier terme u0 = 2 et pour raison 3. Que vaut u4 ?",
+  "choix": [
+   "162",
+   "54",
+   "24",
+   "486"
+  ],
+  "reponse": 0,
+  "explication": "u4 = 2 × 3^4 = 162.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-050",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Que vaut la somme 1 + 2 + 3 + ... + 100 ?",
+  "choix": [
+   "4 950",
+   "5 000",
+   "10 100",
+   "5 050"
+  ],
+  "reponse": 3,
+  "explication": "n(n + 1)/2 = 100 × 101 / 2.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-051",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "De combien de façons peut-on choisir 3 personnes parmi 8, sans tenir compte de l'ordre ?",
+  "choix": [
+   "56",
+   "512",
+   "336",
+   "24"
+  ],
+  "reponse": 0,
+  "explication": "C(8,3) = (8 × 7 × 6)/(3 × 2 × 1) = 56.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-052",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "De combien de façons peut-on ranger 5 livres différents sur une étagère ?",
+  "choix": [
+   "60",
+   "120",
+   "3 125",
+   "25"
+  ],
+  "reponse": 1,
+  "explication": "5! = 5 × 4 × 3 × 2 × 1.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-053",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "On lance deux dés équilibrés. Quelle est la probabilité que la somme soit 7 ?",
+  "choix": [
+   "1/6",
+   "1/7",
+   "1/12",
+   "7/36"
+  ],
+  "reponse": 0,
+  "explication": "6 couples favorables sur 36.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-054",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "On lance une pièce équilibrée 3 fois. Probabilité d'obtenir au moins une fois pile ?",
+  "choix": [
+   "1/8",
+   "1/2",
+   "3/8",
+   "7/8"
+  ],
+  "reponse": 3,
+  "explication": "L'événement contraire (trois faces) a pour probabilité 1/8.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-055",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel est le module du nombre complexe z = 3 + 4i ?",
+  "choix": [
+   "7",
+   "5",
+   "1",
+   "25"
+  ],
+  "reponse": 1,
+  "explication": "Le module est la racine de 3² + 4², soit 5.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-056",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Que vaut (1 + i)² ?",
+  "choix": [
+   "2",
+   "2i",
+   "0",
+   "1 + 2i"
+  ],
+  "reponse": 1,
+  "explication": "(1 + i)² = 1 + 2i - 1 = 2i.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-057",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "On place 100 000 FCFA à intérêts composés au taux annuel de 10 %. Quelle somme obtient-on après 2 ans ?",
+  "choix": [
+   "122 000 FCFA",
+   "120 000 FCFA",
+   "121 000 FCFA",
+   "110 000 FCFA"
+  ],
+  "reponse": 2,
+  "explication": "100 000 × 1,1² = 121 000 FCFA.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-058",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle est la variance de la série 2, 4, 6, 8 ?",
+  "choix": [
+   "2,5",
+   "20",
+   "6",
+   "5"
+  ],
+  "reponse": 3,
+  "explication": "La moyenne est 5 et les carrés des écarts sont 9, 1, 1, 9 : leur moyenne est 5.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-059",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Que vaut sin(π/6) ?",
+  "choix": [
+   "√2/2",
+   "0",
+   "√3/2",
+   "1/2"
+  ],
+  "reponse": 3,
+  "explication": "π/6 correspond à 30°, dont le sinus est 0,5.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-060",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Calculer 7² - 4 × 3 + 10 ÷ 2.",
+  "choix": [
+   "42",
+   "32",
+   "140",
+   "27"
+  ],
+  "reponse": 0,
+  "explication": "Puissance, puis multiplication et division : 49 - 12 + 5 = 42.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-061",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quelle fraction d'heure représentent 35 minutes ?",
+  "choix": [
+   "7/12",
+   "7/20",
+   "3/5",
+   "5/12"
+  ],
+  "reponse": 0,
+  "explication": "35/60 se simplifie par 5.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-062",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Calculer (3/5) ÷ (9/10).",
+  "choix": [
+   "27/50",
+   "2/3",
+   "3/2",
+   "1/3"
+  ],
+  "reponse": 1,
+  "explication": "Diviser revient à multiplier par l'inverse : 3/5 × 10/9 = 2/3.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-063",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel nombre décimal est égal à 7/8 ?",
+  "choix": [
+   "0,78",
+   "0,875",
+   "0,857",
+   "1,14"
+  ],
+  "reponse": 1,
+  "explication": "7 ÷ 8 = 0,875.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-064",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Laquelle de ces fractions est la plus grande : 5/7, 7/10, 2/3 ou 11/16 ?",
+  "choix": [
+   "7/10",
+   "2/3",
+   "11/16",
+   "5/7"
+  ],
+  "reponse": 3,
+  "explication": "En décimales : 0,714 ; 0,700 ; 0,667 ; 0,688.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-065",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Combien vaut -8 + 5 × (-3) ?",
+  "choix": [
+   "9",
+   "-23",
+   "-7",
+   "23"
+  ],
+  "reponse": 1,
+  "explication": "La multiplication passe d'abord : -8 - 15 = -23.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-066",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quelle est la valeur de (-2)^4 - 2^4 ?",
+  "choix": [
+   "-32",
+   "32",
+   "0",
+   "16"
+  ],
+  "reponse": 2,
+  "explication": "(-2)^4 = 16 et 2^4 = 16, la différence est nulle.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-067",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Écrire 0,00047 en notation scientifique.",
+  "choix": [
+   "4,7 × 10^4",
+   "47 × 10^-4",
+   "4,7 × 10^-3",
+   "4,7 × 10^-4"
+  ],
+  "reponse": 3,
+  "explication": "La virgule se déplace de 4 rangs vers la droite.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-068",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel nombre est à la fois divisible par 9 et par 5 ?",
+  "choix": [
+   "2 754",
+   "3 125",
+   "2 745",
+   "1 809"
+  ],
+  "reponse": 2,
+  "explication": "2 745 se termine par 5 et la somme de ses chiffres (18) est un multiple de 9.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-069",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Lequel de ces nombres est premier ?",
+  "choix": [
+   "91",
+   "87",
+   "51",
+   "97"
+  ],
+  "reponse": 3,
+  "explication": "91 = 7 × 13, 87 = 3 × 29 et 51 = 3 × 17.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-070",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Combien de diviseurs positifs possède le nombre 60 ?",
+  "choix": [
+   "10",
+   "12",
+   "8",
+   "6"
+  ],
+  "reponse": 1,
+  "explication": "60 = 2² × 3 × 5, donc (2+1)(1+1)(1+1) = 12 diviseurs.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-071",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel est le reste de la division euclidienne de 2 027 par 13 ?",
+  "choix": [
+   "1",
+   "11",
+   "9",
+   "12"
+  ],
+  "reponse": 3,
+  "explication": "13 × 155 = 2 015 et 2 027 - 2 015 = 12.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-072",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Deux bus partent ensemble à 6 h. L'un repart toutes les 12 minutes, l'autre toutes les 18 minutes. Dans combien de minutes repartiront-ils ensemble ?",
+  "choix": [
+   "36",
+   "30",
+   "72",
+   "216"
+  ],
+  "reponse": 0,
+  "explication": "C'est le PPCM de 12 et 18, soit 36 minutes.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-073",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "On veut découper une plaque de 90 cm sur 126 cm en carrés identiques les plus grands possible, sans chute. Combien de carrés obtient-on ?",
+  "choix": [
+   "18",
+   "12",
+   "70",
+   "35"
+  ],
+  "reponse": 3,
+  "explication": "Le côté est le PGCD, 18 cm : 5 × 7 = 35 carrés.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-074",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Arrondir 45,6784 au centième.",
+  "choix": [
+   "45,67",
+   "45,678",
+   "45,7",
+   "45,68"
+  ],
+  "reponse": 3,
+  "explication": "Le chiffre des millièmes est 8, on arrondit au centième supérieur.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-075",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel est le chiffre des unités de 3^8 ?",
+  "choix": [
+   "1",
+   "3",
+   "9",
+   "7"
+  ],
+  "reponse": 0,
+  "explication": "Les unités des puissances de 3 suivent le cycle 3, 9, 7, 1.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-076",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Comment s'écrit en base dix le nombre binaire 101101 ?",
+  "choix": [
+   "41",
+   "53",
+   "90",
+   "45"
+  ],
+  "reponse": 3,
+  "explication": "32 + 8 + 4 + 1 = 45.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-077",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Comment s'écrit 26 en base deux ?",
+  "choix": [
+   "10110",
+   "11001",
+   "11010",
+   "1101"
+  ],
+  "reponse": 2,
+  "explication": "26 = 16 + 8 + 2.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-078",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Simplifier la fraction 84/132.",
+  "choix": [
+   "7/11",
+   "21/31",
+   "14/23",
+   "6/11"
+  ],
+  "reponse": 0,
+  "explication": "On divise le haut et le bas par 12.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-079",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Calculer √(144 + 25).",
+  "choix": [
+   "17",
+   "12,5",
+   "13",
+   "169"
+  ],
+  "reponse": 2,
+  "explication": "144 + 25 = 169 et √169 = 13.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-080",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Que vaut √50 - √18 ?",
+  "choix": [
+   "2√2",
+   "√32",
+   "4√2",
+   "8"
+  ],
+  "reponse": 0,
+  "explication": "5√2 - 3√2 = 2√2.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-081",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Simplifier 6/√3.",
+  "choix": [
+   "2√3",
+   "3√2",
+   "√2",
+   "6√3"
+  ],
+  "reponse": 0,
+  "explication": "6/√3 = 6√3/3 = 2√3.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-082",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Simplifier (2^3)² ÷ 2^4.",
+  "choix": [
+   "2",
+   "4",
+   "16",
+   "8"
+  ],
+  "reponse": 1,
+  "explication": "2^6 ÷ 2^4 = 2^2 = 4.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-083",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Après une remise de 25 %, un pantalon coûte 9 000 FCFA. Quel était son prix initial ?",
+  "choix": [
+   "11 250 FCFA",
+   "12 000 FCFA",
+   "6 750 FCFA",
+   "15 000 FCFA"
+  ],
+  "reponse": 1,
+  "explication": "9 000 représente 75 % du prix : 9 000 ÷ 0,75 = 12 000.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-084",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Dans une classe de 60 élèves, 21 sont des filles. Quel pourcentage représentent les garçons ?",
+  "choix": [
+   "35 %",
+   "39 %",
+   "65 %",
+   "60 %"
+  ],
+  "reponse": 2,
+  "explication": "39 garçons sur 60, soit 65 %.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-085",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Deux hausses successives de 10 % et de 30 % équivalent à une hausse unique de :",
+  "choix": [
+   "40 %",
+   "43 %",
+   "33 %",
+   "45 %"
+  ],
+  "reponse": 1,
+  "explication": "1,10 × 1,30 = 1,43.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-086",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Après une hausse de 25 %, de quel pourcentage faut-il baisser un prix pour revenir au prix initial ?",
+  "choix": [
+   "20 %",
+   "25 %",
+   "15 %",
+   "75 %"
+  ],
+  "reponse": 0,
+  "explication": "1/1,25 = 0,8, soit une baisse de 20 %.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-087",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Un commerçant achète un sac de riz 18 000 FCFA et le revend 21 600 FCFA. Quel est son taux de bénéfice sur le prix d'achat ?",
+  "choix": [
+   "16,7 %",
+   "36 %",
+   "20 %",
+   "25 %"
+  ],
+  "reponse": 2,
+  "explication": "Le bénéfice est 3 600, soit 3 600 ÷ 18 000 = 20 %.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-088",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Le prix hors taxe d'un appareil est 50 000 FCFA. Avec une TVA de 18 %, quel est le prix à payer ?",
+  "choix": [
+   "68 000 FCFA",
+   "59 000 FCFA",
+   "50 900 FCFA",
+   "41 000 FCFA"
+  ],
+  "reponse": 1,
+  "explication": "La TVA vaut 9 000 FCFA.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-089",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Un prix toutes taxes comprises est de 23 600 FCFA, TVA de 18 % incluse. Quel est le prix hors taxe ?",
+  "choix": [
+   "19 352 FCFA",
+   "20 000 FCFA",
+   "27 848 FCFA",
+   "5 600 FCFA"
+  ],
+  "reponse": 1,
+  "explication": "23 600 ÷ 1,18 = 20 000.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-090",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "On partage 72 000 FCFA entre trois associés proportionnellement à 2, 3 et 4. Quelle est la plus grande part ?",
+  "choix": [
+   "32 000 FCFA",
+   "24 000 FCFA",
+   "16 000 FCFA",
+   "36 000 FCFA"
+  ],
+  "reponse": 0,
+  "explication": "Une part unitaire vaut 72 000 ÷ 9 = 8 000, donc 4 parts font 32 000.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-091",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Trois robinets identiques remplissent un bassin en 8 heures. En combien de temps quatre de ces robinets le remplissent-ils ?",
+  "choix": [
+   "10 h 40 min",
+   "7 heures",
+   "6 heures",
+   "4 heures"
+  ],
+  "reponse": 2,
+  "explication": "Le travail vaut 24 heures-robinet, divisé par 4.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-092",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Un tuyau remplit une cuve en 3 heures, un autre en 6 heures. Ouverts ensemble, en combien de temps la remplissent-ils ?",
+  "choix": [
+   "2 heures",
+   "4 h 30 min",
+   "9 heures",
+   "3 heures"
+  ],
+  "reponse": 0,
+  "explication": "Les débits s'ajoutent : 1/3 + 1/6 = 1/2 cuve par heure.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-093",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Une recette pour 4 personnes demande 300 g de farine. Quelle quantité faut-il pour 10 personnes ?",
+  "choix": [
+   "600 g",
+   "900 g",
+   "1 200 g",
+   "750 g"
+  ],
+  "reponse": 3,
+  "explication": "75 g par personne.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-094",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Sur un plan à l'échelle 1/200, un mur de 14 m est représenté par une longueur de :",
+  "choix": [
+   "28 cm",
+   "7 cm",
+   "0,7 cm",
+   "70 cm"
+  ],
+  "reponse": 1,
+  "explication": "1 400 cm ÷ 200 = 7 cm.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-095",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Un mélange contient du sable et du ciment dans le rapport 5 pour 2. Quelle masse de ciment y a-t-il dans 210 kg de mélange ?",
+  "choix": [
+   "84 kg",
+   "150 kg",
+   "42 kg",
+   "60 kg"
+  ],
+  "reponse": 3,
+  "explication": "210 ÷ 7 = 30, donc 2 parts font 60 kg.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-096",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Un capital placé à intérêt simple au taux annuel de 8 % rapporte 12 000 FCFA en un an et demi. Quel est ce capital ?",
+  "choix": [
+   "150 000 FCFA",
+   "96 000 FCFA",
+   "100 000 FCFA",
+   "144 000 FCFA"
+  ],
+  "reponse": 2,
+  "explication": "12 000 = C × 0,08 × 1,5, donc C = 100 000.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-097",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "En combien d'années un capital placé à intérêt simple au taux annuel de 5 % double-t-il ?",
+  "choix": [
+   "10 ans",
+   "14 ans",
+   "50 ans",
+   "20 ans"
+  ],
+  "reponse": 3,
+  "explication": "Il faut n × 5 % = 100 %, soit n = 20.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-098",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Au taux de change fixe de 655,957 FCFA pour 1 euro, combien valent 200 euros, arrondis au franc ?",
+  "choix": [
+   "131 191 FCFA",
+   "130 000 FCFA",
+   "131 000 FCFA",
+   "121 191 FCFA"
+  ],
+  "reponse": 0,
+  "explication": "200 × 655,957 = 131 191,4.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-099",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "La population d'un village passe de 2 500 à 2 800 habitants. Quel est le pourcentage d'augmentation ?",
+  "choix": [
+   "10,7 %",
+   "30 %",
+   "8 %",
+   "12 %"
+  ],
+  "reponse": 3,
+  "explication": "300 ÷ 2 500 = 0,12.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-100",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Combien de minutes représente 3,25 heures ?",
+  "choix": [
+   "205",
+   "325",
+   "185",
+   "195"
+  ],
+  "reponse": 3,
+  "explication": "3,25 × 60 = 195.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-101",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Convertir 72 km/h en mètres par seconde.",
+  "choix": [
+   "20 m/s",
+   "7,2 m/s",
+   "25 m/s",
+   "259,2 m/s"
+  ],
+  "reponse": 0,
+  "explication": "72 000 m en 3 600 s.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-102",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Combien de litres contient un réservoir de 1,5 m³ ?",
+  "choix": [
+   "1 500",
+   "150",
+   "15 000",
+   "15"
+  ],
+  "reponse": 0,
+  "explication": "1 m³ = 1 000 litres.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-103",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Deux cyclistes distants de 60 km roulent l'un vers l'autre à 14 km/h et 16 km/h. Au bout de combien de temps se croisent-ils ?",
+  "choix": [
+   "2 heures",
+   "4 heures",
+   "1 heure 30 minutes",
+   "30 heures"
+  ],
+  "reponse": 0,
+  "explication": "Ils se rapprochent de 30 km par heure.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-104",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Une moto fait un trajet à 40 km/h puis le même trajet au retour à 60 km/h. Quelle est sa vitesse moyenne sur l'aller-retour ?",
+  "choix": [
+   "48 km/h",
+   "50 km/h",
+   "45 km/h",
+   "52 km/h"
+  ],
+  "reponse": 0,
+  "explication": "La moyenne harmonique vaut 2 × 40 × 60 / 100 = 48.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-105",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Un véhicule consomme 6 litres aux 100 km. Quelle quantité lui faut-il pour parcourir 350 km ?",
+  "choix": [
+   "18 litres",
+   "21 litres",
+   "58 litres",
+   "24 litres"
+  ],
+  "reponse": 1,
+  "explication": "6 × 3,5 = 21.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-106",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Un film commence à 20 h 45 et dure 1 h 50 min. À quelle heure se termine-t-il ?",
+  "choix": [
+   "21 h 95",
+   "22 h 25",
+   "22 h 35",
+   "23 h 35"
+  ],
+  "reponse": 2,
+  "explication": "20 h 45 + 1 h 50 = 22 h 35.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-107",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Combien de carreaux carrés de 25 cm de côté faut-il pour couvrir un sol de 5 m sur 4 m ?",
+  "choix": [
+   "80",
+   "320",
+   "400",
+   "200"
+  ],
+  "reponse": 1,
+  "explication": "20 × 16 = 320 carreaux.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-108",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Réduire 7x - 3(2x - 4).",
+  "choix": [
+   "x - 12",
+   "x + 12",
+   "13x - 12",
+   "x - 4"
+  ],
+  "reponse": 1,
+  "explication": "7x - 6x + 12 = x + 12.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-109",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel est le coefficient de x dans le développement de (4x - 3)(2x + 5) ?",
+  "choix": [
+   "14",
+   "26",
+   "-15",
+   "8"
+  ],
+  "reponse": 0,
+  "explication": "20x - 6x = 14x.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-110",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Développer (x + 5)(x - 2).",
+  "choix": [
+   "x² - 3x - 10",
+   "x² + 7x - 10",
+   "x² + 3x - 10",
+   "x² + 3x + 10"
+  ],
+  "reponse": 2,
+  "explication": "x² - 2x + 5x - 10.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-111",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Factoriser 9x² - 16.",
+  "choix": [
+   "(3x - 4)²",
+   "(9x - 4)(x + 4)",
+   "(3x - 4)(3x + 4)",
+   "(3x - 8)(3x + 2)"
+  ],
+  "reponse": 2,
+  "explication": "Différence de deux carrés.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-112",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Factoriser 5x² - 15x.",
+  "choix": [
+   "5x(x - 15)",
+   "5(x² - 3)",
+   "5x(x - 3)",
+   "x(5x - 3)"
+  ],
+  "reponse": 2,
+  "explication": "5x est facteur commun.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-113",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Résoudre : x/4 + 3 = 8.",
+  "choix": [
+   "x = 20",
+   "x = 11",
+   "x = 44",
+   "x = 5/4"
+  ],
+  "reponse": 0,
+  "explication": "x/4 = 5, donc x = 20.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-114",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Résoudre l'inéquation -2x + 6 > 0.",
+  "choix": [
+   "x > 3",
+   "x < 3",
+   "x < -3",
+   "x > -3"
+  ],
+  "reponse": 1,
+  "explication": "-2x > -6, on divise par -2 en changeant le sens.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-115",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Résoudre l'équation (x - 4)(2x + 6) = 0.",
+  "choix": [
+   "x = 4 ou x = -3",
+   "x = -4 ou x = 3",
+   "x = 4 ou x = 3",
+   "x = 4 ou x = -6"
+  ],
+  "reponse": 0,
+  "explication": "Un produit est nul si l'un des facteurs est nul.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-116",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Dans le système 2x + y = 11 et x + 3y = 13, que vaut x ?",
+  "choix": [
+   "4",
+   "3",
+   "5",
+   "2"
+  ],
+  "reponse": 0,
+  "explication": "La résolution donne x = 4 et y = 3.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-117",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Si a = -2 et b = 5, que vaut a² - 3ab ?",
+  "choix": [
+   "-26",
+   "34",
+   "26",
+   "-34"
+  ],
+  "reponse": 1,
+  "explication": "4 - 3 × (-10) = 34.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-118",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Le triple d'un nombre diminué de 8 est égal à 25. Quel est ce nombre ?",
+  "choix": [
+   "17/3",
+   "33",
+   "9",
+   "11"
+  ],
+  "reponse": 3,
+  "explication": "3x - 8 = 25 donne x = 11.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-119",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Dans une basse-cour de poules et de moutons, on compte 30 têtes et 84 pattes. Combien y a-t-il de moutons ?",
+  "choix": [
+   "12",
+   "18",
+   "21",
+   "14"
+  ],
+  "reponse": 0,
+  "explication": "Avec m moutons : 4m + 2(30 - m) = 84, donc m = 12.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-120",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Un carnet coûte 150 FCFA de plus qu'un stylo. Les deux ensemble coûtent 650 FCFA. Quel est le prix du stylo ?",
+  "choix": [
+   "500 FCFA",
+   "400 FCFA",
+   "150 FCFA",
+   "250 FCFA"
+  ],
+  "reponse": 3,
+  "explication": "s + s + 150 = 650 donne s = 250.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-121",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel est le périmètre d'un rectangle de longueur 12 cm et de largeur 7 cm ?",
+  "choix": [
+   "38 cm",
+   "19 cm",
+   "84 cm",
+   "26 cm"
+  ],
+  "reponse": 0,
+  "explication": "2 × (12 + 7) = 38.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-122",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Un carré a un périmètre de 36 m. Quelle est son aire ?",
+  "choix": [
+   "81 m²",
+   "36 m²",
+   "1 296 m²",
+   "72 m²"
+  ],
+  "reponse": 0,
+  "explication": "Le côté mesure 9 m.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-123",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quelle est l'aire d'un triangle de base 14 cm et de hauteur 9 cm ?",
+  "choix": [
+   "63 cm²",
+   "126 cm²",
+   "23 cm²",
+   "46 cm²"
+  ],
+  "reponse": 0,
+  "explication": "14 × 9 ÷ 2 = 63.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-124",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Un trapèze a des bases de 10 m et 6 m et une hauteur de 5 m. Quelle est son aire ?",
+  "choix": [
+   "80 m²",
+   "40 m²",
+   "300 m²",
+   "21 m²"
+  ],
+  "reponse": 1,
+  "explication": "(10 + 6) × 5 ÷ 2 = 40.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-125",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quelle est l'aire d'un losange dont les diagonales mesurent 8 cm et 11 cm ?",
+  "choix": [
+   "88 cm²",
+   "19 cm²",
+   "44 cm²",
+   "38 cm²"
+  ],
+  "reponse": 2,
+  "explication": "8 × 11 ÷ 2 = 44.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-126",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Un parallélogramme a une base de 15 cm et une hauteur correspondante de 6 cm. Quelle est son aire ?",
+  "choix": [
+   "45 cm²",
+   "42 cm²",
+   "21 cm²",
+   "90 cm²"
+  ],
+  "reponse": 3,
+  "explication": "Base × hauteur = 90.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-127",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quelle est la somme des angles intérieurs d'un hexagone ?",
+  "choix": [
+   "540°",
+   "720°",
+   "360°",
+   "900°"
+  ],
+  "reponse": 1,
+  "explication": "(6 - 2) × 180° = 720°.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-128",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Combien mesure chaque angle intérieur d'un octogone régulier ?",
+  "choix": [
+   "120°",
+   "144°",
+   "108°",
+   "135°"
+  ],
+  "reponse": 3,
+  "explication": "6 × 180° ÷ 8 = 135°.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-129",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Combien de diagonales possède un décagone ?",
+  "choix": [
+   "45",
+   "40",
+   "35",
+   "70"
+  ],
+  "reponse": 2,
+  "explication": "n(n - 3)/2 = 10 × 7 / 2.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-130",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Deux angles sont supplémentaires. L'un mesure 112°. Combien mesure l'autre ?",
+  "choix": [
+   "22°",
+   "68°",
+   "248°",
+   "78°"
+  ],
+  "reponse": 1,
+  "explication": "Leur somme vaut 180°.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-131",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Dans un triangle isocèle, l'angle au sommet mesure 40°. Combien mesure chaque angle à la base ?",
+  "choix": [
+   "40°",
+   "140°",
+   "80°",
+   "70°"
+  ],
+  "reponse": 3,
+  "explication": "(180 - 40) ÷ 2 = 70.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-132",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Dans un triangle ABC, M et N sont les milieux de [AB] et [AC]. Si BC = 18 cm, combien mesure MN ?",
+  "choix": [
+   "18 cm",
+   "36 cm",
+   "6 cm",
+   "9 cm"
+  ],
+  "reponse": 3,
+  "explication": "Le segment des milieux vaut la moitié du troisième côté.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-133",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Avec le théorème de Thalès : (MN) est parallèle à (BC), M sur [AB], N sur [AC], AM = 3, AB = 9 et BC = 12. Que vaut MN ?",
+  "choix": [
+   "4",
+   "6",
+   "36",
+   "3"
+  ],
+  "reponse": 0,
+  "explication": "MN/BC = AM/AB = 1/3.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-134",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Lequel de ces triplets de longueurs est celui d'un triangle rectangle ?",
+  "choix": [
+   "4, 5, 6",
+   "9, 12, 15",
+   "7, 8, 10",
+   "5, 11, 13"
+  ],
+  "reponse": 1,
+  "explication": "81 + 144 = 225.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-135",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quelle est la longueur de la diagonale d'un carré de côté 10 cm ?",
+  "choix": [
+   "10√2 cm",
+   "20 cm",
+   "5√2 cm",
+   "100 cm"
+  ],
+  "reponse": 0,
+  "explication": "Par Pythagore, d² = 200.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-136",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quelle est la circonférence d'un cercle de diamètre 20 cm, avec π = 3,14 ?",
+  "choix": [
+   "31,4 cm",
+   "125,6 cm",
+   "314 cm",
+   "62,8 cm"
+  ],
+  "reponse": 3,
+  "explication": "π × diamètre = 3,14 × 20.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-137",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Si l'on double le rayon d'un disque, son aire est multipliée par :",
+  "choix": [
+   "2",
+   "8",
+   "π",
+   "4"
+  ],
+  "reponse": 3,
+  "explication": "L'aire dépend du carré du rayon.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-138",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Si l'on triple l'arête d'un cube, son volume est multiplié par :",
+  "choix": [
+   "27",
+   "3",
+   "9",
+   "81"
+  ],
+  "reponse": 0,
+  "explication": "3³ = 27.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-139",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel est le volume d'un pavé droit de 5 m sur 4 m sur 3 m ?",
+  "choix": [
+   "12 m³",
+   "94 m³",
+   "60 m³",
+   "47 m³"
+  ],
+  "reponse": 2,
+  "explication": "5 × 4 × 3 = 60.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-140",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quelle est l'aire totale d'un cube d'arête 4 cm ?",
+  "choix": [
+   "96 cm²",
+   "64 cm²",
+   "16 cm²",
+   "48 cm²"
+  ],
+  "reponse": 0,
+  "explication": "6 faces de 16 cm².",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-141",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Une pyramide a une base carrée de côté 6 m et une hauteur de 10 m. Quel est son volume ?",
+  "choix": [
+   "360 m³",
+   "120 m³",
+   "180 m³",
+   "200 m³"
+  ],
+  "reponse": 1,
+  "explication": "36 × 10 ÷ 3 = 120.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-142",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel est le volume d'un cône de rayon 3 cm et de hauteur 7 cm ?",
+  "choix": [
+   "63π cm³",
+   "21π cm³",
+   "7π cm³",
+   "42π cm³"
+  ],
+  "reponse": 1,
+  "explication": "V = π r² h / 3.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-143",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel est le volume d'une boule de rayon 3 cm ?",
+  "choix": [
+   "27π cm³",
+   "12π cm³",
+   "36π cm³",
+   "108π cm³"
+  ],
+  "reponse": 2,
+  "explication": "V = 4πr³/3 = 36π.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-144",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel est le symétrique du point A(2 ; -5) par rapport à l'origine du repère ?",
+  "choix": [
+   "(2 ; 5)",
+   "(-2 ; 5)",
+   "(-2 ; -5)",
+   "(5 ; -2)"
+  ],
+  "reponse": 1,
+  "explication": "On change le signe des deux coordonnées.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-145",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quelles sont les coordonnées du milieu de [AB] avec A(-3 ; 4) et B(7 ; -2) ?",
+  "choix": [
+   "(5 ; -3)",
+   "(4 ; 2)",
+   "(2 ; 1)",
+   "(2 ; 3)"
+  ],
+  "reponse": 2,
+  "explication": "On fait la moyenne des coordonnées.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-146",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quelle est la distance entre les points A(1 ; 1) et B(7 ; 9) dans un repère orthonormé ?",
+  "choix": [
+   "14",
+   "8",
+   "100",
+   "10"
+  ],
+  "reponse": 3,
+  "explication": "√(36 + 64) = 10.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-147",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quelle est l'équation de la droite de coefficient directeur 2 passant par le point (1 ; 5) ?",
+  "choix": [
+   "y = 2x + 3",
+   "y = 2x + 5",
+   "y = 2x - 3",
+   "y = x + 4"
+  ],
+  "reponse": 0,
+  "explication": "5 = 2 × 1 + b donne b = 3.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-148",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Deux droites d'équations y = 3x + 1 et y = -x + 9 se coupent au point :",
+  "choix": [
+   "(7 ; 2)",
+   "(4 ; 13)",
+   "(2 ; 7)",
+   "(1 ; 8)"
+  ],
+  "reponse": 2,
+  "explication": "3x + 1 = -x + 9 donne x = 2.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-149",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Les vecteurs u(3 ; -2) et v(4 ; 6) sont :",
+  "choix": [
+   "colinéaires",
+   "égaux",
+   "orthogonaux",
+   "opposés"
+  ],
+  "reponse": 2,
+  "explication": "Leur produit scalaire 12 - 12 est nul.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-150",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Dans un triangle rectangle, le côté opposé à un angle mesure 3 et le côté adjacent 4. Que vaut la tangente de cet angle ?",
+  "choix": [
+   "4/3",
+   "3/5",
+   "3/4",
+   "4/5"
+  ],
+  "reponse": 2,
+  "explication": "tangente = opposé / adjacent.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-151",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Si cos(x) = 3/5 et que x est un angle aigu, que vaut sin(x) ?",
+  "choix": [
+   "4/5",
+   "2/5",
+   "3/4",
+   "5/3"
+  ],
+  "reponse": 0,
+  "explication": "sin²x = 1 - 9/25 = 16/25.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-152",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Que vaut cos(π) + sin(π/2) ?",
+  "choix": [
+   "2",
+   "0",
+   "-2",
+   "1"
+  ],
+  "reponse": 1,
+  "explication": "-1 + 1 = 0.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-153",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Combien de degrés mesure un angle de 2π/3 radians ?",
+  "choix": [
+   "60°",
+   "150°",
+   "120°",
+   "270°"
+  ],
+  "reponse": 2,
+  "explication": "180° × 2/3.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-154",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel est le mode de la série 4, 7, 2, 7, 9, 4, 7 ?",
+  "choix": [
+   "4",
+   "9",
+   "7",
+   "2"
+  ],
+  "reponse": 2,
+  "explication": "7 apparaît trois fois.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-155",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quelle est l'étendue de la série 18, 5, 23, 11, 9 ?",
+  "choix": [
+   "23",
+   "5",
+   "13",
+   "18"
+  ],
+  "reponse": 3,
+  "explication": "23 - 5 = 18.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-156",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La moyenne de cinq nombres est 14. Quatre d'entre eux sont 10, 12, 15 et 18. Quel est le cinquième ?",
+  "choix": [
+   "14",
+   "13",
+   "15",
+   "16"
+  ],
+  "reponse": 2,
+  "explication": "Le total est 70 et les quatre connus font 55.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-157",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Un élève a 12 en mathématiques (coefficient 4) et 15 en français (coefficient 2). Quelle est sa moyenne pondérée ?",
+  "choix": [
+   "13,5",
+   "14",
+   "27",
+   "13"
+  ],
+  "reponse": 3,
+  "explication": "(48 + 30) ÷ 6 = 13.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-158",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Une série rangée de 7 valeurs a pour médiane 10. On augmente seulement la plus grande valeur de 50. La nouvelle médiane est :",
+  "choix": [
+   "60",
+   "10",
+   "17",
+   "35"
+  ],
+  "reponse": 1,
+  "explication": "La valeur centrale ne change pas.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-159",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel est l'écart type d'une série dont tous les termes sont égaux à 8 ?",
+  "choix": [
+   "8",
+   "0",
+   "1",
+   "64"
+  ],
+  "reponse": 1,
+  "explication": "Aucune dispersion.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-160",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Si l'on ajoute 3 à toutes les valeurs d'une série, sa variance :",
+  "choix": [
+   "augmente de 3",
+   "ne change pas",
+   "augmente de 9",
+   "est multipliée par 3"
+  ],
+  "reponse": 1,
+  "explication": "La variance mesure la dispersion, insensible à une translation.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-161",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Si l'on multiplie par 2 toutes les valeurs d'une série, sa variance est multipliée par :",
+  "choix": [
+   "4",
+   "2",
+   "8",
+   "1"
+  ],
+  "reponse": 0,
+  "explication": "La variance est proportionnelle au carré du facteur.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-162",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Dans un diagramme circulaire, quel angle représente une catégorie qui regroupe 30 % de l'effectif ?",
+  "choix": [
+   "30°",
+   "54°",
+   "120°",
+   "108°"
+  ],
+  "reponse": 3,
+  "explication": "30 % de 360°.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-163",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "On tire une carte dans un jeu de 32 cartes. Quelle est la probabilité d'obtenir un roi ?",
+  "choix": [
+   "1/32",
+   "1/4",
+   "1/8",
+   "1/13"
+  ],
+  "reponse": 2,
+  "explication": "4 rois sur 32 cartes.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-164",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "On choisit au hasard une lettre du mot BANANE. Quelle est la probabilité d'obtenir un A ?",
+  "choix": [
+   "1/2",
+   "1/6",
+   "1/3",
+   "2/5"
+  ],
+  "reponse": 2,
+  "explication": "Deux A sur six lettres.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-165",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "On tire successivement avec remise deux boules d'une urne contenant 3 blanches et 2 noires. Probabilité d'obtenir deux blanches ?",
+  "choix": [
+   "3/10",
+   "6/25",
+   "9/25",
+   "3/5"
+  ],
+  "reponse": 2,
+  "explication": "(3/5)² = 9/25.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-166",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "On tire simultanément deux boules d'une urne contenant 3 blanches et 2 noires. Probabilité d'obtenir une boule de chaque couleur ?",
+  "choix": [
+   "2/5",
+   "3/5",
+   "6/25",
+   "1/2"
+  ],
+  "reponse": 1,
+  "explication": "3 × 2 = 6 cas favorables sur 10.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-167",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Deux événements indépendants A et B ont pour probabilités 0,5 et 0,4. Quelle est la probabilité de A ou B ?",
+  "choix": [
+   "0,9",
+   "0,2",
+   "0,7",
+   "0,1"
+  ],
+  "reponse": 2,
+  "explication": "0,5 + 0,4 - 0,2 = 0,7.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-168",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La probabilité qu'il pleuve demain est 0,35. Quelle est la probabilité qu'il ne pleuve pas ?",
+  "choix": [
+   "0,35",
+   "0,65",
+   "0,75",
+   "1,35"
+  ],
+  "reponse": 1,
+  "explication": "1 - 0,35.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-169",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Combien de codes à 4 chiffres peut-on former avec les chiffres de 0 à 9, répétitions permises ?",
+  "choix": [
+   "5 040",
+   "9 000",
+   "10 000",
+   "40"
+  ],
+  "reponse": 2,
+  "explication": "10^4 codes.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-170",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Combien de nombres de 3 chiffres distincts peut-on former avec les chiffres 1, 2, 3, 4 et 5 ?",
+  "choix": [
+   "125",
+   "10",
+   "15",
+   "60"
+  ],
+  "reponse": 3,
+  "explication": "5 × 4 × 3 = 60.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-171",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Combien d'anagrammes, avec ou sans sens, le mot NANA possède-t-il ?",
+  "choix": [
+   "24",
+   "4",
+   "12",
+   "6"
+  ],
+  "reponse": 3,
+  "explication": "4!/(2! × 2!) = 6.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-172",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Dix équipes jouent un tournoi où chacune rencontre toutes les autres une seule fois. Combien de matchs sont joués ?",
+  "choix": [
+   "90",
+   "100",
+   "20",
+   "45"
+  ],
+  "reponse": 3,
+  "explication": "C(10,2) = 45.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-173",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "De combien de façons peut-on élire un président, un secrétaire et un trésorier parmi 7 candidats, sans cumul ?",
+  "choix": [
+   "210",
+   "35",
+   "343",
+   "21"
+  ],
+  "reponse": 0,
+  "explication": "7 × 6 × 5 = 210.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-174",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Que vaut 6!/4! ?",
+  "choix": [
+   "2",
+   "1,5",
+   "30",
+   "24"
+  ],
+  "reponse": 2,
+  "explication": "6 × 5 = 30.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-175",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Une suite arithmétique vérifie u3 = 10 et u7 = 26. Quelle est sa raison ?",
+  "choix": [
+   "4",
+   "16",
+   "3",
+   "5"
+  ],
+  "reponse": 0,
+  "explication": "(26 - 10) ÷ 4 = 4.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-176",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Une suite géométrique à termes positifs vérifie u1 = 6 et u3 = 54. Quelle est sa raison ?",
+  "choix": [
+   "3",
+   "9",
+   "24",
+   "6"
+  ],
+  "reponse": 0,
+  "explication": "q² = 9, donc q = 3.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-177",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Que vaut la somme 1 + 2 + 4 + 8 + ... + 512 ?",
+  "choix": [
+   "1 024",
+   "1 022",
+   "1 023",
+   "2 047"
+  ],
+  "reponse": 2,
+  "explication": "Somme de 10 termes : 2^10 - 1.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-178",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Que vaut la somme des 20 premiers nombres impairs ?",
+  "choix": [
+   "200",
+   "400",
+   "210",
+   "441"
+  ],
+  "reponse": 1,
+  "explication": "La somme des n premiers impairs vaut n².",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-179",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle est la limite de la suite un = (1/2)^n ?",
+  "choix": [
+   "1/2",
+   "1",
+   "+∞",
+   "0"
+  ],
+  "reponse": 3,
+  "explication": "Une suite géométrique de raison entre -1 et 1 tend vers 0.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-180",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La suite définie par u0 = 1 et u(n+1) = 2un + 3 a pour terme u3 :",
+  "choix": [
+   "13",
+   "61",
+   "29",
+   "25"
+  ],
+  "reponse": 2,
+  "explication": "u1 = 5, u2 = 13, u3 = 29.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-181",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel est le discriminant de 2x² - 3x - 5 ?",
+  "choix": [
+   "-31",
+   "49",
+   "31",
+   "7"
+  ],
+  "reponse": 1,
+  "explication": "Δ = 9 + 40 = 49.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-182",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle est la somme des racines de x² - 7x + 10 = 0 ?",
+  "choix": [
+   "7",
+   "-7",
+   "10",
+   "3"
+  ],
+  "reponse": 0,
+  "explication": "La somme vaut -b/a = 7.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-183",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel est le produit des racines de 3x² + 5x - 12 = 0 ?",
+  "choix": [
+   "4",
+   "-5/3",
+   "-4",
+   "-12"
+  ],
+  "reponse": 2,
+  "explication": "Le produit vaut c/a = -12/3.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-184",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Pour quelle valeur de m l'équation x² - 6x + m = 0 a-t-elle une racine double ?",
+  "choix": [
+   "6",
+   "36",
+   "9",
+   "-9"
+  ],
+  "reponse": 2,
+  "explication": "Δ = 36 - 4m = 0 donne m = 9.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-185",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "L'ensemble des solutions de x² - 4 < 0 est :",
+  "choix": [
+   "]-2 ; 2[",
+   "]-∞ ; -2[",
+   "]2 ; +∞[",
+   "[-4 ; 4]"
+  ],
+  "reponse": 0,
+  "explication": "Le trinôme est négatif entre ses racines.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-186",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel est le minimum de la fonction f(x) = x² - 4x + 9 ?",
+  "choix": [
+   "9",
+   "2",
+   "-7",
+   "5"
+  ],
+  "reponse": 3,
+  "explication": "f(x) = (x - 2)² + 5.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-187",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Résoudre dans les réels : |x - 3| = 5.",
+  "choix": [
+   "{-2 ; 8}",
+   "{8}",
+   "{2 ; 8}",
+   "{-8 ; 2}"
+  ],
+  "reponse": 0,
+  "explication": "x - 3 = 5 ou x - 3 = -5.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-188",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Résoudre : √(x + 7) = 4.",
+  "choix": [
+   "x = 9",
+   "x = -3",
+   "x = 23",
+   "x = 11"
+  ],
+  "reponse": 0,
+  "explication": "x + 7 = 16.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-189",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Résoudre : 2^x = 32.",
+  "choix": [
+   "x = 5",
+   "x = 16",
+   "x = 6",
+   "x = 4"
+  ],
+  "reponse": 0,
+  "explication": "32 = 2^5.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-190",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Résoudre : 9^x = 27.",
+  "choix": [
+   "x = 3",
+   "x = 2/3",
+   "x = 18",
+   "x = 3/2"
+  ],
+  "reponse": 3,
+  "explication": "3^(2x) = 3^3.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-191",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Résoudre : e^(2x - 1) = 1.",
+  "choix": [
+   "x = 1/2",
+   "x = 0",
+   "x = 1",
+   "x = -1/2"
+  ],
+  "reponse": 0,
+  "explication": "Il faut 2x - 1 = 0.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-192",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Résoudre : log(x) = 3, où log désigne le logarithme décimal.",
+  "choix": [
+   "x = 30",
+   "x = 300",
+   "x = 1 000",
+   "x = e³"
+  ],
+  "reponse": 2,
+  "explication": "x = 10³.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-193",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Que vaut log(25) + log(4) en base 10 ?",
+  "choix": [
+   "log(29)",
+   "100",
+   "1",
+   "2"
+  ],
+  "reponse": 3,
+  "explication": "log(100) = 2.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-194",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Simplifier e^(ln 5 + ln 2).",
+  "choix": [
+   "10",
+   "7",
+   "25",
+   "e^7"
+  ],
+  "reponse": 0,
+  "explication": "e^(ln 10) = 10.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-195",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Que vaut ln(e³) - ln(1) ?",
+  "choix": [
+   "3",
+   "e³",
+   "2",
+   "0"
+  ],
+  "reponse": 0,
+  "explication": "ln(e³) = 3 et ln(1) = 0.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-196",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "L'ensemble de définition de f(x) = ln(x - 2) est :",
+  "choix": [
+   "[2 ; +∞[",
+   "]-∞ ; 2[",
+   "]2 ; +∞[",
+   "]0 ; +∞["
+  ],
+  "reponse": 2,
+  "explication": "Il faut x - 2 > 0.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-197",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "L'ensemble de définition de f(x) = 1/(x² - 9) est :",
+  "choix": [
+   "les réels sauf 9",
+   "les réels sauf -3 et 3",
+   "les réels sauf 3",
+   "]3 ; +∞["
+  ],
+  "reponse": 1,
+  "explication": "Le dénominateur s'annule en -3 et 3.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-198",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La fonction f(x) = x³ + x est :",
+  "choix": [
+   "impaire",
+   "paire",
+   "ni paire ni impaire",
+   "constante"
+  ],
+  "reponse": 0,
+  "explication": "f(-x) = -f(x).",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-199",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Si f(x) = x² et g(x) = x + 3, que vaut (f o g)(2) ?",
+  "choix": [
+   "7",
+   "20",
+   "25",
+   "49"
+  ],
+  "reponse": 2,
+  "explication": "g(2) = 5 puis f(5) = 25.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-200",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle est la fonction réciproque de f(x) = 3x - 6 ?",
+  "choix": [
+   "x/3 - 2",
+   "3x + 6",
+   "1/(3x - 6)",
+   "x/3 + 2"
+  ],
+  "reponse": 3,
+  "explication": "y = 3x - 6 donne x = y/3 + 2.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-201",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle est la dérivée de f(x) = 1/x sur les réels non nuls ?",
+  "choix": [
+   "1/x²",
+   "-1/x²",
+   "ln(x)",
+   "-x"
+  ],
+  "reponse": 1,
+  "explication": "(x^-1)' = -x^-2.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-202",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle est la dérivée de f(x) = √x, pour x > 0 ?",
+  "choix": [
+   "2√x",
+   "1/√x",
+   "1/(2√x)",
+   "√x/2"
+  ],
+  "reponse": 2,
+  "explication": "(x^(1/2))' = x^(-1/2)/2.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-203",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle est la dérivée de f(x) = (2x + 1)³ ?",
+  "choix": [
+   "6(2x + 1)²",
+   "3(2x + 1)²",
+   "6(2x + 1)",
+   "2(2x + 1)³"
+  ],
+  "reponse": 0,
+  "explication": "(u³)' = 3u²u' avec u' = 2.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-204",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle est la dérivée de f(x) = ln(x² + 1) ?",
+  "choix": [
+   "1/(x² + 1)",
+   "2x ln(x² + 1)",
+   "x/(x² + 1)",
+   "2x/(x² + 1)"
+  ],
+  "reponse": 3,
+  "explication": "(ln u)' = u'/u.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-205",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle est la dérivée de f(x) = x e^x ?",
+  "choix": [
+   "x e^x",
+   "e^x",
+   "(x - 1)e^x",
+   "(x + 1)e^x"
+  ],
+  "reponse": 3,
+  "explication": "Dérivée d'un produit : e^x + x e^x.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-206",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle est la dérivée de f(x) = (x - 1)/(x + 1) ?",
+  "choix": [
+   "2/(x + 1)²",
+   "-2/(x + 1)²",
+   "1",
+   "0"
+  ],
+  "reponse": 0,
+  "explication": "(u/v)' = (u'v - uv')/v².",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-207",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle est la dérivée de f(x) = cos(3x) ?",
+  "choix": [
+   "-3 sin(3x)",
+   "3 sin(3x)",
+   "-sin(3x)",
+   "-3 cos(3x)"
+  ],
+  "reponse": 0,
+  "explication": "(cos u)' = -u' sin u.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-208",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel est le coefficient directeur de la tangente à la courbe de f(x) = x³ au point d'abscisse 2 ?",
+  "choix": [
+   "8",
+   "6",
+   "12",
+   "3"
+  ],
+  "reponse": 2,
+  "explication": "f'(x) = 3x², donc f'(2) = 12.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-209",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La fonction f(x) = x² - 6x est décroissante sur :",
+  "choix": [
+   "[3 ; +∞[",
+   "]-∞ ; 6]",
+   "[0 ; 6]",
+   "]-∞ ; 3]"
+  ],
+  "reponse": 3,
+  "explication": "f'(x) = 2x - 6 est négative pour x ≤ 3.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-210",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La limite de (x² - 1)/(x - 1) quand x tend vers 1 est :",
+  "choix": [
+   "2",
+   "0",
+   "1",
+   "+∞"
+  ],
+  "reponse": 0,
+  "explication": "On simplifie en x + 1.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-211",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle est la limite de (5x - 2)/(x² + 1) quand x tend vers +∞ ?",
+  "choix": [
+   "5",
+   "0",
+   "-2",
+   "+∞"
+  ],
+  "reponse": 1,
+  "explication": "Le degré du dénominateur l'emporte.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-212",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle est la limite de e^x/x² quand x tend vers +∞ ?",
+  "choix": [
+   "0",
+   "+∞",
+   "1",
+   "1/2"
+  ],
+  "reponse": 1,
+  "explication": "L'exponentielle croît plus vite que toute puissance.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-213",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle est la limite de x ln(x) quand x tend vers 0 par valeurs positives ?",
+  "choix": [
+   "-∞",
+   "1",
+   "0",
+   "+∞"
+  ],
+  "reponse": 2,
+  "explication": "La puissance l'emporte sur le logarithme.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-214",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle est l'asymptote horizontale de f(x) = (3x + 1)/(x - 2) en +∞ ?",
+  "choix": [
+   "x = 2",
+   "y = -1/2",
+   "y = 2",
+   "y = 3"
+  ],
+  "reponse": 3,
+  "explication": "La limite de f en +∞ est 3.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-215",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Laquelle est une primitive de f(x) = 6x² ?",
+  "choix": [
+   "12x",
+   "2x³",
+   "6x³",
+   "3x²"
+  ],
+  "reponse": 1,
+  "explication": "(2x³)' = 6x².",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-216",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Calculer l'intégrale de x² entre 0 et 3.",
+  "choix": [
+   "27",
+   "6",
+   "3",
+   "9"
+  ],
+  "reponse": 3,
+  "explication": "[x³/3] de 0 à 3 vaut 9.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-217",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Calculer l'intégrale de e^x entre 0 et ln 4.",
+  "choix": [
+   "4",
+   "e^4 - 1",
+   "ln 4",
+   "3"
+  ],
+  "reponse": 3,
+  "explication": "e^(ln 4) - e^0 = 3.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-218",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Calculer l'intégrale de cos(x) entre 0 et π/2.",
+  "choix": [
+   "0",
+   "1",
+   "-1",
+   "π/2"
+  ],
+  "reponse": 1,
+  "explication": "sin(π/2) - sin(0) = 1.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-219",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle est la valeur moyenne de f(x) = 2x + 1 sur l'intervalle [0 ; 4] ?",
+  "choix": [
+   "20",
+   "9",
+   "5",
+   "4"
+  ],
+  "reponse": 2,
+  "explication": "L'intégrale vaut 20, divisée par 4.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-220",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel est le conjugué de z = 2 - 5i ?",
+  "choix": [
+   "-2 + 5i",
+   "-2 - 5i",
+   "2 + 5i",
+   "5 - 2i"
+  ],
+  "reponse": 2,
+  "explication": "On change le signe de la partie imaginaire.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-221",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Que vaut (3 + 2i)(3 - 2i) ?",
+  "choix": [
+   "13",
+   "5",
+   "9 - 4i",
+   "9 + 4i"
+  ],
+  "reponse": 0,
+  "explication": "9 - 4i² = 13.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-222",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Que vaut i^2027 ?",
+  "choix": [
+   "i",
+   "-i",
+   "1",
+   "-1"
+  ],
+  "reponse": 1,
+  "explication": "2027 = 4 × 506 + 3, donc i^2027 = i³.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-223",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel est un argument du nombre complexe 1 + i ?",
+  "choix": [
+   "π/2",
+   "π/3",
+   "3π/4",
+   "π/4"
+  ],
+  "reponse": 3,
+  "explication": "La partie réelle et la partie imaginaire sont égales et positives.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-224",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelles sont les solutions de z² + 9 = 0 dans les complexes ?",
+  "choix": [
+   "3 et -3",
+   "3i et -3i",
+   "9i et -9i",
+   "3i seulement"
+  ],
+  "reponse": 1,
+  "explication": "z² = -9.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-225",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le cercle d'équation (x - 2)² + (y + 1)² = 49 a pour rayon :",
+  "choix": [
+   "49",
+   "2",
+   "24,5",
+   "7"
+  ],
+  "reponse": 3,
+  "explication": "r² = 49.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-226",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel est le centre du cercle d'équation x² + y² - 4x + 6y = 0 ?",
+  "choix": [
+   "(-2 ; 3)",
+   "(4 ; -6)",
+   "(-4 ; 6)",
+   "(2 ; -3)"
+  ],
+  "reponse": 3,
+  "explication": "(x - 2)² + (y + 3)² = 13.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-227",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle est la norme du vecteur de coordonnées (2 ; 3 ; 6) ?",
+  "choix": [
+   "11",
+   "7",
+   "49",
+   "√11"
+  ],
+  "reponse": 1,
+  "explication": "√(4 + 9 + 36) = 7.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-228",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "On place 500 000 FCFA à intérêts composés au taux annuel de 4 %. Quel est l'intérêt total après 2 ans ?",
+  "choix": [
+   "40 000 FCFA",
+   "20 800 FCFA",
+   "40 800 FCFA",
+   "44 000 FCFA"
+  ],
+  "reponse": 2,
+  "explication": "500 000 × 1,0816 = 540 800.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-229",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Une population de 10 000 bactéries double toutes les 3 heures. Combien y en a-t-il après 12 heures ?",
+  "choix": [
+   "40 000",
+   "120 000",
+   "80 000",
+   "160 000"
+  ],
+  "reponse": 3,
+  "explication": "Quatre doublements : × 16.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-230",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Un père distribue 45 billes à ses trois enfants. Le deuxième reçoit le double du premier et le troisième le triple du deuxième. Combien reçoit le premier ?",
+  "choix": [
+   "9",
+   "5",
+   "10",
+   "15"
+  ],
+  "reponse": 1,
+  "explication": "a + 2a + 6a = 45 donne a = 5.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-231",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "La somme de deux nombres pairs consécutifs est 90. Quel est le plus petit ?",
+  "choix": [
+   "45",
+   "44",
+   "46",
+   "42"
+  ],
+  "reponse": 1,
+  "explication": "44 + 46 = 90.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-232",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Dans 5 ans, Issa aura le double de l'âge qu'il avait il y a 4 ans. Quel âge a-t-il ?",
+  "choix": [
+   "9 ans",
+   "14 ans",
+   "18 ans",
+   "13 ans"
+  ],
+  "reponse": 3,
+  "explication": "a + 5 = 2(a - 4) donne a = 13.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-233",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Un réservoir plein aux 3/4 contient 45 litres. Quelle est sa capacité ?",
+  "choix": [
+   "33,75 litres",
+   "48 litres",
+   "60 litres",
+   "180 litres"
+  ],
+  "reponse": 2,
+  "explication": "45 ÷ 3 × 4 = 60.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-234",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Moussa dépense le tiers de son argent puis la moitié du reste. Il lui reste 4 000 FCFA. Combien avait-il ?",
+  "choix": [
+   "8 000 FCFA",
+   "12 000 FCFA",
+   "16 000 FCFA",
+   "24 000 FCFA"
+  ],
+  "reponse": 1,
+  "explication": "Il lui reste la moitié des 2/3, soit 1/3 du total.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-235",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Un champ rectangulaire a un périmètre de 140 m. Sa longueur dépasse sa largeur de 10 m. Quelle est son aire ?",
+  "choix": [
+   "1 400 m²",
+   "4 800 m²",
+   "1 200 m²",
+   "1 000 m²"
+  ],
+  "reponse": 2,
+  "explication": "Les dimensions sont 40 m et 30 m.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-236",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "On plante des arbres tous les 5 m le long d'une allée droite de 100 m, aux deux extrémités comprises. Combien d'arbres faut-il ?",
+  "choix": [
+   "20",
+   "19",
+   "25",
+   "21"
+  ],
+  "reponse": 3,
+  "explication": "20 intervalles donnent 21 arbres.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-237",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Un paquet de 12 stylos coûte 900 FCFA et un stylo à l'unité coûte 100 FCFA. Combien économise-t-on en achetant le paquet plutôt que 12 stylos à l'unité ?",
+  "choix": [
+   "300 FCFA",
+   "100 FCFA",
+   "200 FCFA",
+   "800 FCFA"
+  ],
+  "reponse": 0,
+  "explication": "12 × 100 - 900 = 300.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-238",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Un salaire de 150 000 FCFA est augmenté de 5 000 FCFA puis subit une retenue de 10 %. Que reste-t-il ?",
+  "choix": [
+   "140 000 FCFA",
+   "154 500 FCFA",
+   "135 000 FCFA",
+   "139 500 FCFA"
+  ],
+  "reponse": 3,
+  "explication": "155 000 × 0,9 = 139 500.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-239",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel nombre faut-il ajouter au numérateur et au dénominateur de 3/7 pour obtenir 3/5 ?",
+  "choix": [
+   "3",
+   "2",
+   "4",
+   "5"
+  ],
+  "reponse": 0,
+  "explication": "(3 + 3)/(7 + 3) = 6/10 = 3/5.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-240",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel est le plus petit nombre entier positif qui laisse un reste de 1 dans la division par 4, par 5 et par 6, en excluant 1 ?",
+  "choix": [
+   "31",
+   "61",
+   "121",
+   "41"
+  ],
+  "reponse": 1,
+  "explication": "C'est PPCM(4, 5, 6) + 1 = 61.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-241",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Un nombre de deux chiffres a pour somme de chiffres 9. En inversant ses chiffres, on obtient un nombre plus grand de 27. Quel est ce nombre ?",
+  "choix": [
+   "63",
+   "27",
+   "36",
+   "45"
+  ],
+  "reponse": 2,
+  "explication": "36 + 27 = 63.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-242",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Combien vaut 15 % de 60 % de 2 000 ?",
+  "choix": [
+   "1 500",
+   "1 200",
+   "180",
+   "300"
+  ],
+  "reponse": 2,
+  "explication": "60 % de 2 000 = 1 200, puis 15 % de 1 200 = 180.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-243",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Calculer 99 × 101.",
+  "choix": [
+   "10 001",
+   "9 899",
+   "9 999",
+   "10 099"
+  ],
+  "reponse": 2,
+  "explication": "(100 - 1)(100 + 1) = 10 000 - 1.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-244",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Que vaut 2 027² - 2 026² ?",
+  "choix": [
+   "1",
+   "4 053",
+   "4 052",
+   "4 054"
+  ],
+  "reponse": 1,
+  "explication": "(2 027 - 2 026)(2 027 + 2 026).",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-245",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Calculer 1 - (1/2)³.",
+  "choix": [
+   "7/8",
+   "1/8",
+   "-1/8",
+   "5/6"
+  ],
+  "reponse": 0,
+  "explication": "1 - 1/8.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-246",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel est l'inverse de 2 + 1/3 ?",
+  "choix": [
+   "7/3",
+   "1/2",
+   "3/7",
+   "3/5"
+  ],
+  "reponse": 2,
+  "explication": "2 + 1/3 = 7/3.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-247",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel nombre est égal à 3^-2 ?",
+  "choix": [
+   "-9",
+   "1/9",
+   "-6",
+   "9"
+  ],
+  "reponse": 1,
+  "explication": "3^-2 = 1/3².",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-248",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "La racine cubique de 216 est :",
+  "choix": [
+   "72",
+   "36",
+   "6",
+   "8"
+  ],
+  "reponse": 2,
+  "explication": "6 × 6 × 6 = 216.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-249",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Combien de chiffres comporte l'écriture décimale de 10^6 - 1 ?",
+  "choix": [
+   "7",
+   "5",
+   "6",
+   "9"
+  ],
+  "reponse": 2,
+  "explication": "10^6 - 1 = 999 999.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-250",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Un angle et son complémentaire : si l'un vaut le double de l'autre, combien mesure le plus petit ?",
+  "choix": [
+   "60°",
+   "45°",
+   "15°",
+   "30°"
+  ],
+  "reponse": 3,
+  "explication": "a + 2a = 90°.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-251",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Une roue de 70 cm de diamètre fait 100 tours. Avec π = 22/7, quelle distance parcourt-elle ?",
+  "choix": [
+   "110 m",
+   "220 m",
+   "440 m",
+   "22 m"
+  ],
+  "reponse": 1,
+  "explication": "Un tour vaut 2,2 m.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-252",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Une échelle de 5 m est appuyée contre un mur vertical, son pied à 3 m du mur. Quelle hauteur atteint-elle ?",
+  "choix": [
+   "2 m",
+   "4,5 m",
+   "4 m",
+   "8 m"
+  ],
+  "reponse": 2,
+  "explication": "√(25 - 9) = 4.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-253",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Une piscine de 8 m sur 5 m contient de l'eau sur 1,5 m de hauteur. Quel est le volume d'eau en litres ?",
+  "choix": [
+   "6 000",
+   "600",
+   "60 000",
+   "14 500"
+  ],
+  "reponse": 2,
+  "explication": "8 × 5 × 1,5 = 60 m³.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-254",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Dans l'égalité 7/12 = 35/n, quelle est la valeur de n ?",
+  "choix": [
+   "40",
+   "60",
+   "72",
+   "5"
+  ],
+  "reponse": 1,
+  "explication": "Le numérateur est multiplié par 5, le dénominateur aussi.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-255",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel nombre est compris entre 1/3 et 1/2 ?",
+  "choix": [
+   "1/4",
+   "3/5",
+   "2/7",
+   "2/5"
+  ],
+  "reponse": 3,
+  "explication": "2/5 = 0,4.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-256",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Deux nombres ont pour PGCD 6 et pour PPCM 72. L'un vaut 18. Quel est l'autre ?",
+  "choix": [
+   "12",
+   "36",
+   "54",
+   "24"
+  ],
+  "reponse": 3,
+  "explication": "Le produit des deux nombres égale PGCD × PPCM = 432.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-257",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Lequel de ces nombres est un carré parfait ?",
+  "choix": [
+   "1 750",
+   "1 764",
+   "2 000",
+   "1 210"
+  ],
+  "reponse": 1,
+  "explication": "42² = 1 764.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-258",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quelle est la décomposition de 360 en facteurs premiers ?",
+  "choix": [
+   "2² × 3² × 10",
+   "2³ × 3² × 5",
+   "2³ × 45",
+   "2⁴ × 3 × 5"
+  ],
+  "reponse": 1,
+  "explication": "360 = 8 × 9 × 5.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-259",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Un thermomètre passe de -6 °C à 9 °C. De combien de degrés la température a-t-elle monté ?",
+  "choix": [
+   "3",
+   "-15",
+   "12",
+   "15"
+  ],
+  "reponse": 3,
+  "explication": "9 - (-6) = 15.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-260",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel est l'encadrement correct de √40 ?",
+  "choix": [
+   "5 < √40 < 6",
+   "6 < √40 < 7",
+   "7 < √40 < 8",
+   "19 < √40 < 21"
+  ],
+  "reponse": 1,
+  "explication": "36 < 40 < 49.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-261",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quelle est la valeur absolue de -12,5 ?",
+  "choix": [
+   "12,5",
+   "-12,5",
+   "0",
+   "1/12,5"
+  ],
+  "reponse": 0,
+  "explication": "La valeur absolue est la distance à zéro.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-262",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Un prix passe de 8 000 à 6 800 FCFA. Quel est le taux de la réduction ?",
+  "choix": [
+   "15 %",
+   "12 %",
+   "17,6 %",
+   "85 %"
+  ],
+  "reponse": 0,
+  "explication": "1 200 ÷ 8 000 = 0,15.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-263",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "À une élection, un candidat obtient 5 400 voix, soit 45 % des suffrages exprimés. Combien y a-t-il de suffrages exprimés ?",
+  "choix": [
+   "9 900",
+   "2 430",
+   "11 000",
+   "12 000"
+  ],
+  "reponse": 3,
+  "explication": "5 400 ÷ 0,45 = 12 000.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-264",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "On ajoute 2 litres d'eau à 8 litres d'une solution contenant 25 % de sucre (en volume). Quel est le nouveau pourcentage ?",
+  "choix": [
+   "23 %",
+   "27 %",
+   "15 %",
+   "20 %"
+  ],
+  "reponse": 3,
+  "explication": "2 litres de sucre dans 10 litres.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-265",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Un forfait coûte 2 000 FCFA plus 50 FCFA par minute. Pour 5 500 FCFA, combien de minutes a-t-on consommées ?",
+  "choix": [
+   "110",
+   "60",
+   "70",
+   "150"
+  ],
+  "reponse": 2,
+  "explication": "(5 500 - 2 000) ÷ 50 = 70.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-266",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Si 1 kg de mangues coûte 600 FCFA, combien coûtent 2,5 kg ?",
+  "choix": [
+   "1 200 FCFA",
+   "1 500 FCFA",
+   "1 800 FCFA",
+   "850 FCFA"
+  ],
+  "reponse": 1,
+  "explication": "600 × 2,5 = 1 500.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-267",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Avec des provisions prévues pour 30 jours et 40 personnes, combien de jours tient-on avec 50 personnes ?",
+  "choix": [
+   "37,5",
+   "24",
+   "20",
+   "36"
+  ],
+  "reponse": 1,
+  "explication": "30 × 40 ÷ 50 = 24.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-268",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "8 ouvriers travaillant 6 heures par jour terminent un chantier en 15 jours. Combien de jours faut-il à 10 ouvriers travaillant 8 heures par jour ?",
+  "choix": [
+   "9",
+   "12",
+   "16",
+   "25"
+  ],
+  "reponse": 0,
+  "explication": "Le chantier vaut 720 heures-ouvrier ; 720 ÷ 80 = 9.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-269",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Un piéton marche à 5 km/h. Combien de temps met-il pour parcourir 1 250 m ?",
+  "choix": [
+   "25 minutes",
+   "15 minutes",
+   "12 minutes",
+   "20 minutes"
+  ],
+  "reponse": 1,
+  "explication": "1,25 ÷ 5 = 0,25 h.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-270",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Un train de 200 m roulant à 20 m/s traverse entièrement un pont de 400 m. Quelle est la durée de la traversée ?",
+  "choix": [
+   "30 secondes",
+   "20 secondes",
+   "10 secondes",
+   "40 secondes"
+  ],
+  "reponse": 0,
+  "explication": "La distance à parcourir est 600 m.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-271",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Combien de mètres carrés représente 1 are ?",
+  "choix": [
+   "100",
+   "10",
+   "1 000",
+   "10 000"
+  ],
+  "reponse": 0,
+  "explication": "Un are est un carré de 10 m de côté.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-272",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Combien de grammes pèsent 0,035 tonne ?",
+  "choix": [
+   "350",
+   "3 500",
+   "35 000",
+   "350 000"
+  ],
+  "reponse": 2,
+  "explication": "0,035 × 1 000 000 = 35 000.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-273",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quelle est la valeur de x si les angles x et 2x + 30° forment un angle plat ?",
+  "choix": [
+   "60°",
+   "40°",
+   "75°",
+   "50°"
+  ],
+  "reponse": 3,
+  "explication": "3x + 30 = 180.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-274",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Deux angles opposés par le sommet ont des mesures qui sont :",
+  "choix": [
+   "égales",
+   "complémentaires",
+   "supplémentaires",
+   "dans le rapport 1 à 2"
+  ],
+  "reponse": 0,
+  "explication": "C'est une propriété des droites sécantes.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-275",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel quadrilatère a des diagonales de même longueur, perpendiculaires et de même milieu ?",
+  "choix": [
+   "le rectangle",
+   "le losange",
+   "le carré",
+   "le trapèze"
+  ],
+  "reponse": 2,
+  "explication": "Seul le carré réunit ces trois propriétés.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-276",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Dans un cercle, un triangle inscrit dont un côté est un diamètre est :",
+  "choix": [
+   "équilatéral",
+   "rectangle",
+   "isocèle obligatoirement",
+   "obtusangle"
+  ],
+  "reponse": 1,
+  "explication": "L'angle inscrit qui intercepte un demi-cercle est droit.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-277",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Un angle au centre mesure 80°. Combien mesure l'angle inscrit qui intercepte le même arc ?",
+  "choix": [
+   "40°",
+   "80°",
+   "160°",
+   "100°"
+  ],
+  "reponse": 0,
+  "explication": "L'angle inscrit vaut la moitié de l'angle au centre.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-278",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Les côtés d'un triangle sont multipliés par 3. Son aire est multipliée par :",
+  "choix": [
+   "3",
+   "9",
+   "6",
+   "27"
+  ],
+  "reponse": 1,
+  "explication": "L'aire varie comme le carré du rapport.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-279",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quelle est la hauteur d'un triangle équilatéral de côté 6 cm ?",
+  "choix": [
+   "3√3 cm",
+   "6√3 cm",
+   "3 cm",
+   "3√2 cm"
+  ],
+  "reponse": 0,
+  "explication": "h = côté × √3/2.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-280",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "L'aire d'une sphère de rayon 5 cm est :",
+  "choix": [
+   "25π cm²",
+   "500π/3 cm²",
+   "20π cm²",
+   "100π cm²"
+  ],
+  "reponse": 3,
+  "explication": "A = 4πr².",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-281",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Un cylindre de rayon 2 m et de hauteur 5 m a une aire latérale de :",
+  "choix": [
+   "20π m²",
+   "10π m²",
+   "28π m²",
+   "40π m²"
+  ],
+  "reponse": 0,
+  "explication": "2πrh = 20π.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-282",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quelle est la pente d'une route qui monte de 30 m pour un déplacement horizontal de 500 m ?",
+  "choix": [
+   "3 %",
+   "6 %",
+   "16,7 %",
+   "0,6 %"
+  ],
+  "reponse": 1,
+  "explication": "30 ÷ 500 = 0,06.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-283",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Le point M(2 ; 7) appartient à laquelle de ces droites ?",
+  "choix": [
+   "y = 2x + 7",
+   "y = 4x - 1",
+   "y = 3x - 1",
+   "y = x + 4"
+  ],
+  "reponse": 1,
+  "explication": "4 × 2 - 1 = 7.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-284",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Les droites d'équations y = 5x - 2 et y = 5x + 4 sont :",
+  "choix": [
+   "confondues",
+   "strictement parallèles",
+   "perpendiculaires",
+   "sécantes en un seul point"
+  ],
+  "reponse": 1,
+  "explication": "Même coefficient directeur, ordonnées à l'origine différentes.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-285",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Une série a pour effectifs : la note 8 obtenue 3 fois, la note 12 obtenue 5 fois, la note 15 obtenue 2 fois. Quelle est la moyenne ?",
+  "choix": [
+   "11,67",
+   "12",
+   "10,5",
+   "11,4"
+  ],
+  "reponse": 3,
+  "explication": "(24 + 60 + 30) ÷ 10 = 11,4.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-286",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La médiane d'une série de 40 valeurs rangées par ordre croissant est la moyenne des valeurs de rang :",
+  "choix": [
+   "19 et 20",
+   "20 et 21",
+   "21 et 22",
+   "1 et 40"
+  ],
+  "reponse": 1,
+  "explication": "Pour un effectif pair n, on prend les rangs n/2 et n/2 + 1.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-287",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La fréquence d'une modalité est 0,15 pour un effectif total de 240. Quel est son effectif ?",
+  "choix": [
+   "24",
+   "16",
+   "54",
+   "36"
+  ],
+  "reponse": 3,
+  "explication": "240 × 0,15 = 36.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-288",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "On lance deux dés. Quelle est la probabilité d'obtenir un double ?",
+  "choix": [
+   "1/36",
+   "1/12",
+   "1/3",
+   "1/6"
+  ],
+  "reponse": 3,
+  "explication": "6 doubles sur 36 issues.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-289",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "On lance deux dés. Quelle est la probabilité que le produit des deux résultats soit impair ?",
+  "choix": [
+   "1/4",
+   "1/2",
+   "1/3",
+   "3/4"
+  ],
+  "reponse": 0,
+  "explication": "Il faut deux résultats impairs : 1/2 × 1/2.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-290",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Dans une urne de 20 boules numérotées de 1 à 20, on en tire une. Probabilité que son numéro soit premier ?",
+  "choix": [
+   "1/2",
+   "7/20",
+   "9/20",
+   "2/5"
+  ],
+  "reponse": 3,
+  "explication": "Les premiers sont 2, 3, 5, 7, 11, 13, 17, 19.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-291",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Dans un groupe, 60 % lisent le journal A, 30 % le journal B et 20 % les deux. Quelle est la probabilité qu'une personne ne lise aucun des deux ?",
+  "choix": [
+   "0,1",
+   "0,3",
+   "0,5",
+   "0,7"
+  ],
+  "reponse": 1,
+  "explication": "1 - (0,6 + 0,3 - 0,2) = 0,3.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-292",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Avec P(A et B) = 0,12 et P(A) = 0,4, quelle est la probabilité de B sachant A ?",
+  "choix": [
+   "0,48",
+   "0,28",
+   "0,3",
+   "0,52"
+  ],
+  "reponse": 2,
+  "explication": "0,12 ÷ 0,4 = 0,3.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-293",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Un jeu rapporte 600 FCFA avec la probabilité 1/6 et rien sinon. La mise est de 150 FCFA. Quelle est l'espérance de gain net ?",
+  "choix": [
+   "100 FCFA",
+   "-50 FCFA",
+   "450 FCFA",
+   "0 FCFA"
+  ],
+  "reponse": 1,
+  "explication": "600/6 - 150 = -50.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-294",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Combien de binômes différents peut-on former dans un groupe de 12 personnes ?",
+  "choix": [
+   "66",
+   "132",
+   "144",
+   "24"
+  ],
+  "reponse": 0,
+  "explication": "12 × 11 ÷ 2 = 66.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-295",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "De combien de façons 4 personnes peuvent-elles s'asseoir autour d'une table ronde, les rotations étant identiques ?",
+  "choix": [
+   "24",
+   "6",
+   "4",
+   "12"
+  ],
+  "reponse": 1,
+  "explication": "(4 - 1)! = 6.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-296",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Que vaut le coefficient de x² dans le développement de (1 + x)^5 ?",
+  "choix": [
+   "10",
+   "5",
+   "20",
+   "2"
+  ],
+  "reponse": 0,
+  "explication": "C'est C(5,2) = 10.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-297",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Une suite arithmétique a pour termes u1 = 7 et u2 = 11. Que vaut la somme u1 + ... + u10 ?",
+  "choix": [
+   "430",
+   "220",
+   "250",
+   "270"
+  ],
+  "reponse": 2,
+  "explication": "u10 = 43, puis 10 × (7 + 43) ÷ 2 = 250.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-298",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Trois nombres x, 12 et 18 forment dans cet ordre une suite géométrique. Que vaut x ?",
+  "choix": [
+   "6",
+   "9",
+   "8",
+   "10"
+  ],
+  "reponse": 2,
+  "explication": "x = 12² ÷ 18 = 8.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-299",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Trois nombres 5, x et 17 forment dans cet ordre une suite arithmétique. Que vaut x ?",
+  "choix": [
+   "12",
+   "10",
+   "11",
+   "22"
+  ],
+  "reponse": 2,
+  "explication": "x est la moyenne de 5 et 17.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-300",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La suite de terme général un = n² - n est, pour n ≥ 1 :",
+  "choix": [
+   "décroissante",
+   "constante",
+   "géométrique",
+   "croissante"
+  ],
+  "reponse": 3,
+  "explication": "u(n+1) - un = 2n, positif.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-301",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Que vaut la somme infinie 1 + 1/3 + 1/9 + 1/27 + ... ?",
+  "choix": [
+   "3/2",
+   "4/3",
+   "2",
+   "3"
+  ],
+  "reponse": 0,
+  "explication": "1 ÷ (1 - 1/3) = 3/2.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-302",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "L'équation différentielle y' = 2y, avec y(0) = 3, a pour solution :",
+  "choix": [
+   "y = 2e^(3x)",
+   "y = 3 + 2x",
+   "y = e^(2x) + 3",
+   "y = 3e^(2x)"
+  ],
+  "reponse": 3,
+  "explication": "Les solutions sont de la forme Ce^(2x).",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-303",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La fonction f(x) = x³ - 3x admet un maximum local en :",
+  "choix": [
+   "x = 1",
+   "x = 0",
+   "x = -1",
+   "x = 3"
+  ],
+  "reponse": 2,
+  "explication": "f'(x) = 3x² - 3 passe du positif au négatif en -1.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-304",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle est la dérivée seconde de f(x) = x⁴ ?",
+  "choix": [
+   "4x³",
+   "24x",
+   "12x²",
+   "12x"
+  ],
+  "reponse": 2,
+  "explication": "On dérive deux fois : 4x³ puis 12x².",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-305",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Résoudre : ln(x) + ln(x - 3) = ln(10).",
+  "choix": [
+   "x = -2",
+   "x = 5 ou x = -2",
+   "x = 13/2",
+   "x = 5"
+  ],
+  "reponse": 3,
+  "explication": "x(x - 3) = 10 avec x > 3.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-306",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel est le plus petit entier n tel que 2^n dépasse 1 000 ?",
+  "choix": [
+   "9",
+   "11",
+   "500",
+   "10"
+  ],
+  "reponse": 3,
+  "explication": "2^9 = 512 et 2^10 = 1 024.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-307",
+  "matiere": "math",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Dans le système x + y + z = 6, x - y = -1, z = 3, que vaut y ?",
+  "choix": [
+   "2",
+   "1",
+   "3",
+   "4"
+  ],
+  "reponse": 0,
+  "explication": "x + y = 3 et y = x + 1.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-308",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Les dimensions d'un rectangle ont pour somme 17 cm et pour produit 60 cm². Quelle est la plus grande dimension ?",
+  "choix": [
+   "10 cm",
+   "15 cm",
+   "12 cm",
+   "5 cm"
+  ],
+  "reponse": 2,
+  "explication": "5 et 12 conviennent.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-309",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "La moitié d'un nombre augmentée de son quart donne 36. Quel est ce nombre ?",
+  "choix": [
+   "27",
+   "48",
+   "72",
+   "54"
+  ],
+  "reponse": 1,
+  "explication": "3/4 du nombre vaut 36.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "math-310",
+  "matiere": "math",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Un nombre augmenté de 20 % vaut 90. Quel est ce nombre ?",
+  "choix": [
+   "72",
+   "70",
+   "108",
+   "75"
+  ],
+  "reponse": 3,
+  "explication": "90 ÷ 1,2 = 75.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ }
+]

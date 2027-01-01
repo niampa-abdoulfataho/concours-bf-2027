@@ -1,0 +1,141 @@
+/* Feuille d'examen : encre, vert et correction rouge. Aucune police à télécharger. */
+:root {
+  --encre: #14213d;
+  --vert: #0f5c3f;
+  --rouge: #a8231c;
+  --etoile: #f2b705;
+  --papier: #ffffff;
+  --fond: #eef1f3;
+  --ligne: #c5ced6;
+  --gris: #4d5b6c;
+  --titre: "Noto Serif", Georgia, serif;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body {
+  margin: 0;
+  background: var(--fond);
+  color: var(--encre);
+  font: 1.0625rem/1.5 Roboto, system-ui, sans-serif;
+  overflow-wrap: anywhere;
+}
+h1, h2, h3 { font-family: var(--titre); line-height: 1.25; margin: 0 0 .5rem; }
+h1 { font-size: 1.45rem; }
+h2 { font-size: 1.15rem; margin-top: 1.75rem; }
+h3 { font-size: 1rem; }
+p { margin: 0 0 .75rem; }
+a { color: var(--vert); }
+:focus-visible { outline: 3px solid var(--etoile); outline-offset: 2px; }
+main:focus { outline: none; }
+
+.entete {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .25rem 1rem;
+  padding: .7rem 1rem;
+  background: var(--vert); color: var(--papier);
+  border-bottom: 4px solid var(--rouge);
+}
+.entete_titre { margin: 0; font-family: var(--titre); font-weight: 700; }
+.entete_titre::before { content: "★ "; color: var(--etoile); }
+.entete_concours { color: var(--papier); min-height: 2.75rem; display: inline-flex; align-items: center; }
+
+main { max-width: 40rem; margin: 0 auto; padding: 1.25rem 1rem 6rem; }
+
+.bandeau { margin: 0; padding: .6rem 1rem; background: #fdf1c7; border-bottom: 1px solid #d9b84a; font-size: .95rem; }
+.discret { color: var(--gris); font-size: .93rem; }
+.alerte { border-left: 4px solid var(--rouge); padding-left: .75rem; }
+
+/* Listes réglées, comme une feuille d'épreuves. */
+.liste { list-style: none; margin: 0; padding: 0; background: var(--papier); border: 1px solid var(--ligne); border-radius: 4px; }
+.liste li + li { border-top: 1px solid var(--ligne); }
+.ligne {
+  display: flex; align-items: center; justify-content: space-between; gap: .75rem;
+  width: 100%; min-height: 3.5rem; padding: .7rem .9rem;
+  background: none; border: 0; color: inherit; font: inherit; text-align: left; cursor: pointer;
+}
+.ligne:disabled { cursor: default; color: var(--gris); }
+.ligne small { color: var(--gris); font-size: .88rem; flex: 0 0 auto; }
+
+.bouton {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 3rem; padding: .5rem 1.1rem;
+  border: 2px solid var(--vert); border-radius: 4px;
+  background: var(--vert); color: var(--papier);
+  font: inherit; font-weight: 600; text-decoration: none; cursor: pointer;
+}
+.bouton.secondaire { background: var(--papier); color: var(--vert); }
+.bouton:disabled { opacity: .45; cursor: default; }
+.actions { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1rem; }
+.actions .bouton { flex: 1 1 9rem; }
+
+/* Bulles A à D d'une feuille de réponses : l'élément signature. */
+.question { font-family: var(--titre); font-size: 1.15rem; font-weight: 400; }
+.choix { display: grid; gap: .5rem; margin: 1rem 0; }
+.choix button {
+  display: grid; grid-template-columns: 2.1rem 1fr; align-items: center; gap: .75rem;
+  min-height: 3.5rem; padding: .6rem .75rem;
+  background: var(--papier); color: var(--encre);
+  border: 1px solid var(--ligne); border-radius: 4px;
+  font: inherit; text-align: left; cursor: pointer;
+}
+.choix button:disabled { cursor: default; }
+.bulle {
+  display: grid; place-items: center; width: 2.1rem; height: 2.1rem;
+  border: 2px solid var(--encre); border-radius: 50%; font-size: .9rem; font-weight: 700;
+}
+.choix [aria-pressed="true"] { border-color: var(--encre); }
+.choix [aria-pressed="true"] .bulle { background: var(--encre); color: var(--papier); }
+.choix .juste { border: 2px solid var(--vert); background: #e5f2ec; }
+.choix .juste .bulle { background: var(--vert); border-color: var(--vert); color: var(--papier); }
+.choix .faux { border: 2px solid var(--rouge); background: #fbeae8; }
+.choix .faux .bulle { background: var(--rouge); border-color: var(--rouge); color: var(--papier); }
+.correction { border-left: 4px solid var(--vert); padding-left: .8rem; }
+.correction.faux { border-color: var(--rouge); }
+.lien_bouton { background: none; border: 0; padding: .6rem 0; min-height: 2.75rem; color: var(--vert); font: inherit; text-decoration: underline; cursor: pointer; }
+
+.chrono {
+  position: sticky; top: 0; z-index: 2;
+  display: flex; justify-content: space-between; gap: 1rem;
+  margin: -1.25rem -1rem 1rem; padding: .6rem 1rem;
+  background: var(--encre); color: var(--papier);
+  font-variant-numeric: tabular-nums;
+}
+.chrono strong { font-size: 1.15rem; }
+.grille { display: grid; grid-template-columns: repeat(auto-fill, minmax(2.6rem, 1fr)); gap: .4rem; margin: .75rem 0; }
+.grille button {
+  aspect-ratio: 1; border-radius: 50%; border: 2px solid var(--ligne);
+  background: var(--papier); color: var(--encre); font: inherit; font-size: .9rem; cursor: pointer;
+}
+.grille .remplie { background: var(--encre); border-color: var(--encre); color: var(--papier); }
+.grille [aria-current="true"] { outline: 3px solid var(--etoile); }
+
+.note { font-family: var(--titre); font-size: 2.2rem; font-weight: 700; color: var(--rouge); margin: 0; }
+table { width: 100%; border-collapse: collapse; background: var(--papier); font-size: .95rem; }
+th, td { border: 1px solid var(--ligne); padding: .5rem .6rem; text-align: left; }
+td:not(:first-child), th:not(:first-child) { text-align: right; }
+
+details { background: var(--papier); border: 1px solid var(--ligne); border-radius: 4px; padding: 0 .9rem; margin-bottom: .5rem; }
+summary { padding: .85rem 0; min-height: 3rem; cursor: pointer; font-weight: 600; }
+details ul { padding-left: 1.2rem; }
+details li { margin-bottom: .5rem; }
+
+label { display: block; font-weight: 600; margin-bottom: .3rem; }
+input[type="search"] { width: 100%; min-height: 3rem; margin-bottom: .5rem; padding: .4rem .6rem; font: inherit; border: 1px solid var(--gris); border-radius: 4px; }
+.categorie { padding: 0 .5rem; }
+.categorie .liste { margin-bottom: .5rem; }
+input[type="number"] { width: 8rem; min-height: 3rem; padding: .4rem .6rem; font: inherit; border: 1px solid var(--gris); border-radius: 4px; }
+
+.onglets {
+  position: fixed; inset: auto 0 0 0; z-index: 3;
+  display: grid; grid-template-columns: repeat(4, 1fr);
+  background: var(--papier); border-top: 1px solid var(--ligne);
+  padding-bottom: env(safe-area-inset-bottom);
+}
+.onglets a {
+  display: flex; align-items: center; justify-content: center; text-align: center;
+  min-height: 3.75rem; padding: .25rem; font-size: .85rem; line-height: 1.2;
+  color: var(--gris); text-decoration: none; border-top: 3px solid transparent;
+  overflow-wrap: normal;
+}
+.onglets a[aria-current="page"] { color: var(--vert); border-top-color: var(--vert); font-weight: 700; }
+@media (prefers-reduced-motion: no-preference) { .choix button { transition: background-color .15s; } }

@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#0f5c3f">
+  <meta name="description" content="Réviser les concours directs du Burkina Faso, session 2027, même sans connexion.">
+  <title>Concours directs 2027</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icones/icone-192.png">
+  <link rel="apple-touch-icon" href="icones/icone-192.png">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <header class="entete">
+    <p class="entete_titre">Concours directs 2027</p>
+    <a class="entete_concours" id="lien_concours" href="#concours" hidden></a>
+  </header>
+  <div id="bandeaux" aria-live="polite"></div>
+  <main id="contenu" tabindex="-1">
+    <p>Chargement…</p>
+    <noscript><p>Active JavaScript dans le navigateur pour utiliser l'application.</p></noscript>
+  </main>
+  <nav class="onglets" aria-label="Rubriques">
+    <a href="#accueil" data-onglet="accueil">S'entraîner</a>
+    <a href="#examen" data-onglet="examen">Concours blanc</a>
+    <a href="#fiches" data-onglet="fiches">Fiches</a>
+    <a href="#suivi" data-onglet="suivi">Suivi</a>
+  </nav>
+</body>
+</html>

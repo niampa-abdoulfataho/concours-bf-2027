@@ -1,0 +1,556 @@
+{
+ "mis_a_jour": "2027-01-01",
+ "questions": [
+  {
+   "id": "actu-001",
+   "matiere": "actu",
+   "niveaux": [
+    "BEPC",
+    "BAC"
+   ],
+   "question": "Quel est le nom de la première raffinerie d'or du Burkina Faso, inaugurée le 28 septembre 2026 ?",
+   "choix": [
+    "FASO SANYA",
+    "SOBIMAP",
+    "RAFFINOR-BF",
+    "SEM-Faso Sanu"
+   ],
+   "reponse": 2,
+   "explication": "RAFFINOR-BF a été inaugurée le 28 septembre 2026. Sa première phase est prévue pour traiter au moins 164 tonnes d'or par an.",
+   "source": "https://burkina24.com/2026/09/28/souverainete-miniere-le-burkina-faso-inaugure-sa-premiere-raffinerie-dor/",
+   "verifie_le": "2027-01-01"
+  },
+  {
+   "id": "actu-002",
+   "matiere": "actu",
+   "niveaux": [
+    "BEPC",
+    "BAC"
+   ],
+   "question": "Dans quel hôpital le centre de cancérologie inauguré le 16 décembre 2026 est-il installé ?",
+   "choix": [
+    "CHU de Tengandogo",
+    "CHU Yalgado-Ouédraogo",
+    "CHU Souro-Sanou",
+    "CHR de Manga"
+   ],
+   "reponse": 0,
+   "explication": "Le centre de cancérologie du CHU de Tengandogo, à Ouagadougou, a coûté environ 57 milliards de F CFA.",
+   "source": "https://www.sidwaya.info/2026/12/16/inauguration-du-centre-de-cancerologie-du-chu-tengandogo-un-bastion-de-haute-technologie-pour-briser-la-fatalite-du-cancer/",
+   "verifie_le": "2027-01-01"
+  },
+  {
+   "id": "actu-003",
+   "matiere": "actu",
+   "niveaux": [
+    "BEPC",
+    "BAC"
+   ],
+   "question": "Dans quelle ville la première pierre d'un centre hospitalier régional universitaire de 500 lits a-t-elle été posée le 15 décembre 2026 ?",
+   "choix": [
+    "Banfora",
+    "Kaya",
+    "Dédougou",
+    "Fada N'Gourma"
+   ],
+   "reponse": 3,
+   "explication": "Les travaux du CHRU de Fada N'Gourma ont été lancés le 15 décembre 2026, pour un coût d'environ 81 milliards de F CFA hors taxes.",
+   "source": "https://burkina24.com/2026/12/15/sante-au-burkina-faso-le-premier-ministre-lance-la-construction-du-chru-de-500-lits-de-fada-ngourma-pour-un-investissement-de-81-milliards-fcfa/",
+   "verifie_le": "2027-01-01"
+  },
+  {
+   "id": "actu-004",
+   "matiere": "actu",
+   "niveaux": [
+    "BEPC",
+    "BAC"
+   ],
+   "question": "Les présidents de quels pays étaient les invités d'honneur de la fête nationale du 11 décembre 2026 à Ouagadougou ?",
+   "choix": [
+    "Mali, Niger et Tchad",
+    "Ghana, Botswana et Bénin",
+    "Ghana, Togo et Côte d'Ivoire",
+    "Sénégal, Guinée et Bénin"
+   ],
+   "reponse": 1,
+   "explication": "Les présidents Mahama (Ghana), Boko (Botswana) et Wadagni (Bénin) étaient les invités d'honneur.",
+   "source": "https://lefaso.net/Burkina-Faso-Compte-rendu-du-Conseil-des-ministres-du-jeudi-31-decembre-2026",
+   "verifie_le": "2027-01-01"
+  },
+  {
+   "id": "actu-005",
+   "matiere": "actu",
+   "niveaux": [
+    "BEPC",
+    "BAC"
+   ],
+   "question": "Quel fonds le Conseil des ministres du 31 décembre 2026 a-t-il reconduit pour un an à compter du 1er janvier 2027 ?",
+   "choix": [
+    "Le Fonds de développement des arts",
+    "Le Fonds de soutien patriotique",
+    "Le Fonds national pour l'emploi",
+    "Le Fonds d'entretien routier"
+   ],
+   "reponse": 1,
+   "explication": "Le Fonds de soutien patriotique est reconduit pour un an. Ses recettes cumulées dépassaient 784 milliards de F CFA au 13 décembre 2026.",
+   "source": "https://www.minute.bf/burkina-compte-rendu-du-conseil-des-ministres-du-jeudi-31-decembre-2026/",
+   "verifie_le": "2027-01-01"
+  },
+  {
+   "id": "actu-006",
+   "matiere": "actu",
+   "niveaux": [
+    "BEPC",
+    "BAC"
+   ],
+   "question": "À combien est estimé le coût de la feuille de route 2026-2030 du Burkina Faso sur l'intelligence artificielle ?",
+   "choix": [
+    "3 milliards de F CFA",
+    "100 milliards de F CFA",
+    "300 milliards de F CFA",
+    "30 milliards de F CFA"
+   ],
+   "reponse": 3,
+   "explication": "La feuille de route nationale sur l'intelligence artificielle est estimée à 30 milliards de F CFA sur la période 2026-2030.",
+   "source": "https://fr.apanews.net/technologies/burkina-30-milliards-fcfa-pour-developper-lia/",
+   "verifie_le": "2027-01-01"
+  },
+  {
+   "id": "actu-007",
+   "matiere": "actu",
+   "niveaux": [
+    "BEPC",
+    "BAC"
+   ],
+   "question": "Quel domaine vise le projet de loi adopté en Conseil des ministres le 31 décembre 2026 pour lutter notamment contre la désinformation ?",
+   "choix": [
+    "Les plateformes numériques et les réseaux sociaux",
+    "La presse écrite uniquement",
+    "Les salles de cinéma",
+    "Les opérateurs postaux"
+   ],
+   "reponse": 0,
+   "explication": "Le projet de loi encadre les contenus des plateformes numériques et des réseaux sociaux. Il doit encore être examiné par l'Assemblée législative du Peuple.",
+   "source": "https://burkina24.com/2026/12/31/burkina-faso-un-projet-de-loi-pour-encadrer-les-reseaux-sociaux-et-les-plateformes-numeriques/",
+   "verifie_le": "2027-01-01"
+  },
+  {
+   "id": "actu-008",
+   "matiere": "actu",
+   "niveaux": [
+    "BEPC",
+    "BAC"
+   ],
+   "question": "Combien de détenus bénéficient de la grâce accordée à l'occasion du 1er janvier 2027 ?",
+   "choix": [
+    "157",
+    "431",
+    "857",
+    "2 037"
+   ],
+   "reponse": 2,
+   "explication": "Le décret de grâce accorde à 857 détenus des remises totales ou partielles de peine ou des commutations.",
+   "source": "https://www.minute.bf/burkina-compte-rendu-du-conseil-des-ministres-du-jeudi-31-decembre-2026/",
+   "verifie_le": "2027-01-01"
+  },
+  {
+   "id": "actu-009",
+   "matiere": "actu",
+   "niveaux": [
+    "BEPC",
+    "BAC"
+   ],
+   "question": "Le projet de loi transmis à l'Assemblée fin décembre 2026 pour remplacer un texte de 1972 concerne quel secteur ?",
+   "choix": [
+    "L'aviation civile",
+    "Les mines",
+    "Les télécommunications",
+    "Le chemin de fer"
+   ],
+   "reponse": 3,
+   "explication": "Le projet de loi sur le secteur ferroviaire remplace la loi de 1972 relative à la police des chemins de fer.",
+   "source": "https://www.minute.bf/burkina-compte-rendu-du-conseil-des-ministres-du-jeudi-31-decembre-2026/",
+   "verifie_le": "2027-01-01"
+  },
+  {
+   "id": "actu-010",
+   "matiere": "actu",
+   "niveaux": [
+    "BEPC",
+    "BAC"
+   ],
+   "question": "Quel était le pays invité d'honneur de la 18e édition du SIAO, ouverte à Ouagadougou le 30 octobre 2026 ?",
+   "choix": [
+    "Le Ghana",
+    "Le Mali",
+    "Le Niger",
+    "Le Sénégal"
+   ],
+   "reponse": 0,
+   "explication": "Le Ghana était l'invité d'honneur de la 18e édition du Salon international de l'artisanat de Ouagadougou.",
+   "source": "https://www.aa.com.tr/fr/afrique/burkina-faso-le-savoir-faire-des-artisans-africains-c%C3%A9l%C3%A9br%C3%A9-%C3%A0-la-18%C3%A8-%C3%A9dition-du-siao/4113965",
+   "verifie_le": "2027-01-01"
+  },
+  {
+   "id": "actu-011",
+   "matiere": "actu",
+   "niveaux": [
+    "BEPC",
+    "BAC"
+   ],
+   "question": "Depuis la réforme adoptée le 3 décembre 2026, quelle société est autorisée à acheter en exclusivité le coton-graine de la zone Est ?",
+   "choix": [
+    "La SOCOMA",
+    "La SOFITEX",
+    "La SONABHY",
+    "La SONAGESS"
+   ],
+   "reponse": 1,
+   "explication": "Le Conseil des ministres a confié à la Société burkinabè des fibres textiles (SOFITEX) l'achat exclusif du coton-graine dans la zone Est, auparavant attribuée à la SOCOMA.",
+   "source": "https://www.presidencedufaso.bf/conseil-des-ministres-du-3-decembre-2026/",
+   "verifie_le": "2027-01-01"
+  },
+  {
+   "id": "actu-012",
+   "matiere": "actu",
+   "niveaux": [
+    "BEPC",
+    "BAC"
+   ],
+   "question": "Quel établissement public, créé en Conseil des ministres le 24 septembre 2026, est chargé de l'entretien des bâtiments publics ?",
+   "choix": [
+    "FASO KOSAM",
+    "FASO MÊBO",
+    "FASO SANYA",
+    "SOBIMAP"
+   ],
+   "reponse": 2,
+   "explication": "FASO SANYA est un établissement public à caractère administratif chargé de l'entretien des bâtiments publics.",
+   "source": "https://gouvernement.gov.bf/conseil-des-ministres/synthese-du-conseil-des-ministres-du-24-septembre-2026/",
+   "verifie_le": "2027-01-01"
+  },
+  {
+   "id": "actu-013",
+   "matiere": "actu",
+   "niveaux": [
+    "BEPC",
+    "BAC"
+   ],
+   "question": "Selon les décrets du 24 septembre 2026, quelle part minimale de leur budget les ONG doivent-elles consacrer aux investissements directs ?",
+   "choix": [
+    "80 %",
+    "20 %",
+    "50 %",
+    "95 %"
+   ],
+   "reponse": 0,
+   "explication": "Les ONG doivent consacrer au moins 80 % de leur budget global aux investissements directs.",
+   "source": "https://gouvernement.gov.bf/conseil-des-ministres/synthese-du-conseil-des-ministres-du-24-septembre-2026/",
+   "verifie_le": "2027-01-01"
+  },
+  {
+   "id": "actu-014",
+   "matiere": "actu",
+   "niveaux": [
+    "BEPC",
+    "BAC"
+   ],
+   "question": "Qui a pris la présidence de la Confédération des États du Sahel (AES) lors du sommet de Ouagadougou du 23 décembre 2026 ?",
+   "choix": [
+    "Assimi Goïta",
+    "Ibrahim Traoré",
+    "Mahamat Idriss Déby Itno",
+    "Abdourahamane Tiani"
+   ],
+   "reponse": 3,
+   "explication": "Le général Abdourahamane Tiani, du Niger, succède au capitaine Ibrahim Traoré pour un mandat d'un an.",
+   "source": "https://lanouvelletribune.info/2026/12/sommet-de-laes-cedeao-banque-commune-securite-les-decisions-prises-a-ouagadougou/",
+   "verifie_le": "2027-01-01"
+  },
+  {
+   "id": "actu-015",
+   "matiere": "actu",
+   "niveaux": [
+    "BEPC",
+    "BAC"
+   ],
+   "question": "Que désigne le sigle BCID-AES, au coeur d'un protocole adopté au sommet de décembre 2026 ?",
+   "choix": [
+    "Le Bureau de coordination des interventions de défense",
+    "La Brigade de contrôle et d'inspection douanière",
+    "La Banque confédérale pour l'investissement et le développement",
+    "La Banque centrale pour l'intégration et le désendettement"
+   ],
+   "reponse": 2,
+   "explication": "Le sommet de Ouagadougou a adopté un protocole additionnel relatif à la BCID-AES, la Banque confédérale pour l'investissement et le développement.",
+   "source": "https://fr.madar.mr/actualites/sahel/aes-summit-ouagadougou-tiani-confederation-president-protocols-bcid-ecowas-year-three-roadmap-20261223",
+   "verifie_le": "2027-01-01"
+  },
+  {
+   "id": "actu-016",
+   "matiere": "actu",
+   "niveaux": [
+    "BEPC",
+    "BAC"
+   ],
+   "question": "Quel Sénégalais a été désigné en 2026 président de la Commission de la CEDEAO ?",
+   "choix": [
+    "Macky Sall",
+    "Birame Diop",
+    "Amadou Ba",
+    "Omar Alieu Touray"
+   ],
+   "reponse": 1,
+   "explication": "Le général Birame Diop, ancien ministre sénégalais de la Défense, a été désigné en juillet 2026 puis a prêté serment à Abuja en décembre 2026.",
+   "source": "https://fr.allafrica.com/stories/202607200634.html",
+   "verifie_le": "2027-01-01"
+  },
+  {
+   "id": "actu-017",
+   "matiere": "actu",
+   "niveaux": [
+    "BEPC",
+    "BAC"
+   ],
+   "question": "Qui a remporté l'élection présidentielle gambienne de décembre 2026 ?",
+   "choix": [
+    "Ousainou Darboe",
+    "Talib Ahmed Bensouda",
+    "Yahya Jammeh",
+    "Adama Barrow"
+   ],
+   "reponse": 3,
+   "explication": "Adama Barrow a été réélu pour un troisième mandat avec environ 39 % des voix.",
+   "source": "https://africa24tv.com/gambie-adama-barrow-reelu-president-de-la-republique-avec-39-des-voix/",
+   "verifie_le": "2027-01-01"
+  },
+  {
+   "id": "actu-018",
+   "matiere": "actu",
+   "niveaux": [
+    "BEPC",
+    "BAC"
+   ],
+   "question": "Quel président africain a été réélu à l'issue du scrutin du 13 août 2026 en Zambie ?",
+   "choix": [
+    "Hakainde Hichilema",
+    "Edgar Lungu",
+    "Lazarus Chakwera",
+    "Brian Mundubile"
+   ],
+   "reponse": 0,
+   "explication": "Hakainde Hichilema a été réélu avec environ 60 % des voix.",
+   "source": "https://fr.euronews.com/2026/08/18/zambie-hakainde-hichilema-est-reelu-avec-60-des-voix-selon-les-autorites",
+   "verifie_le": "2027-01-01"
+  },
+  {
+   "id": "actu-019",
+   "matiere": "actu",
+   "niveaux": [
+    "BEPC",
+    "BAC"
+   ],
+   "question": "Qui a été réélu président du Cap-Vert en novembre 2026 ?",
+   "choix": [
+    "Ulisses Correia e Silva",
+    "Jorge Carlos Fonseca",
+    "José Maria Neves",
+    "Joana Rosa Amado"
+   ],
+   "reponse": 2,
+   "explication": "José Maria Neves a été réélu dès le premier tour, le 15 novembre 2026, avec près de 64 % des voix.",
+   "source": "https://lesoleil.sn/international/infos-afrique/cap-vert-le-president-sortant-jose-maria-neves-reelu-pour-un-second-mandat/",
+   "verifie_le": "2027-01-01"
+  },
+  {
+   "id": "actu-020",
+   "matiere": "actu",
+   "niveaux": [
+    "BEPC",
+    "BAC"
+   ],
+   "question": "Quel pays a remporté la Coupe d'Afrique des nations féminine en août 2026 ?",
+   "choix": [
+    "Le Nigeria",
+    "Le Cameroun",
+    "Le Maroc",
+    "Le Malawi"
+   ],
+   "reponse": 1,
+   "explication": "Le Cameroun a battu le Malawi 3-0 en finale à Rabat et a remporté son premier titre.",
+   "source": "https://fr.apanews.net/not-to-be-missed/can-feminine-2026-le-cameroun-sacre-champion/",
+   "verifie_le": "2027-01-01"
+  },
+  {
+   "id": "actu-021",
+   "matiere": "actu",
+   "niveaux": [
+    "BEPC",
+    "BAC"
+   ],
+   "question": "Quelle ville a accueilli en 2026 le premier événement olympique organisé en Afrique, les Jeux olympiques de la jeunesse ?",
+   "choix": [
+    "Dakar",
+    "Abidjan",
+    "Le Caire",
+    "Rabat"
+   ],
+   "reponse": 0,
+   "explication": "Les Jeux olympiques de la jeunesse se sont tenus au Sénégal du 31 octobre au 13 novembre 2026.",
+   "source": "https://www.sudradio.fr/sport-rugby/sport/joj-dakar-2026-un-succes-sportif-et-populaire-aux-attentes-largement-depassees-organisateurs",
+   "verifie_le": "2027-01-01"
+  },
+  {
+   "id": "actu-022",
+   "matiere": "actu",
+   "niveaux": [
+    "BEPC",
+    "BAC"
+   ],
+   "question": "Quel virus est responsable de l'épidémie de maladie à virus Ebola qui frappe la République démocratique du Congo en 2026 ?",
+   "choix": [
+    "Le virus Zaïre",
+    "Le virus Soudan",
+    "Le virus Bundibugyo",
+    "Le virus Marburg"
+   ],
+   "reponse": 2,
+   "explication": "L'épidémie en RDC est due au virus Bundibugyo, comme l'indique l'OMS.",
+   "source": "https://www.who.int/fr/news/item/17-12-2026-who-director-general-returns-to-the-democratic-republic-of-the-congo-to-stress-need-for-peace-to-support-the-fight-against-ebola",
+   "verifie_le": "2027-01-01"
+  },
+  {
+   "id": "actu-023",
+   "matiere": "actu",
+   "niveaux": [
+    "BEPC",
+    "BAC"
+   ],
+   "question": "Qui assure l'intérim du Secrétariat général de l'ONU à partir du 1er janvier 2027 ?",
+   "choix": [
+    "Amina Mohammed",
+    "Michelle Bachelet",
+    "Rebeca Grynspan",
+    "Catherine Pollard"
+   ],
+   "reponse": 3,
+   "explication": "La Guyanienne Catherine Pollard est Secrétaire générale par intérim du 1er janvier au 28 février 2027, après la fin du mandat d'António Guterres.",
+   "source": "https://news.un.org/fr/story/2026/12/1160062",
+   "verifie_le": "2027-01-01"
+  },
+  {
+   "id": "actu-024",
+   "matiere": "actu",
+   "niveaux": [
+    "BEPC",
+    "BAC"
+   ],
+   "question": "Quelle équipe a remporté la Coupe du monde de football 2026 ?",
+   "choix": [
+    "L'Argentine",
+    "L'Espagne",
+    "La France",
+    "Le Brésil"
+   ],
+   "reponse": 1,
+   "explication": "L'Espagne a battu l'Argentine 1-0 après prolongation, le 19 juillet 2026.",
+   "source": "https://inside.fifa.com/fr/organisation/news/espagne-remporte-coupe-du-monde-2026-new-york-new-jersey",
+   "verifie_le": "2027-01-01"
+  },
+  {
+   "id": "actu-025",
+   "matiere": "actu",
+   "niveaux": [
+    "BEPC",
+    "BAC"
+   ],
+   "question": "Qui a reçu le prix Nobel de la paix 2026 ?",
+   "choix": [
+    "Denis Mukwege",
+    "Maria Ressa",
+    "Navi Pillay",
+    "Narges Mohammadi"
+   ],
+   "reponse": 2,
+   "explication": "La juriste sud-africaine Navi Pillay, ancienne Haut-Commissaire de l'ONU aux droits de l'homme, est la lauréate 2026.",
+   "source": "https://www.timefrance.fr/monde/nobel-2026-anne-carson-couronnee-en-litterature-navi-pillay-pour-la-paix/",
+   "verifie_le": "2027-01-01"
+  },
+  {
+   "id": "actu-027",
+   "matiere": "actu",
+   "niveaux": [
+    "BEPC",
+    "BAC"
+   ],
+   "question": "Au Sommet de la Francophonie de Phnom Penh, en novembre 2026, qu'a-t-il été décidé pour la direction de l'OIF ?",
+   "choix": [
+    "Élire Juliana Lumumba",
+    "Reporter l'élection d'un an et maintenir Louise Mushikiwabo en poste",
+    "Élire Coumba Bâ",
+    "Élire Dacian Cioloș"
+   ],
+   "reponse": 1,
+   "explication": "Faute de consensus, l'élection est reportée et le mandat de Louise Mushikiwabo est prolongé jusqu'en novembre 2027.",
+   "source": "https://lanouvelletribune.info/2026/11/francophonie-faute-de-consensus-le-mandat-de-mushikiwabo-prolonge-dun-an/",
+   "verifie_le": "2027-01-01"
+  },
+  {
+   "id": "actu-028",
+   "matiere": "actu",
+   "niveaux": [
+    "BEPC",
+    "BAC"
+   ],
+   "question": "Dans quelle ville de Turquie s'est tenue la COP31 sur le climat en novembre 2026 ?",
+   "choix": [
+    "Istanbul",
+    "Ankara",
+    "Izmir",
+    "Antalya"
+   ],
+   "reponse": 3,
+   "explication": "La COP31 s'est tenue à Antalya et s'est achevée le 22 novembre 2026 sans adoption du pacte final proposé.",
+   "source": "https://www.citepa.org/vue-densemble-des-autres-sujets-quelles-sont-les-avancees-a-la-cop-31/",
+   "verifie_le": "2027-01-01"
+  },
+  {
+   "id": "actu-029",
+   "matiere": "actu",
+   "niveaux": [
+    "BEPC",
+    "BAC"
+   ],
+   "question": "Qui a remporté le second tour de l'élection présidentielle brésilienne d'octobre 2026 ?",
+   "choix": [
+    "Luiz Inácio Lula da Silva",
+    "Flávio Bolsonaro",
+    "Jair Bolsonaro",
+    "Michel Temer"
+   ],
+   "reponse": 0,
+   "explication": "Lula a battu Flávio Bolsonaro le 25 octobre 2026 avec environ 51,8 % des suffrages valides.",
+   "source": "https://fr.apanews.net/news/bresil-lula-reelu-avec-5179-des-voix/",
+   "verifie_le": "2027-01-01"
+  },
+  {
+   "id": "actu-030",
+   "matiere": "actu",
+   "niveaux": [
+    "BEPC",
+    "BAC"
+   ],
+   "question": "Quel résultat les élections de mi-mandat de novembre 2026 aux États-Unis ont-elles donné ?",
+   "choix": [
+    "Les républicains ont conservé les deux chambres",
+    "Les démocrates ont pris le contrôle des deux chambres du Congrès",
+    "Les démocrates n'ont gagné que la Chambre des représentants",
+    "Les démocrates n'ont gagné que le Sénat"
+   ],
+   "reponse": 1,
+   "explication": "Les démocrates ont remporté la majorité à la Chambre des représentants et au Sénat le 3 novembre 2026.",
+   "source": "https://www.leclubdesjuristes.com/en-bref/etats-unis-resultats-des-midterms-2026-18242/",
+   "verifie_le": "2027-01-01"
+  }
+ ]
+}

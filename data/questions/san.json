@@ -1,0 +1,564 @@
+[
+ {
+  "id": "san-001",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Au Burkina Faso, quel sigle désigne la formation sanitaire de premier niveau la plus proche des populations ?",
+  "choix": [
+   "OMS",
+   "CHR",
+   "CHU",
+   "CSPS"
+  ],
+  "reponse": 3,
+  "explication": "Le Centre de santé et de promotion sociale est la base de la pyramide des soins.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-002",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel est l'agent responsable du paludisme ?",
+  "choix": [
+   "Un champignon du genre Candida",
+   "Une bactérie du genre Vibrio",
+   "Un parasite du genre Plasmodium",
+   "Un virus de la famille des coronavirus"
+  ],
+  "reponse": 2,
+  "explication": "Le paludisme est dû à des parasites Plasmodium.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-003",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Le paludisme est principalement transmis par :",
+  "choix": [
+   "la poignée de main",
+   "la piqûre d'un moustique anophèle femelle",
+   "la mouche tsé-tsé",
+   "l'air respiré"
+  ],
+  "reponse": 1,
+  "explication": "L'anophèle femelle infectée transmet le parasite lors d'un repas de sang.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-004",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel moyen protège le mieux contre les piqûres de moustiques pendant le sommeil ?",
+  "choix": [
+   "Le port d'un chapeau",
+   "La moustiquaire imprégnée d'insecticide",
+   "La fermeture des yeux",
+   "La prise de vitamine C"
+  ],
+  "reponse": 1,
+  "explication": "La moustiquaire imprégnée fait barrière et tue ou repousse les moustiques.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-005",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Le vaccin BCG protège principalement contre :",
+  "choix": [
+   "la rougeole",
+   "les formes graves de la tuberculose",
+   "la fièvre jaune",
+   "le tétanos"
+  ],
+  "reponse": 1,
+  "explication": "Le BCG, administré tôt dans la vie, réduit le risque de formes graves de tuberculose chez l'enfant.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-006",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Le choléra est causé par :",
+  "choix": [
+   "un virus à ARN",
+   "une bactérie, Vibrio cholerae",
+   "un ver intestinal",
+   "un parasite Plasmodium"
+  ],
+  "reponse": 1,
+  "explication": "Le choléra se transmet surtout par l'eau et les aliments contaminés.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-007",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quelle mesure prévient le mieux les maladies diarrhéiques ?",
+  "choix": [
+   "Éviter toute vaccination",
+   "Dormir sans moustiquaire",
+   "Se laver les mains au savon et consommer de l'eau potable",
+   "Porter des lunettes"
+  ],
+  "reponse": 2,
+  "explication": "L'hygiène des mains, l'eau potable et l'assainissement limitent la transmission.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-008",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Le premier traitement de la déshydratation modérée due à la diarrhée est :",
+  "choix": [
+   "un antibiotique systématique",
+   "la suppression de toute boisson",
+   "un bain chaud",
+   "la réhydratation par voie orale avec des sels (SRO)"
+  ],
+  "reponse": 3,
+  "explication": "La solution de réhydratation orale remplace l'eau et les sels perdus.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-009",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "L'OMS recommande l'allaitement maternel exclusif pendant :",
+  "choix": [
+   "les 12 premiers mois",
+   "les 24 premiers mois",
+   "les 6 premiers mois",
+   "les 2 premières semaines"
+  ],
+  "reponse": 2,
+  "explication": "Après six mois, on ajoute des aliments de complément en poursuivant l'allaitement.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-010",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel virus est responsable du sida ?",
+  "choix": [
+   "Le VIH",
+   "Le poliovirus",
+   "Le virus de la rougeole",
+   "Le VHB"
+  ],
+  "reponse": 0,
+  "explication": "Le virus de l'immunodéficience humaine attaque le système immunitaire.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-011",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Lequel de ces actes ne transmet pas le VIH ?",
+  "choix": [
+   "La transmission de la mère à l'enfant sans traitement",
+   "Le partage d'une seringue",
+   "Serrer la main d'une personne",
+   "Un rapport sexuel non protégé"
+  ],
+  "reponse": 2,
+  "explication": "Le VIH ne se transmet pas par les contacts sociaux ordinaires.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-012",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La température corporelle normale d'un adulte est d'environ :",
+  "choix": [
+   "40 °C",
+   "42 °C",
+   "32 °C",
+   "37 °C"
+  ],
+  "reponse": 3,
+  "explication": "Elle varie légèrement autour de 37 °C.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-013",
+  "matiere": "san",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Au repos, la fréquence cardiaque habituelle d'un adulte se situe entre :",
+  "choix": [
+   "120 et 160 battements par minute",
+   "60 et 100 battements par minute",
+   "10 et 30 battements par minute",
+   "180 et 220 battements par minute"
+  ],
+  "reponse": 1,
+  "explication": "En dehors de cet intervalle, on parle en général de bradycardie ou de tachycardie.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-014",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel organe assure les échanges gazeux entre l'air et le sang ?",
+  "choix": [
+   "Le rein",
+   "La rate",
+   "Le poumon",
+   "Le foie"
+  ],
+  "reponse": 2,
+  "explication": "Les alvéoles pulmonaires font passer l'oxygène dans le sang et rejettent le dioxyde de carbone.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-015",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel organe filtre le sang et produit l'urine ?",
+  "choix": [
+   "L'estomac",
+   "Le cœur",
+   "Le pancréas",
+   "Le rein"
+  ],
+  "reponse": 3,
+  "explication": "Les reins éliminent les déchets et règlent l'eau et les sels.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-016",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "L'insuline, qui fait baisser la glycémie, est produite par :",
+  "choix": [
+   "la thyroïde",
+   "le pancréas",
+   "le poumon",
+   "le rein"
+  ],
+  "reponse": 1,
+  "explication": "Les cellules bêta du pancréas sécrètent l'insuline.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-017",
+  "matiere": "san",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Les globules rouges transportent principalement l'oxygène grâce à :",
+  "choix": [
+   "l'insuline",
+   "la mélanine",
+   "la kératine",
+   "l'hémoglobine"
+  ],
+  "reponse": 3,
+  "explication": "L'hémoglobine fixe l'oxygène dans les poumons et le libère dans les tissus.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-018",
+  "matiere": "san",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Pour une transfusion de globules rouges en urgence, le groupe dit donneur universel est :",
+  "choix": [
+   "A positif",
+   "AB positif",
+   "B négatif",
+   "O négatif"
+  ],
+  "reponse": 3,
+  "explication": "Les globules O négatif ne portent ni antigènes A et B ni l'antigène Rhésus D.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-019",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La carence en fer provoque fréquemment :",
+  "choix": [
+   "le rachitisme",
+   "une anémie",
+   "un goitre",
+   "le scorbut"
+  ],
+  "reponse": 1,
+  "explication": "Le fer est nécessaire à la fabrication de l'hémoglobine.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-020",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La carence en iode peut provoquer :",
+  "choix": [
+   "un goitre",
+   "la cécité des rivières",
+   "le scorbut",
+   "une anémie par manque de fer"
+  ],
+  "reponse": 0,
+  "explication": "L'iode est indispensable aux hormones thyroïdiennes.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-021",
+  "matiere": "san",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La carence en vitamine C provoque :",
+  "choix": [
+   "le goitre",
+   "le béribéri",
+   "le scorbut",
+   "le rachitisme"
+  ],
+  "reponse": 2,
+  "explication": "Le scorbut se manifeste notamment par des saignements des gencives.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-022",
+  "matiere": "san",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La chaîne du froid des vaccins courants impose le plus souvent une conservation entre :",
+  "choix": [
+   "+2 °C et +8 °C",
+   "+15 °C et +25 °C",
+   "+30 °C et +37 °C",
+   "+10 °C et +20 °C"
+  ],
+  "reponse": 0,
+  "explication": "La plupart des vaccins de routine perdent leur efficacité s'ils sont exposés à la chaleur ou, pour certains, au gel.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-023",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La méningite est une inflammation :",
+  "choix": [
+   "des membranes qui entourent le cerveau et la moelle épinière",
+   "de l'enveloppe du cœur",
+   "de la paroi de l'estomac",
+   "des articulations"
+  ],
+  "reponse": 0,
+  "explication": "Les méninges sont les enveloppes du système nerveux central. Le Burkina Faso appartient à la ceinture africaine de la méningite.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-024",
+  "matiere": "san",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "L'asepsie consiste à :",
+  "choix": [
+   "empêcher l'introduction de microbes",
+   "détruire les microbes déjà présents sur une plaie",
+   "mesurer la tension",
+   "endormir le patient"
+  ],
+  "reponse": 0,
+  "explication": "L'asepsie est préventive. L'antisepsie détruit ou inhibe les microbes présents sur les tissus vivants.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-025",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Après une piqûre avec une aiguille, il ne faut pas :",
+  "choix": [
+   "remettre le capuchon à la main sur l'aiguille usagée",
+   "se laver les mains",
+   "jeter l'aiguille dans une boîte de sécurité",
+   "porter des gants pour les soins"
+  ],
+  "reponse": 0,
+  "explication": "Le recapuchonnage expose à la blessure. L'aiguille usagée va directement dans un conteneur de sécurité.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-026",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "En cas de morsure par un chien suspect, le premier geste est de :",
+  "choix": [
+   "attendre l'apparition de signes",
+   "laver longuement la plaie à l'eau et au savon puis consulter en urgence",
+   "appliquer de la terre sur la plaie",
+   "recoudre soi-même la plaie"
+  ],
+  "reponse": 1,
+  "explication": "Le lavage immédiat réduit le risque de rage, et un traitement médical préventif doit être évalué sans attendre.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-027",
+  "matiere": "san",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Une personne inconsciente qui respire normalement, sans traumatisme suspecté, doit être placée :",
+  "choix": [
+   "en position latérale de sécurité",
+   "à plat ventre le visage au sol",
+   "assise la tête en avant",
+   "debout contre un mur"
+  ],
+  "reponse": 0,
+  "explication": "La position latérale de sécurité évite l'obstruction des voies aériennes.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-028",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Le tétanos se contracte le plus souvent par :",
+  "choix": [
+   "la consommation d'eau salée",
+   "la toux d'un malade",
+   "la piqûre d'un anophèle",
+   "la contamination d'une plaie"
+  ],
+  "reponse": 3,
+  "explication": "La bactérie du tétanos, présente dans le sol, pénètre par une blessure. La vaccination protège.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-029",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La santé est définie par l'OMS comme un état de complet bien-être :",
+  "choix": [
+   "physique, mental et social",
+   "physique uniquement",
+   "financier et professionnel",
+   "scolaire et religieux"
+  ],
+  "reponse": 0,
+  "explication": "L'OMS précise que la santé ne consiste pas seulement en une absence de maladie ou d'infirmité.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-030",
+  "matiere": "san",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Une maladie endémique est une maladie :",
+  "choix": [
+   "qui touche uniquement une personne",
+   "qui a disparu du monde",
+   "présente de façon habituelle dans une région",
+   "qui se répand sur tous les continents en même temps"
+  ],
+  "reponse": 2,
+  "explication": "L'épidémie est une hausse inhabituelle des cas et la pandémie une épidémie étendue au monde.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ }
+]

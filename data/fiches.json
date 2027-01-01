@@ -1,0 +1,470 @@
+[
+ {
+  "matiere": "cg",
+  "titre": "Burkina Faso : repères géographiques",
+  "points": [
+   "Pays enclavé d'Afrique de l'Ouest, environ 274 000 km², capitale Ouagadougou.",
+   "Six voisins : Mali, Niger, Bénin, Togo, Ghana, Côte d'Ivoire.",
+   "Principaux cours d'eau : Mouhoun (ex Volta Noire), Nakambé (ex Volta Blanche), Nazinon (ex Volta Rouge), Comoé.",
+   "Point culminant : le mont Ténakourou.",
+   "Depuis le découpage adopté le 2 juillet 2025 : 17 régions et 47 provinces.",
+   "Recensement de 2019 : environ 20,5 millions d'habitants."
+  ]
+ },
+ {
+  "matiere": "cg",
+  "titre": "Burkina Faso : les grandes dates",
+  "points": [
+   "1919 : création de la colonie de Haute-Volta ; supprimée en 1932, reconstituée en 1947.",
+   "11 décembre 1958 : proclamation de la République.",
+   "5 août 1960 : indépendance, avec Maurice Yaméogo à la présidence.",
+   "3 janvier 1966 : soulèvement populaire, Sangoulé Lamizana au pouvoir.",
+   "4 août 1983 : début de la Révolution avec Thomas Sankara ; 4 août 1984 : la Haute-Volta devient le Burkina Faso.",
+   "15 octobre 1987 : assassinat de Thomas Sankara ; Blaise Compaoré prend le pouvoir.",
+   "30 et 31 octobre 2014 : insurrection populaire.",
+   "Devise depuis la révision constitutionnelle de 2024 : La Patrie ou la mort, nous vaincrons."
+  ]
+ },
+ {
+  "matiere": "cg",
+  "titre": "Organisations africaines et internationales",
+  "points": [
+   "ONU : fondée en 1945 ; Conseil de sécurité de 15 membres dont 5 permanents.",
+   "OUA : créée en 1963 à Addis-Abeba ; l'Union africaine lui succède en 2002.",
+   "UEMOA : traité de 1994, Commission à Ouagadougou ; BCEAO à Dakar.",
+   "CEDEAO : créée en 1975 à Lagos.",
+   "Confédération des États du Sahel (Burkina Faso, Mali, Niger) : traité adopté le 6 juillet 2024.",
+   "Les trois pays de l'AES ont quitté la CEDEAO ; le retrait a été acté fin janvier 2025."
+  ]
+ },
+ {
+  "matiere": "fr",
+  "titre": "L'accord du participe passé",
+  "points": [
+   "Avec être : accord avec le sujet (elles sont parties).",
+   "Avec avoir : pas d'accord avec le sujet.",
+   "Avec avoir : accord avec le COD s'il est placé avant (les lettres que j'ai écrites).",
+   "Verbes pronominaux : chercher si le pronom est COD (elle s'est lavée) ou non (elle s'est lavé les mains, elles se sont parlé).",
+   "Méthode : poser la question « qui ? » ou « quoi ? » après le verbe pour trouver le COD."
+  ]
+ },
+ {
+  "matiere": "fr",
+  "titre": "Conjugaison : les emplois à connaître",
+  "points": [
+   "Après « si » + imparfait, la principale est au conditionnel : si j'avais le temps, je viendrais.",
+   "Jamais de conditionnel directement après « si » exprimant la condition.",
+   "Subjonctif après il faut que, bien que, afin que, pour que, avant que.",
+   "Indicatif après « après que » : après qu'il est parti.",
+   "Plus-que-parfait : auxiliaire à l'imparfait. Passé antérieur : auxiliaire au passé simple.",
+   "Discours indirect au passé : présent devient imparfait, futur devient conditionnel."
+  ]
+ },
+ {
+  "matiere": "fr",
+  "titre": "Les principales figures de style",
+  "points": [
+   "Comparaison : rapprochement avec un outil (comme, tel). Métaphore : sans outil.",
+   "Personnification : on prête un trait humain à une chose ou à un animal.",
+   "Hyperbole : exagération. Litote : dire moins pour suggérer plus. Euphémisme : atténuer.",
+   "Antithèse : opposition de deux idées. Oxymore : deux mots contraires réunis.",
+   "Anaphore : répétition en début de phrase ou de vers. Gradation : progression dans l'intensité.",
+   "Métonymie : un mot pour un autre lié à lui (boire un verre). Allitération : répétition d'une consonne."
+  ]
+ },
+ {
+  "matiere": "math",
+  "titre": "Calcul numérique et proportionnalité",
+  "points": [
+   "Fractions : on additionne après mise au même dénominateur ; on multiplie numérateurs entre eux et dénominateurs entre eux.",
+   "Diviser par une fraction revient à multiplier par son inverse.",
+   "Hausse de t % : multiplier par 1 + t/100. Baisse de t % : multiplier par 1 - t/100.",
+   "Des variations successives se combinent en multipliant les coefficients, jamais en additionnant les pourcentages.",
+   "Intérêt simple : capital × taux × durée en années.",
+   "Vitesse = distance ÷ durée. Convertir les minutes en fraction d'heure (30 min = 0,5 h)."
+  ]
+ },
+ {
+  "matiere": "math",
+  "titre": "Algèbre : équations et identités",
+  "points": [
+   "(a + b)² = a² + 2ab + b² et (a - b)² = a² - 2ab + b².",
+   "(a - b)(a + b) = a² - b².",
+   "Équation du second degré ax² + bx + c = 0 : Delta = b² - 4ac.",
+   "Si Delta > 0, les solutions sont (-b ± √Delta)/(2a). Si Delta = 0, une seule solution -b/(2a). Si Delta < 0, aucune solution réelle.",
+   "Suite arithmétique : un = u0 + n × r. Suite géométrique : un = u0 × q^n.",
+   "Dérivées : (x^n)' = n x^(n-1), (ln x)' = 1/x, (e^x)' = e^x, (uv)' = u'v + uv'."
+  ]
+ },
+ {
+  "matiere": "math",
+  "titre": "Géométrie, statistiques et probabilités",
+  "points": [
+   "Pythagore (triangle rectangle) : hypoténuse² = somme des carrés des deux autres côtés.",
+   "Aires : rectangle L × l ; triangle base × hauteur ÷ 2 ; disque π r².",
+   "Volumes : cube a³ ; pavé L × l × h ; cylindre π r² h.",
+   "Moyenne = somme des valeurs ÷ effectif. Médiane = valeur centrale de la série ordonnée.",
+   "Probabilité (cas équiprobables) = cas favorables ÷ cas possibles. P(contraire) = 1 - P.",
+   "Choisir p éléments parmi n sans ordre : n!/(p!(n - p)!)."
+  ]
+ },
+ {
+  "matiere": "psy",
+  "titre": "Réussir les suites logiques",
+  "points": [
+   "Calculer d'abord les écarts entre termes voisins.",
+   "Écarts constants : on ajoute ou retranche toujours le même nombre.",
+   "Écarts irréguliers : tester la multiplication, les carrés (1, 4, 9, 16) et les cubes (1, 8, 27, 64).",
+   "Si les valeurs montent et descendent, séparer les rangs pairs et les rangs impairs.",
+   "Penser à la somme des deux termes précédents (1, 1, 2, 3, 5, 8).",
+   "Pour les lettres, remplacer chacune par son rang : A = 1, J = 10, T = 20, Z = 26."
+  ]
+ },
+ {
+  "matiere": "psy",
+  "titre": "Analogies et raisonnement logique",
+  "points": [
+   "Analogie : formuler en une phrase le lien entre les deux premiers mots, puis l'appliquer au troisième.",
+   "Intrus : chercher la catégorie commune à trois éléments.",
+   "« Tous les A sont des B » ne veut pas dire que tous les B sont des A.",
+   "« Si P alors Q » permet de conclure « si non Q alors non P », mais pas « si Q alors P ».",
+   "Pour un classement, écrire les personnes sur une ligne au fur et à mesure des indices."
+  ]
+ },
+ {
+  "matiere": "psy",
+  "titre": "Calendrier, horloge et orientation",
+  "points": [
+   "Les jours reviennent tous les 7 jours : garder seulement le reste de la division par 7.",
+   "Année bissextile : divisible par 4, sauf les années de siècle non divisibles par 400.",
+   "Sur une montre, la grande aiguille avance de 6° par minute, la petite de 0,5° par minute.",
+   "Nord, est, sud, ouest : tourner à droite fait avancer dans cette liste, tourner à gauche fait reculer.",
+   "Âges : l'écart d'âge entre deux personnes ne change jamais."
+  ]
+ },
+ {
+  "matiere": "sci",
+  "titre": "Physique : les formules de base",
+  "points": [
+   "Poids : P = m × g (P en N, m en kg).",
+   "Masse volumique : masse ÷ volume.",
+   "Loi d'Ohm : U = R × I. Puissance reçue par une résistance : P = U × I.",
+   "L'ampèremètre se branche en série, le voltmètre en dérivation.",
+   "Travail d'une force dans le sens du déplacement : W = F × d. Énergie cinétique : Ec = ½ m v².",
+   "Période et fréquence : T = 1/f."
+  ]
+ },
+ {
+  "matiere": "sci",
+  "titre": "Chimie : atomes, solutions et moles",
+  "points": [
+   "Le numéro atomique Z est le nombre de protons ; un atome neutre a autant d'électrons.",
+   "Symboles à connaître : H, C, N, O, Na, Cl, Ca, Fe, Cu.",
+   "À 25 °C : pH < 7 acide, pH = 7 neutre, pH > 7 basique.",
+   "Air : environ 78 % de diazote et 21 % de dioxygène.",
+   "Nombre de moles : n = m ÷ M (m en g, M en g/mol)."
+  ]
+ },
+ {
+  "matiere": "sci",
+  "titre": "SVT : le corps humain et la cellule",
+  "points": [
+   "Globules rouges : transport du dioxygène. Globules blancs : défense. Plaquettes : coagulation.",
+   "Le pancréas sécrète l'insuline, qui fait baisser la glycémie.",
+   "La mitochondrie assure la respiration cellulaire ; le chloroplaste, la photosynthèse chez les plantes.",
+   "Cellule somatique humaine : 46 chromosomes. Gamète : 23.",
+   "La mitose conserve le nombre de chromosomes, la méiose le réduit de moitié.",
+   "Paludisme : parasite Plasmodium transmis par l'anophèle femelle ; prévention par la moustiquaire imprégnée."
+  ]
+ },
+ {
+  "matiere": "droit",
+  "titre": "Hiérarchie des normes et séparation des pouvoirs",
+  "points": [
+   "La Constitution est la norme suprême : les autres textes doivent la respecter.",
+   "Viennent ensuite, en simplifiant, les traités ratifiés, les lois puis les règlements (décrets et arrêtés).",
+   "Le pouvoir législatif vote la loi, l'exécutif la met en oeuvre, le judiciaire tranche les litiges.",
+   "Montesquieu a théorisé la séparation des pouvoirs en 1748.",
+   "La Constitution de la IVe République du Burkina Faso a été adoptée le 2 juin 1991 et a été révisée depuis."
+  ]
+ },
+ {
+  "matiere": "droit",
+  "titre": "L'administration et le service public",
+  "points": [
+   "Trois grands principes : continuité, égalité et adaptation (mutabilité).",
+   "La déconcentration délègue des pouvoirs à des agents de l'État sur le terrain.",
+   "La décentralisation confie des compétences à des collectivités distinctes de l'État, comme la commune.",
+   "Le recours pour excès de pouvoir permet de demander l'annulation d'un acte administratif illégal.",
+   "Le statut général de la Fonction publique d'État est issu de la loi n°081-2015/CNT."
+  ]
+ },
+ {
+  "matiere": "droit",
+  "titre": "Notions de droit privé et pénal",
+  "points": [
+   "La personne physique est un être humain, la personne morale un groupement doté de la personnalité juridique.",
+   "Un contrat suppose le consentement de parties capables et un objet licite.",
+   "La responsabilité civile pour faute exige une faute, un dommage et un lien de causalité.",
+   "Infractions par gravité croissante : contravention, délit, crime.",
+   "Toute personne poursuivie est présumée innocente tant que sa culpabilité n'est pas établie."
+  ]
+ },
+ {
+  "matiere": "fin",
+  "titre": "Le budget de l'État",
+  "points": [
+   "La loi de finances prévoit et autorise les recettes et les dépenses pour une année civile.",
+   "Principes classiques : annualité, unité, universalité, spécialité et sincérité.",
+   "Déficit : les dépenses dépassent les recettes. Excédent : c'est l'inverse.",
+   "La Cour des comptes contrôle les finances publiques et juge les comptes des comptables."
+  ]
+ },
+ {
+  "matiere": "fin",
+  "titre": "L'exécution de la dépense publique",
+  "points": [
+   "Étapes : engagement, liquidation, ordonnancement, paiement.",
+   "L'engagement crée l'obligation, la liquidation vérifie la dette et fixe son montant.",
+   "L'ordonnancement est l'ordre de payer.",
+   "L'ordonnateur et le comptable public ont des fonctions séparées."
+  ]
+ },
+ {
+  "matiere": "fin",
+  "titre": "Impôts et intégration monétaire",
+  "points": [
+   "La TVA est un impôt indirect sur la consommation, au taux normal de 18 % au Burkina Faso.",
+   "Prix TTC = prix HT x 1,18. Prix HT = prix TTC / 1,18.",
+   "L'IUTS est l'impôt retenu sur les traitements et salaires.",
+   "L'UEMOA compte 8 États. Sa Commission est à Ouagadougou, la BCEAO à Dakar et la BOAD à Lomé.",
+   "1 euro = 655,957 francs CFA."
+  ]
+ },
+ {
+  "matiere": "ped",
+  "titre": "Les grands courants de l'apprentissage",
+  "points": [
+   "Behaviorisme (Watson, Skinner) : on apprend par stimuli et renforcements.",
+   "Constructivisme (Piaget) : l'enfant construit ses connaissances en agissant.",
+   "Socioconstructivisme (Vygotsky) : on apprend avec les autres, dans la zone proximale de développement.",
+   "Pédagogies actives : Freinet (texte libre, coopération), Montessori (autonomie, matériel adapté)."
+  ]
+ },
+ {
+  "matiere": "ped",
+  "titre": "Préparer et évaluer une leçon",
+  "points": [
+   "Un objectif dit ce que l'élève saura faire, avec un verbe observable : citer, calculer, comparer.",
+   "Partir des acquis des élèves avant la notion nouvelle.",
+   "Évaluation diagnostique avant, formative pendant, sommative à la fin.",
+   "L'erreur sert à comprendre le raisonnement de l'élève et à l'aider à progresser.",
+   "La pédagogie différenciée adapte les supports, le temps et l'aide."
+  ]
+ },
+ {
+  "matiere": "ped",
+  "titre": "Repères sur l'école au Burkina Faso",
+  "points": [
+   "La loi n°013-2007/AN du 30 juillet 2007 est la loi d'orientation de l'éducation.",
+   "Elle fixe l'obligation scolaire de 6 à 16 ans.",
+   "Le primaire dure 6 ans : CP1, CP2, CE1, CE2, CM1, CM2.",
+   "Il se termine par le CEP.",
+   "Les ENEP forment les enseignants du primaire."
+  ]
+ },
+ {
+  "matiere": "san",
+  "titre": "Paludisme et maladies transmissibles",
+  "points": [
+   "Le paludisme est dû au Plasmodium et transmis par l'anophèle femelle.",
+   "Prévention : moustiquaire imprégnée, assainissement, consultation rapide en cas de fièvre.",
+   "Choléra et diarrhées : eau potable, lavage des mains au savon, latrines.",
+   "La diarrhée avec déshydratation modérée se traite d'abord par les sels de réhydratation orale.",
+   "Le VIH se transmet par voie sexuelle, par le sang et de la mère à l'enfant, pas par les contacts ordinaires."
+  ]
+ },
+ {
+  "matiere": "san",
+  "titre": "Santé de la mère et de l'enfant",
+  "points": [
+   "Allaitement maternel exclusif pendant les 6 premiers mois.",
+   "Les consultations prénatales permettent de suivre la grossesse et de dépister les complications.",
+   "La vaccination protège notamment contre la tuberculose (BCG), la rougeole, la poliomyélite et le tétanos.",
+   "Les vaccins courants se conservent en général entre +2 °C et +8 °C."
+  ]
+ },
+ {
+  "matiere": "san",
+  "titre": "Anatomie, hygiène des soins et premiers gestes",
+  "points": [
+   "Poumons : échanges gazeux. Reins : filtration du sang. Pancréas : insuline.",
+   "Température normale d'environ 37 °C, pouls de l'adulte au repos de 60 à 100 par minute.",
+   "Asepsie : empêcher l'arrivée des microbes. Antisepsie : les détruire sur les tissus vivants.",
+   "Ne jamais recapuchonner à la main une aiguille usagée.",
+   "Inconscient qui respire, sans traumatisme suspecté : position latérale de sécurité."
+  ]
+ },
+ {
+  "matiere": "fr",
+  "titre": "Les homophones grammaticaux",
+  "points": [
+   "a (verbe avoir, remplaçable par « avait ») / à (préposition).",
+   "et (addition) / est (verbe être, remplaçable par « était »).",
+   "son (possessif) / sont (verbe être, remplaçable par « étaient »).",
+   "on (pronom, remplaçable par « il ») / ont (verbe avoir, remplaçable par « avaient »).",
+   "ou (choix, remplaçable par « ou bien ») / où (lieu ou moment).",
+   "ce (devant un nom) / se (devant un verbe) : ce garçon se lave."
+  ]
+ },
+ {
+  "matiere": "fr",
+  "titre": "Les accords à ne pas manquer",
+  "points": [
+   "Le verbe s'accorde avec son sujet, même placé après lui : au loin brillent des lampes.",
+   "« Toi et moi » équivaut à « nous » ; « toi et lui » équivaut à « vous ».",
+   "Après « c'est moi qui », le verbe est à la première personne : c'est moi qui ai raison.",
+   "Adjectifs de couleur : « des robes rouges », mais « des yeux bleu clair » et « des chaussures marron ».",
+   "« Vingt » et « cent » multipliés prennent un s s'ils ne sont suivis d'aucun autre nombre ; « mille » est invariable.",
+   "« Demi » placé avant le nom est invariable (une demi-heure) ; placé après, il prend son genre (trois heures et demie)."
+  ]
+ },
+ {
+  "matiere": "fr",
+  "titre": "Nature et fonction des mots",
+  "points": [
+   "La nature dit ce qu'est le mot : nom, déterminant, adjectif, pronom, verbe, adverbe, préposition, conjonction, interjection.",
+   "La fonction dit son rôle dans la phrase : sujet, attribut, complément d'objet, complément circonstanciel, complément du nom, apposition.",
+   "L'attribut suit un verbe d'état (être, sembler, devenir) et qualifie le sujet.",
+   "Le COD se construit sans préposition ; le COI est introduit par une préposition.",
+   "À la voix passive, le complément d'agent indique qui fait l'action.",
+   "Conjonctions de coordination : mais, ou, et, donc, or, ni, car."
+  ]
+ },
+ {
+  "matiere": "fr",
+  "titre": "Enrichir son vocabulaire",
+  "points": [
+   "Synonymes : sens proches. Antonymes : sens contraires.",
+   "Homonymes : même prononciation ou même écriture, sens différents (ver, verre, vert).",
+   "Paronymes : mots qui se ressemblent (allocution / allocation, éruption / irruption).",
+   "Préfixes : re- (répétition), anti- (contre), péri- (autour), in- ou il- (négation).",
+   "Suffixes : -vore (qui mange), -cide (qui tue), -logie (étude).",
+   "Niveaux de langue : familier (bagnole), courant (voiture), soutenu (automobile)."
+  ]
+ },
+ {
+  "matiere": "fr",
+  "titre": "Les genres littéraires",
+  "points": [
+   "Récit : roman, nouvelle (brève), conte (merveilleux), fable (morale), épopée (exploits).",
+   "Théâtre : comédie (faire rire), tragédie (destin fatal) ; didascalie, réplique, tirade, monologue, aparté.",
+   "Poésie : vers, strophe, rime ; le sonnet compte deux quatrains et deux tercets.",
+   "Autobiographie : l'auteur raconte sa propre vie. Biographie : il raconte celle d'un autre.",
+   "Essai : réflexion argumentée et personnelle, en prose.",
+   "Repères africains : « L'Enfant noir » (Camara Laye), « Une si longue lettre » (Mariama Bâ), « Crépuscule des temps anciens » (Nazi Boni)."
+  ]
+ },
+ {
+  "matiere": "fr",
+  "titre": "Versification : les bases",
+  "points": [
+   "Vers : octosyllabe (8 syllabes), décasyllabe (10), alexandrin (12).",
+   "La césure partage l'alexandrin en deux hémistiches.",
+   "Strophes : distique (2 vers), tercet (3), quatrain (4).",
+   "Rimes plates : AABB. Rimes croisées : ABAB. Rimes embrassées : ABBA.",
+   "Un e muet compte devant une consonne ; il s'élide devant une voyelle et ne compte pas en fin de vers.",
+   "Enjambement : la phrase se poursuit au vers suivant sans pause."
+  ]
+ },
+ {
+  "matiere": "math",
+  "titre": "Pourcentages et intérêts",
+  "points": [
+   "Augmenter de t % revient à multiplier par 1 + t/100 ; diminuer de t % par 1 - t/100.",
+   "Des variations successives se multiplient : +10 % puis +30 % donne 1,10 × 1,30 = 1,43, soit +43 %.",
+   "Pour retrouver un prix avant remise, on divise le prix payé par le coefficient : 9 000 ÷ 0,75 = 12 000.",
+   "Intérêt simple : I = C × t × n. Intérêts composés : valeur finale = C × (1 + t)^n."
+  ]
+ },
+ {
+  "matiere": "math",
+  "titre": "Proportionnalité, vitesses et débits",
+  "points": [
+   "Règle de trois : on passe par la valeur d'une unité.",
+   "Vitesse = distance ÷ durée. Pour convertir des km/h en m/s, on divise par 3,6.",
+   "Aller et retour sur la même distance : vitesse moyenne = 2 × v1 × v2 ÷ (v1 + v2).",
+   "Pour des robinets ou des équipes qui travaillent ensemble, on ajoute les débits, pas les durées."
+  ]
+ },
+ {
+  "matiere": "math",
+  "titre": "Aires et volumes",
+  "points": [
+   "Triangle : base × hauteur ÷ 2. Trapèze : (grande base + petite base) × hauteur ÷ 2.",
+   "Disque : aire πr², circonférence 2πr.",
+   "Cylindre : πr²h. Cône et pyramide : aire de la base × hauteur ÷ 3. Boule : 4πr³ ÷ 3.",
+   "Si les longueurs sont multipliées par k, les aires le sont par k² et les volumes par k³."
+  ]
+ },
+ {
+  "matiere": "math",
+  "titre": "Dénombrement et probabilités",
+  "points": [
+   "Ordre compté, sans répétition : n × (n - 1) × ... sur autant de facteurs que de choix.",
+   "Ordre non compté : C(n, p) = n! ÷ (p! × (n - p)!).",
+   "P(A ou B) = P(A) + P(B) - P(A et B).",
+   "Pour « au moins un », calculer la probabilité contraire : 1 - P(aucun)."
+  ]
+ },
+ {
+  "matiere": "math",
+  "titre": "Dérivées, limites et primitives (niveau BAC)",
+  "points": [
+   "(x^n)' = n x^(n-1) ; (ln u)' = u'/u ; (e^u)' = u' e^u.",
+   "Produit : (uv)' = u'v + uv'. Quotient : (u/v)' = (u'v - uv') ÷ v².",
+   "En +∞, e^x l'emporte sur les puissances de x, qui l'emportent sur ln x.",
+   "L'intégrale de a à b vaut F(b) - F(a), où F est une primitive."
+  ]
+ },
+ {
+  "matiere": "psy",
+  "titre": "Suites de nombres : la méthode",
+  "points": [
+   "Calculer d'abord les écarts entre termes voisins, puis les écarts des écarts.",
+   "Tester les quotients : double, triple, puis double ou triple avec un ajout.",
+   "Si la suite monte et descend, séparer les rangs pairs des rangs impairs.",
+   "Reconnaître les carrés, cubes, nombres premiers et la somme des deux termes précédents."
+  ]
+ },
+ {
+  "matiere": "psy",
+  "titre": "Suites de lettres et codes",
+  "points": [
+   "Écrire le rang de chaque lettre : A = 1, E = 5, J = 10, O = 15, T = 20, Z = 26.",
+   "Dans un groupe de lettres, suivre chaque position séparément.",
+   "Codes courants : décalage, alphabet inversé (A devient Z), mot écrit à l'envers, lettres échangées.",
+   "Vérifier la règle sur toutes les lettres de l'exemple avant de répondre."
+  ]
+ },
+ {
+  "matiere": "psy",
+  "titre": "Syllogismes et implications",
+  "points": [
+   "« Si A alors B » équivaut à « si non B alors non A ».",
+   "Savoir que B est vrai ne permet pas de conclure que A est vrai.",
+   "Le contraire de « tous » est « au moins un ne... pas » ; le contraire de « il existe » est « aucun ».",
+   "Ne conclure que ce que les phrases imposent, même si une autre réponse paraît vraisemblable."
+  ]
+ },
+ {
+  "matiere": "psy",
+  "titre": "Classements, liens de famille et intrus",
+  "points": [
+   "Classements : écrire les personnes sur une ligne et placer les contraintes une à une.",
+   "Rang depuis la fin = effectif - rang depuis le début + 1.",
+   "Liens de famille : partir de la fin de la phrase et dessiner un petit arbre.",
+   "Intrus : chercher le point commun à trois éléments (nature, usage, propriété des nombres)."
+  ]
+ }
+]

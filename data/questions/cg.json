@@ -1,0 +1,1100 @@
+[
+ {
+  "id": "cg-001",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Combien de pays partagent une frontière avec le Burkina Faso ?",
+  "choix": [
+   "Cinq",
+   "Six",
+   "Sept",
+   "Quatre"
+  ],
+  "reponse": 1,
+  "explication": "Le Burkina Faso est entouré du Mali, du Niger, du Bénin, du Togo, du Ghana et de la Côte d'Ivoire.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-002",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Lequel de ces pays n'a PAS de frontière avec le Burkina Faso ?",
+  "choix": [
+   "Le Bénin",
+   "Le Togo",
+   "Le Niger",
+   "La Guinée"
+  ],
+  "reponse": 3,
+  "explication": "La Guinée ne touche pas le Burkina Faso.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-003",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel est l'ancien nom du fleuve Mouhoun ?",
+  "choix": [
+   "La Volta Noire",
+   "La Comoé",
+   "La Volta Blanche",
+   "La Volta Rouge"
+  ],
+  "reponse": 0,
+  "explication": "Le Mouhoun correspond à l'ancienne Volta Noire. La Volta Blanche est le Nakambé et la Volta Rouge le Nazinon.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-004",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel est le point culminant du Burkina Faso ?",
+  "choix": [
+   "Le mont Ténakourou",
+   "Le mont Nimba",
+   "Le mont Agou",
+   "Le pic Nahouri"
+  ],
+  "reponse": 0,
+  "explication": "Le mont Ténakourou, dans l'ouest du pays, est le plus haut sommet du Burkina Faso.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-005",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Depuis le découpage administratif adopté en juillet 2025, combien de régions compte le Burkina Faso ?",
+  "choix": [
+   "17",
+   "15",
+   "19",
+   "13"
+  ],
+  "reponse": 0,
+  "explication": "Le Conseil des ministres du 2 juillet 2025 a porté le nombre de régions de 13 à 17.",
+  "source": "https://www.sidwaya.info/administration-du-territoire-le-burkina-faso-reorganise-en-47-provinces-et-17-regions/",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-006",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Depuis le découpage de juillet 2025, combien de provinces compte le Burkina Faso ?",
+  "choix": [
+   "49",
+   "45",
+   "51",
+   "47"
+  ],
+  "reponse": 3,
+  "explication": "Les provinces sont passées de 45 à 47, avec la création du Dyamongou et du Karo-Peli.",
+  "source": "https://www.sidwaya.info/administration-du-territoire-le-burkina-faso-reorganise-en-47-provinces-et-17-regions/",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-007",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel est le chef-lieu de la région du Guiriko ?",
+  "choix": [
+   "Dédougou",
+   "Bobo-Dioulasso",
+   "Gaoua",
+   "Banfora"
+  ],
+  "reponse": 1,
+  "explication": "Le Guiriko, ancienne région des Hauts-Bassins, a pour chef-lieu Bobo-Dioulasso.",
+  "source": "https://www.sidwaya.info/administration-du-territoire-le-burkina-faso-reorganise-en-47-provinces-et-17-regions/",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-008",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel est le chef-lieu de la région des Kuilsé ?",
+  "choix": [
+   "Manga",
+   "Ziniaré",
+   "Kaya",
+   "Koudougou"
+  ],
+  "reponse": 2,
+  "explication": "La région des Kuilsé, ancien Centre-Nord, a pour chef-lieu Kaya.",
+  "source": "https://www.sidwaya.info/administration-du-territoire-le-burkina-faso-reorganise-en-47-provinces-et-17-regions/",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-009",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Laquelle de ces régions a été créée par le découpage de juillet 2025 ?",
+  "choix": [
+   "Le Kadiogo",
+   "Le Liptako",
+   "La Sirba",
+   "Le Yaadga"
+  ],
+  "reponse": 2,
+  "explication": "Les quatre nouvelles régions sont le Soum, la Sirba, la Tapoa et le Sourou. Les autres citées sont d'anciennes régions renommées.",
+  "source": "https://www.sidwaya.info/administration-du-territoire-le-burkina-faso-reorganise-en-47-provinces-et-17-regions/",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-010",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "D'après le recensement général de 2019, la population du Burkina Faso était d'environ :",
+  "choix": [
+   "20,5 millions d'habitants",
+   "25 millions d'habitants",
+   "14 millions d'habitants",
+   "17 millions d'habitants"
+  ],
+  "reponse": 0,
+  "explication": "Le 5e recensement général de la population a dénombré un peu plus de 20,5 millions d'habitants.",
+  "source": "https://www.sidwaya.info/statistiques-socio-demographiques-plus-de-20-millions-de-burkinabe-recenses-en-2019/",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-011",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "À quelle date la Haute-Volta a-t-elle accédé à l'indépendance ?",
+  "choix": [
+   "Le 4 août 1984",
+   "Le 5 août 1960",
+   "Le 11 décembre 1958",
+   "Le 3 janvier 1966"
+  ],
+  "reponse": 1,
+  "explication": "L'indépendance date du 5 août 1960. Le 11 décembre 1958 est la proclamation de la République.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-012",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "À quelle date la Haute-Volta a-t-elle pris le nom de Burkina Faso ?",
+  "choix": [
+   "Le 4 août 1983",
+   "Le 4 août 1984",
+   "Le 5 août 1960",
+   "Le 15 octobre 1987"
+  ],
+  "reponse": 1,
+  "explication": "Le changement de nom a eu lieu le 4 août 1984, un an après l'avènement de la Révolution.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-013",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Qui fut le premier président de la Haute-Volta ?",
+  "choix": [
+   "Saye Zerbo",
+   "Sangoulé Lamizana",
+   "Daniel Ouezzin Coulibaly",
+   "Maurice Yaméogo"
+  ],
+  "reponse": 3,
+  "explication": "Maurice Yaméogo a dirigé le pays de l'indépendance jusqu'au 3 janvier 1966.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-014",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Qui a succédé à Maurice Yaméogo après le soulèvement du 3 janvier 1966 ?",
+  "choix": [
+   "Saye Zerbo",
+   "Thomas Sankara",
+   "Sangoulé Lamizana",
+   "Jean-Baptiste Ouédraogo"
+  ],
+  "reponse": 2,
+  "explication": "Le lieutenant-colonel Sangoulé Lamizana a pris le pouvoir en janvier 1966.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-015",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "En quelle année la colonie de Haute-Volta a-t-elle été créée pour la première fois ?",
+  "choix": [
+   "1919",
+   "1947",
+   "1932",
+   "1896"
+  ],
+  "reponse": 0,
+  "explication": "La colonie est créée en 1919, supprimée en 1932 puis reconstituée en 1947.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-016",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "En quelle année la Haute-Volta, supprimée en 1932, a-t-elle été reconstituée ?",
+  "choix": [
+   "1958",
+   "1960",
+   "1945",
+   "1947"
+  ],
+  "reponse": 3,
+  "explication": "La loi du 4 septembre 1947 a reconstitué la Haute-Volta dans ses limites de 1932.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-017",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "En quelle année a eu lieu l'insurrection populaire qui a mis fin au pouvoir de Blaise Compaoré ?",
+  "choix": [
+   "2015",
+   "2016",
+   "2014",
+   "2011"
+  ],
+  "reponse": 2,
+  "explication": "L'insurrection des 30 et 31 octobre 2014 a entraîné le départ de Blaise Compaoré.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-018",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quelle est la devise nationale du Burkina Faso depuis la révision constitutionnelle de 2024 ?",
+  "choix": [
+   "Union, Discipline, Travail",
+   "Un Peuple, Un But, Une Foi",
+   "Unité, Progrès, Justice",
+   "La Patrie ou la mort, nous vaincrons"
+  ],
+  "reponse": 3,
+  "explication": "La loi constitutionnelle du 29 octobre 2024, promulguée en novembre 2024, a remplacé l'ancienne devise Unité, Progrès, Justice.",
+  "source": "https://www.sidwaya.info/burkina-faso-le-capitaine-ibrahim-traore-promulgue-la-loi-constitutionnelle-du-29-octobre-2024/",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-019",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Depuis la révision constitutionnelle adoptée fin 2023, quel est le statut du français au Burkina Faso ?",
+  "choix": [
+   "Langue de travail",
+   "Unique langue officielle",
+   "Langue sans statut constitutionnel",
+   "Langue nationale"
+  ],
+  "reponse": 0,
+  "explication": "Les langues nationales deviennent officielles ; le français et l'anglais sont des langues de travail.",
+  "source": "https://burkina24.com/2024/01/25/burkina-faso-le-capitaine-ibrahim-traore-a-promulgue-la-loi-portant-modification-de-la-constitution/",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-020",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Comment s'appelle l'hymne national du Burkina Faso ?",
+  "choix": [
+   "Une Seule Nuit (Ditanyè)",
+   "L'Abidjanaise",
+   "Le Pays de nos aïeux",
+   "La Volta"
+  ],
+  "reponse": 0,
+  "explication": "Le Ditanyè, ou Une Seule Nuit, est l'hymne national depuis 1984.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-021",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Dans quelle ville se tient le FESPACO ?",
+  "choix": [
+   "Ouahigouya",
+   "Bobo-Dioulasso",
+   "Ouagadougou",
+   "Koudougou"
+  ],
+  "reponse": 2,
+  "explication": "Le Festival panafricain du cinéma et de la télévision de Ouagadougou se tient tous les deux ans.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-022",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quelle est la récompense suprême du FESPACO ?",
+  "choix": [
+   "Le Lion d'or",
+   "La Palme d'or",
+   "L'Ours d'or",
+   "L'Étalon d'or de Yennenga"
+  ],
+  "reponse": 3,
+  "explication": "L'Étalon d'or de Yennenga récompense le meilleur long métrage.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-023",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quelle ville accueille traditionnellement la Semaine nationale de la culture (SNC) ?",
+  "choix": [
+   "Dori",
+   "Fada N'Gourma",
+   "Bobo-Dioulasso",
+   "Kaya"
+  ],
+  "reponse": 2,
+  "explication": "La SNC est un rendez-vous culturel traditionnellement organisé à Bobo-Dioulasso.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-024",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel site burkinabè a été le premier inscrit au patrimoine mondial de l'UNESCO, en 2009 ?",
+  "choix": [
+   "La mosquée de Dioulassoba",
+   "Les cascades de Karfiguéla",
+   "Les ruines de Loropéni",
+   "Les pics de Sindou"
+  ],
+  "reponse": 2,
+  "explication": "Les ruines de Loropéni ont été inscrites en 2009.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-025",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Dans l'administration territoriale, qui est placé à la tête d'une province au Burkina Faso ?",
+  "choix": [
+   "Le haut-commissaire",
+   "Le maire",
+   "Le gouverneur",
+   "Le préfet"
+  ],
+  "reponse": 0,
+  "explication": "La région est dirigée par un gouverneur, la province par un haut-commissaire et le département par un préfet.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-026",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "En quelle année l'Organisation de l'unité africaine (OUA) a-t-elle été créée ?",
+  "choix": [
+   "2002",
+   "1963",
+   "1975",
+   "1958"
+  ],
+  "reponse": 1,
+  "explication": "L'OUA est née le 25 mai 1963 à Addis-Abeba.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-027",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Où se trouve le siège de l'Union africaine ?",
+  "choix": [
+   "Nairobi",
+   "Addis-Abeba",
+   "Abuja",
+   "Johannesburg"
+  ],
+  "reponse": 1,
+  "explication": "Le siège de l'Union africaine est à Addis-Abeba, en Éthiopie.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-028",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Où se trouve le siège de la BCEAO ?",
+  "choix": [
+   "Ouagadougou",
+   "Lomé",
+   "Abidjan",
+   "Dakar"
+  ],
+  "reponse": 3,
+  "explication": "La Banque centrale des États de l'Afrique de l'Ouest a son siège à Dakar.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-029",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Dans quelle ville se trouve le siège de la Commission de l'UEMOA ?",
+  "choix": [
+   "Bamako",
+   "Ouagadougou",
+   "Cotonou",
+   "Dakar"
+  ],
+  "reponse": 1,
+  "explication": "La Commission de l'Union économique et monétaire ouest-africaine siège à Ouagadougou.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-030",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La Confédération des États du Sahel (AES) a été instituée en :",
+  "choix": [
+   "Janvier 2023",
+   "Septembre 2022",
+   "Janvier 2025",
+   "Juillet 2024"
+  ],
+  "reponse": 3,
+  "explication": "Le traité instituant la Confédération a été adopté le 6 juillet 2024 au Niger.",
+  "source": "https://fr.allafrica.com/stories/202407080181.html",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-031",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quels pays forment la Confédération des États du Sahel ?",
+  "choix": [
+   "Mali, Niger et Mauritanie",
+   "Burkina Faso, Mali et Niger",
+   "Burkina Faso, Niger et Guinée",
+   "Burkina Faso, Mali et Tchad"
+  ],
+  "reponse": 1,
+  "explication": "La Confédération réunit le Burkina Faso, le Mali et le Niger.",
+  "source": "https://fr.allafrica.com/stories/202407080181.html",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-032",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "En quel mois le retrait du Burkina Faso, du Mali et du Niger de la CEDEAO est-il devenu officiel ?",
+  "choix": [
+   "Janvier 2026",
+   "Juillet 2024",
+   "Janvier 2024",
+   "Janvier 2025"
+  ],
+  "reponse": 3,
+  "explication": "L'annonce du départ date de janvier 2024 ; la CEDEAO a acté le retrait définitif le 29 janvier 2025.",
+  "source": "https://www.afrik.com/la-cedeao-officialise-le-retrait-des-pays-de-l-aes-de-son-organisation",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-033",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Qui est considéré comme le fondateur de l'empire du Mali ?",
+  "choix": [
+   "Soundiata Keïta",
+   "Soumangourou Kanté",
+   "Mansa Moussa",
+   "Sonni Ali Ber"
+  ],
+  "reponse": 0,
+  "explication": "Soundiata Keïta a fondé l'empire du Mali au XIIIe siècle après sa victoire sur Soumangourou Kanté à Kirina.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-034",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La conférence qui a organisé les règles du partage de l'Afrique entre puissances européennes (1884-1885) s'est tenue à :",
+  "choix": [
+   "Berlin",
+   "Londres",
+   "Paris",
+   "Bruxelles"
+  ],
+  "reponse": 0,
+  "explication": "La conférence de Berlin s'est tenue de novembre 1884 à février 1885.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-035",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel est le plus haut sommet d'Afrique ?",
+  "choix": [
+   "Le mont Kenya",
+   "Le Toubkal",
+   "Le Kilimandjaro",
+   "Le mont Cameroun"
+  ],
+  "reponse": 2,
+  "explication": "Le Kilimandjaro, en Tanzanie, culmine à environ 5 895 mètres.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-036",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel est le pays le plus peuplé d'Afrique ?",
+  "choix": [
+   "L'Éthiopie",
+   "La République démocratique du Congo",
+   "Le Nigeria",
+   "L'Égypte"
+  ],
+  "reponse": 2,
+  "explication": "Le Nigeria est de loin le pays africain le plus peuplé.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-037",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel est le plus grand lac d'Afrique par sa superficie ?",
+  "choix": [
+   "Le lac Tchad",
+   "Le lac Victoria",
+   "Le lac Malawi",
+   "Le lac Tanganyika"
+  ],
+  "reponse": 1,
+  "explication": "Le lac Victoria est le plus vaste lac du continent.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-038",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "En quelle année l'Organisation des Nations unies a-t-elle été fondée ?",
+  "choix": [
+   "1948",
+   "1919",
+   "1945",
+   "1950"
+  ],
+  "reponse": 2,
+  "explication": "La Charte des Nations unies, signée en juin 1945, est entrée en vigueur le 24 octobre 1945.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-039",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Combien le Conseil de sécurité de l'ONU compte-t-il de membres permanents ?",
+  "choix": [
+   "Quinze",
+   "Dix",
+   "Cinq",
+   "Trois"
+  ],
+  "reponse": 2,
+  "explication": "Les cinq membres permanents sont la Chine, les États-Unis, la France, le Royaume-Uni et la Russie. Le Conseil compte quinze membres au total.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-040",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La Déclaration universelle des droits de l'homme a été adoptée en :",
+  "choix": [
+   "1789",
+   "1948",
+   "1966",
+   "1945"
+  ],
+  "reponse": 1,
+  "explication": "L'Assemblée générale de l'ONU l'a adoptée le 10 décembre 1948 à Paris.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-041",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "La Seconde Guerre mondiale s'est déroulée de :",
+  "choix": [
+   "1940 à 1947",
+   "1939 à 1945",
+   "1936 à 1942",
+   "1914 à 1918"
+  ],
+  "reponse": 1,
+  "explication": "Elle débute en septembre 1939 et s'achève en 1945.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-042",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La conférence de Bandung, qui a affirmé la solidarité des pays d'Asie et d'Afrique, s'est tenue en :",
+  "choix": [
+   "1961",
+   "1947",
+   "1973",
+   "1955"
+  ],
+  "reponse": 3,
+  "explication": "La conférence de Bandung, en Indonésie, a eu lieu en avril 1955.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-043",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel est le plus vaste océan du monde ?",
+  "choix": [
+   "L'océan Arctique",
+   "L'océan Pacifique",
+   "L'océan Atlantique",
+   "L'océan Indien"
+  ],
+  "reponse": 1,
+  "explication": "Le Pacifique est le plus grand et le plus profond des océans.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-044",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Dans quelle ville se trouve le siège de la FAO ?",
+  "choix": [
+   "Paris",
+   "Genève",
+   "Rome",
+   "Vienne"
+  ],
+  "reponse": 2,
+  "explication": "L'Organisation des Nations unies pour l'alimentation et l'agriculture siège à Rome.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-045",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "La chute du mur de Berlin a eu lieu en :",
+  "choix": [
+   "1991",
+   "1961",
+   "1989",
+   "1985"
+  ],
+  "reponse": 2,
+  "explication": "Le mur de Berlin est tombé le 9 novembre 1989.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-046",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Qui est l'auteur du roman « Crépuscule des temps anciens » (1962) ?",
+  "choix": [
+   "Joseph Ki-Zerbo",
+   "Patrick Ilboudo",
+   "Titinga Frédéric Pacéré",
+   "Nazi Boni"
+  ],
+  "reponse": 3,
+  "explication": "Nazi Boni, homme politique et écrivain voltaïque, a publié cette chronique du Bwamu en 1962.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-047",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Qui a écrit « L'Enfant noir » ?",
+  "choix": [
+   "Camara Laye",
+   "Mongo Beti",
+   "Ferdinand Oyono",
+   "Bernard Dadié"
+  ],
+  "reponse": 0,
+  "explication": "Ce récit autobiographique de l'écrivain guinéen Camara Laye a paru en 1953.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-048",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Qui est l'auteur de « Une si longue lettre » ?",
+  "choix": [
+   "Ken Bugul",
+   "Calixthe Beyala",
+   "Mariama Bâ",
+   "Aminata Sow Fall"
+  ],
+  "reponse": 2,
+  "explication": "Ce roman de l'écrivaine sénégalaise Mariama Bâ date de 1979.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-049",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "« Les Soleils des indépendances » est un roman de :",
+  "choix": [
+   "Ahmadou Kourouma",
+   "Cheikh Hamidou Kane",
+   "Ousmane Sembène",
+   "Henri Lopes"
+  ],
+  "reponse": 0,
+  "explication": "Le roman de l'Ivoirien Ahmadou Kourouma met en scène le personnage de Fama.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-050",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel est le personnage principal de « L'Aventure ambiguë » de Cheikh Hamidou Kane ?",
+  "choix": [
+   "Okonkwo",
+   "Toundi",
+   "Fama",
+   "Samba Diallo"
+  ],
+  "reponse": 3,
+  "explication": "Samba Diallo est partagé entre l'éducation coranique et l'école occidentale.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-051",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel est le premier écrivain d'Afrique subsaharienne à avoir reçu le prix Nobel de littérature, en 1986 ?",
+  "choix": [
+   "Wole Soyinka",
+   "Naguib Mahfouz",
+   "Léopold Sédar Senghor",
+   "Chinua Achebe"
+  ],
+  "reponse": 0,
+  "explication": "Le dramaturge nigérian Wole Soyinka a été couronné en 1986.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-052",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Qui est l'auteur du « Cahier d'un retour au pays natal » ?",
+  "choix": [
+   "Léopold Sédar Senghor",
+   "Aimé Césaire",
+   "René Maran",
+   "Léon-Gontran Damas"
+  ],
+  "reponse": 1,
+  "explication": "Ce long poème d'Aimé Césaire est un texte majeur de la négritude.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-053",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Étymologiquement, le mot « philosophie » signifie :",
+  "choix": [
+   "Amour de la sagesse",
+   "Étude de l'âme",
+   "Art de parler",
+   "Science de la nature"
+  ],
+  "reponse": 0,
+  "explication": "Le mot vient du grec philein (aimer) et sophia (sagesse).",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-054",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel philosophe a formulé « Je pense, donc je suis » ?",
+  "choix": [
+   "Spinoza",
+   "Pascal",
+   "Kant",
+   "Descartes"
+  ],
+  "reponse": 3,
+  "explication": "La formule figure dans le Discours de la méthode (1637).",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-055",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Pour quel philosophe « l'existence précède l'essence » ?",
+  "choix": [
+   "Platon",
+   "Jean-Paul Sartre",
+   "Leibniz",
+   "Hegel"
+  ],
+  "reponse": 1,
+  "explication": "C'est la thèse de l'existentialisme athée de Sartre.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-056",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Qui a écrit « Du contrat social » ?",
+  "choix": [
+   "Montesquieu",
+   "Jean-Jacques Rousseau",
+   "Voltaire",
+   "Thomas Hobbes"
+  ],
+  "reponse": 1,
+  "explication": "Rousseau publie Du contrat social en 1762.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-057",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel penseur est associé à la théorie de la séparation des pouvoirs dans « De l'esprit des lois » ?",
+  "choix": [
+   "Diderot",
+   "Rousseau",
+   "Montesquieu",
+   "Machiavel"
+  ],
+  "reponse": 2,
+  "explication": "Montesquieu distingue les pouvoirs législatif, exécutif et judiciaire.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-058",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La « maïeutique », art de faire accoucher les esprits, est la méthode de :",
+  "choix": [
+   "Épicure",
+   "Aristote",
+   "Zénon",
+   "Socrate"
+  ],
+  "reponse": 3,
+  "explication": "Socrate amenait son interlocuteur à découvrir la vérité par des questions.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-059",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "À quel philosophe doit-on la formule « L'homme est un animal politique » ?",
+  "choix": [
+   "Épicure",
+   "Sénèque",
+   "Platon",
+   "Aristote"
+  ],
+  "reponse": 3,
+  "explication": "Aristote l'affirme au début de La Politique : l'homme est fait pour vivre dans la cité.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-060",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel penseur a fondé la psychanalyse et développé la théorie de l'inconscient psychique ?",
+  "choix": [
+   "Sigmund Freud",
+   "Jean Piaget",
+   "Émile Durkheim",
+   "Auguste Comte"
+  ],
+  "reponse": 0,
+  "explication": "Freud, médecin autrichien, est le fondateur de la psychanalyse.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ }
+]

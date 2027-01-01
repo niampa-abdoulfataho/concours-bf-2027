@@ -1,0 +1,558 @@
+[
+ {
+  "id": "fin-001",
+  "matiere": "fin",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Dans l'UEMOA, la monnaie commune est :",
+  "choix": [
+   "le naira",
+   "le cedi",
+   "le franc CFA (XOF)",
+   "le dalasi"
+  ],
+  "reponse": 2,
+  "explication": "Le franc CFA d'Afrique de l'Ouest porte le code XOF.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-002",
+  "matiere": "fin",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Où se trouve le siège de la BCEAO ?",
+  "choix": [
+   "À Dakar",
+   "À Ouagadougou",
+   "À Lomé",
+   "À Abidjan"
+  ],
+  "reponse": 0,
+  "explication": "La Banque centrale des États de l'Afrique de l'Ouest a son siège à Dakar.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-003",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Où se trouve le siège de la Commission de l'UEMOA ?",
+  "choix": [
+   "À Ouagadougou",
+   "À Cotonou",
+   "À Niamey",
+   "À Dakar"
+  ],
+  "reponse": 0,
+  "explication": "La Commission de l'UEMOA est installée à Ouagadougou.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-004",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Combien d'États sont membres de l'UEMOA ?",
+  "choix": [
+   "12",
+   "8",
+   "15",
+   "6"
+  ],
+  "reponse": 1,
+  "explication": "Bénin, Burkina Faso, Côte d'Ivoire, Guinée-Bissau, Mali, Niger, Sénégal et Togo.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-005",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle est la parité fixe de 1 euro en francs CFA ?",
+  "choix": [
+   "100",
+   "565,975",
+   "655,957",
+   "755,597"
+  ],
+  "reponse": 2,
+  "explication": "La parité est de 1 euro pour 655,957 francs CFA.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-006",
+  "matiere": "fin",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Au Burkina Faso, l'année budgétaire va :",
+  "choix": [
+   "du 1er avril au 31 mars",
+   "du 1er octobre au 30 septembre",
+   "du 1er juillet au 30 juin",
+   "du 1er janvier au 31 décembre"
+  ],
+  "reponse": 3,
+  "explication": "Le budget de l'État est établi pour l'année civile.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-007",
+  "matiere": "fin",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La loi de finances de l'année a principalement pour rôle de :",
+  "choix": [
+   "fixer le programme scolaire",
+   "juger les comptables publics",
+   "organiser les élections",
+   "prévoir et autoriser les recettes et les dépenses de l'État"
+  ],
+  "reponse": 3,
+  "explication": "La loi de finances prévoit et autorise, pour un an, les ressources et les charges de l'État.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-008",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le principe d'annualité budgétaire signifie que :",
+  "choix": [
+   "le budget est voté tous les cinq ans",
+   "les dépenses n'ont pas de limite de temps",
+   "les impôts sont payés une fois dans la vie",
+   "l'autorisation budgétaire est donnée pour un an"
+  ],
+  "reponse": 3,
+  "explication": "L'autorisation de percevoir et de dépenser vaut pour une année.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-009",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le principe d'universalité budgétaire interdit en règle générale :",
+  "choix": [
+   "de compenser les recettes et les dépenses ou d'affecter une recette à une dépense précise",
+   "de publier la loi de finances",
+   "de voter le budget chaque année",
+   "de percevoir des impôts indirects"
+  ],
+  "reponse": 0,
+  "explication": "L'ensemble des recettes couvre l'ensemble des dépenses, qui sont inscrites pour leur montant brut.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-010",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le principe d'unité budgétaire veut que :",
+  "choix": [
+   "chaque ministre vote son propre budget",
+   "tous les impôts aient le même taux",
+   "les recettes et les dépenses soient retracées dans un document d'ensemble",
+   "l'État n'ait qu'un seul compte bancaire privé"
+  ],
+  "reponse": 2,
+  "explication": "L'unité facilite le contrôle en présentant l'ensemble du budget.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-011",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel principe sépare les fonctions de celui qui ordonne la dépense et de celui qui la paie ?",
+  "choix": [
+   "La non-affectation",
+   "La spécialité des crédits",
+   "La séparation des ordonnateurs et des comptables",
+   "L'unité de caisse"
+  ],
+  "reponse": 2,
+  "explication": "L'ordonnateur engage, liquide et ordonnance. Le comptable public contrôle et paie.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-012",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel est l'ordre normal des étapes de la dépense publique ?",
+  "choix": [
+   "Paiement, engagement, liquidation, ordonnancement",
+   "Engagement, liquidation, ordonnancement, paiement",
+   "Liquidation, paiement, engagement, ordonnancement",
+   "Ordonnancement, paiement, engagement, liquidation"
+  ],
+  "reponse": 1,
+  "explication": "La dépense est engagée, puis liquidée, ordonnancée et enfin payée.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-013",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La liquidation d'une dépense consiste à :",
+  "choix": [
+   "voter les crédits",
+   "vérifier la réalité de la dette et arrêter son montant",
+   "remettre l'argent au créancier",
+   "supprimer une entreprise"
+  ],
+  "reponse": 1,
+  "explication": "La liquidation contrôle le service fait et calcule la somme due.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-014",
+  "matiere": "fin",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La TVA est un impôt :",
+  "choix": [
+   "indirect sur la consommation",
+   "réservé aux propriétaires de terrains",
+   "sur les successions uniquement",
+   "direct sur les salaires"
+  ],
+  "reponse": 0,
+  "explication": "La taxe sur la valeur ajoutée est collectée par les entreprises et supportée par le consommateur final.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-015",
+  "matiere": "fin",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel est le taux normal de la TVA au Burkina Faso ?",
+  "choix": [
+   "5 %",
+   "25 %",
+   "30 %",
+   "18 %"
+  ],
+  "reponse": 3,
+  "explication": "Le taux normal de la TVA est de 18 %.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-016",
+  "matiere": "fin",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Un article coûte 10 000 F CFA hors taxe. Avec une TVA de 18 %, son prix toutes taxes comprises est :",
+  "choix": [
+   "11 800 F CFA",
+   "12 800 F CFA",
+   "8 200 F CFA",
+   "10 180 F CFA"
+  ],
+  "reponse": 0,
+  "explication": "La TVA vaut 10 000 x 0,18 = 1 800 F. Le prix TTC est 10 000 + 1 800 = 11 800 F.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-017",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Un article est vendu 59 000 F CFA TTC avec une TVA de 18 %. Son prix hors taxe est :",
+  "choix": [
+   "69 620 F CFA",
+   "49 000 F CFA",
+   "50 000 F CFA",
+   "48 380 F CFA"
+  ],
+  "reponse": 2,
+  "explication": "Le prix hors taxe est 59 000 / 1,18 = 50 000 F.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-018",
+  "matiere": "fin",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Au Burkina Faso, quel sigle désigne l'impôt retenu sur les traitements et salaires ?",
+  "choix": [
+   "TPP",
+   "IUTS",
+   "TVA",
+   "CNSS"
+  ],
+  "reponse": 1,
+  "explication": "L'impôt unique sur les traitements et salaires est retenu à la source par l'employeur.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-019",
+  "matiere": "fin",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quelle administration est principalement chargée de percevoir les droits de douane ?",
+  "choix": [
+   "Le tribunal de commerce",
+   "La Direction générale des douanes",
+   "La Direction générale de la santé publique",
+   "La police municipale"
+  ],
+  "reponse": 1,
+  "explication": "L'administration des douanes contrôle les marchandises aux frontières et perçoit les droits et taxes.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-020",
+  "matiere": "fin",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La CNSS gère principalement la protection sociale :",
+  "choix": [
+   "des seuls commerçants étrangers",
+   "des élèves du primaire",
+   "des animaux d'élevage",
+   "des travailleurs relevant du Code du travail"
+  ],
+  "reponse": 3,
+  "explication": "La Caisse nationale de sécurité sociale gère notamment les prestations des salariés du secteur privé.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-021",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle juridiction est chargée de juger les comptes des comptables publics ?",
+  "choix": [
+   "Le tribunal de grande instance",
+   "Le tribunal du travail",
+   "Le tribunal de commerce",
+   "La Cour des comptes"
+  ],
+  "reponse": 3,
+  "explication": "La Cour des comptes juge les comptes publics et contribue au contrôle de la gestion des finances publiques.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-022",
+  "matiere": "fin",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Il y a déficit budgétaire lorsque :",
+  "choix": [
+   "les recettes égalent les dépenses",
+   "les dépenses dépassent les recettes",
+   "aucun impôt n'est perçu",
+   "les recettes dépassent les dépenses"
+  ],
+  "reponse": 1,
+  "explication": "Le solde budgétaire est négatif quand les charges sont supérieures aux ressources.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-023",
+  "matiere": "fin",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "L'inflation désigne :",
+  "choix": [
+   "une baisse générale des prix",
+   "l'augmentation de la population",
+   "la hausse du prix d'un seul produit un seul jour",
+   "une hausse générale et durable des prix"
+  ],
+  "reponse": 3,
+  "explication": "L'inflation réduit le pouvoir d'achat de la monnaie.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-024",
+  "matiere": "fin",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Le PIB mesure :",
+  "choix": [
+   "le nombre d'habitants",
+   "la valeur des biens et services produits dans un pays sur une période",
+   "la quantité de billets en circulation",
+   "la dette extérieure uniquement"
+  ],
+  "reponse": 1,
+  "explication": "Le produit intérieur brut additionne la valeur ajoutée créée dans l'économie, généralement sur un an.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-025",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Dans un bilan d'entreprise, on a toujours :",
+  "choix": [
+   "actif = passif",
+   "actif = bénéfice",
+   "actif = produits",
+   "passif = charges"
+  ],
+  "reponse": 0,
+  "explication": "L'actif décrit les emplois et le passif les ressources : leurs totaux sont égaux.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-026",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "En comptabilité, le compte de résultat oppose :",
+  "choix": [
+   "l'actif et le passif",
+   "la caisse et la banque",
+   "les produits et les charges",
+   "les clients et les fournisseurs"
+  ],
+  "reponse": 2,
+  "explication": "Le résultat est la différence entre les produits et les charges de l'exercice.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-027",
+  "matiere": "fin",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Un commerçant achète un sac à 20 000 F CFA et le revend 25 000 F CFA. Son bénéfice rapporté au prix d'achat est de :",
+  "choix": [
+   "80 %",
+   "25 %",
+   "5 %",
+   "20 %"
+  ],
+  "reponse": 1,
+  "explication": "Le bénéfice est de 5 000 F, soit 5 000 / 20 000 = 25 % du prix d'achat.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-028",
+  "matiere": "fin",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Un capital de 200 000 F CFA placé à intérêt simple de 6 % par an pendant 2 ans rapporte :",
+  "choix": [
+   "24 720 F CFA",
+   "12 000 F CFA",
+   "24 000 F CFA",
+   "240 000 F CFA"
+  ],
+  "reponse": 2,
+  "explication": "Intérêt simple : 200 000 x 0,06 x 2 = 24 000 F.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-029",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La BOAD, Banque ouest-africaine de développement, a son siège à :",
+  "choix": [
+   "Lomé",
+   "Bamako",
+   "Dakar",
+   "Abidjan"
+  ],
+  "reponse": 0,
+  "explication": "La BOAD est l'institution de financement du développement de l'UEMOA, installée à Lomé.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-030",
+  "matiere": "fin",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Laquelle de ces recettes de l'État est une recette fiscale ?",
+  "choix": [
+   "L'impôt sur les bénéfices des sociétés",
+   "Le produit de la vente d'un véhicule de l'État",
+   "Un emprunt",
+   "Un don d'un partenaire"
+  ],
+  "reponse": 0,
+  "explication": "Les recettes fiscales proviennent des impôts et taxes.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ }
+]

@@ -1,0 +1,550 @@
+[
+ {
+  "id": "sci-001",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quelle est l'unité de la force dans le Système international ?",
+  "choix": [
+   "Le joule",
+   "Le newton",
+   "Le watt",
+   "Le pascal"
+  ],
+  "reponse": 1,
+  "explication": "La force se mesure en newtons (N).",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-002",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quelle est l'intensité du poids d'un corps de masse 5 kg ? (g = 10 N/kg)",
+  "choix": [
+   "0,5 N",
+   "50 N",
+   "5 N",
+   "500 N"
+  ],
+  "reponse": 1,
+  "explication": "P = m × g = 5 × 10.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-003",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Une résistance de 100 Ω est traversée par un courant de 0,2 A. Quelle est la tension à ses bornes ?",
+  "choix": [
+   "2 V",
+   "20 V",
+   "500 V",
+   "200 V"
+  ],
+  "reponse": 1,
+  "explication": "Loi d'Ohm : U = R × I = 100 × 0,2.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-004",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Une résistance chauffante, sous une tension de 220 V, est traversée par un courant de 2 A. Quelle puissance reçoit-elle ?",
+  "choix": [
+   "440 W",
+   "110 W",
+   "222 W",
+   "880 W"
+  ],
+  "reponse": 0,
+  "explication": "Pour une résistance, P = U × I = 220 × 2.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-005",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel appareil mesure l'intensité d'un courant électrique ?",
+  "choix": [
+   "L'ampèremètre, branché en dérivation",
+   "L'ohmmètre, branché en dérivation",
+   "L'ampèremètre, branché en série",
+   "Le voltmètre, branché en série"
+  ],
+  "reponse": 2,
+  "explication": "L'ampèremètre se place en série dans la branche étudiée.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-006",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quelle est la masse volumique d'un corps de 600 g occupant 200 cm³ ?",
+  "choix": [
+   "12 g/cm³",
+   "3 g/cm³",
+   "400 g/cm³",
+   "0,33 g/cm³"
+  ],
+  "reponse": 1,
+  "explication": "Masse volumique = masse ÷ volume = 600 ÷ 200.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-007",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La vitesse de la lumière dans le vide est d'environ :",
+  "choix": [
+   "30 000 km/s",
+   "3 000 000 km/s",
+   "340 m/s",
+   "300 000 km/s"
+  ],
+  "reponse": 3,
+  "explication": "La lumière parcourt environ 3 × 10^8 mètres par seconde.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-008",
+  "matiere": "sci",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle est l'énergie cinétique d'un mobile de 2 kg se déplaçant à 3 m/s ?",
+  "choix": [
+   "9 J",
+   "3 J",
+   "18 J",
+   "6 J"
+  ],
+  "reponse": 0,
+  "explication": "Ec = ½ m v² = 0,5 × 2 × 9.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-009",
+  "matiere": "sci",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel travail fournit une force de 20 N qui déplace son point d'application de 5 m dans sa direction et son sens ?",
+  "choix": [
+   "50 J",
+   "4 J",
+   "25 J",
+   "100 J"
+  ],
+  "reponse": 3,
+  "explication": "W = F × d = 20 × 5.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-010",
+  "matiere": "sci",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle est la période d'un signal de fréquence 50 Hz ?",
+  "choix": [
+   "50 s",
+   "0,5 s",
+   "0,2 s",
+   "0,02 s"
+  ],
+  "reponse": 3,
+  "explication": "T = 1/f = 1/50.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-011",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quelle est la formule chimique de l'eau ?",
+  "choix": [
+   "H2O2",
+   "O2",
+   "H2O",
+   "CO2"
+  ],
+  "reponse": 2,
+  "explication": "Une molécule d'eau contient deux atomes d'hydrogène et un d'oxygène.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-012",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel est le symbole chimique du sodium ?",
+  "choix": [
+   "S",
+   "So",
+   "Na",
+   "Sd"
+  ],
+  "reponse": 2,
+  "explication": "Na vient du latin natrium.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-013",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel est le symbole chimique du fer ?",
+  "choix": [
+   "Fe",
+   "F",
+   "Fr",
+   "Ir"
+  ],
+  "reponse": 0,
+  "explication": "Fe vient du latin ferrum ; F désigne le fluor.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-014",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "À 25 °C, une solution de pH égal à 3 est :",
+  "choix": [
+   "acide",
+   "neutre",
+   "basique",
+   "saturée"
+  ],
+  "reponse": 0,
+  "explication": "Un pH inférieur à 7 indique une solution acide.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-015",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel gaz entretient les combustions dans l'air ?",
+  "choix": [
+   "Le diazote",
+   "Le dioxygène",
+   "L'argon",
+   "Le dioxyde de carbone"
+  ],
+  "reponse": 1,
+  "explication": "Le dioxygène est le comburant de l'air.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-016",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel est le gaz le plus abondant dans l'air ?",
+  "choix": [
+   "Le dioxyde de carbone",
+   "Le dioxygène",
+   "Le diazote",
+   "L'hydrogène"
+  ],
+  "reponse": 2,
+  "explication": "L'air contient environ 78 % de diazote.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-017",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Combien de protons contient un atome de carbone (numéro atomique 6) ?",
+  "choix": [
+   "3",
+   "12",
+   "8",
+   "6"
+  ],
+  "reponse": 3,
+  "explication": "Le numéro atomique est le nombre de protons.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-018",
+  "matiere": "sci",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle est la masse molaire de l'eau ? (H = 1 g/mol, O = 16 g/mol)",
+  "choix": [
+   "16 g/mol",
+   "33 g/mol",
+   "18 g/mol",
+   "17 g/mol"
+  ],
+  "reponse": 2,
+  "explication": "2 × 1 + 16 = 18 g/mol.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-019",
+  "matiere": "sci",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Combien de moles représentent 88 g de dioxyde de carbone ? (C = 12, O = 16 g/mol)",
+  "choix": [
+   "44 mol",
+   "1 mol",
+   "2 mol",
+   "0,5 mol"
+  ],
+  "reponse": 2,
+  "explication": "M(CO2) = 44 g/mol, donc n = 88 ÷ 44 = 2 mol.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-020",
+  "matiere": "sci",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle est la formule brute de l'éthanol ?",
+  "choix": [
+   "CH4O",
+   "C3H8O",
+   "C2H4O2",
+   "C2H6O"
+  ],
+  "reponse": 3,
+  "explication": "L'éthanol s'écrit CH3-CH2-OH.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-021",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quels globules assurent la défense de l'organisme contre les microbes ?",
+  "choix": [
+   "Les globules blancs",
+   "Les plaquettes",
+   "Le plasma",
+   "Les globules rouges"
+  ],
+  "reponse": 0,
+  "explication": "Les globules blancs (leucocytes) participent à l'immunité.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-022",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel est le rôle principal des globules rouges ?",
+  "choix": [
+   "Produire des anticorps",
+   "Transporter le dioxygène",
+   "Coaguler le sang",
+   "Détruire les microbes"
+  ],
+  "reponse": 1,
+  "explication": "L'hémoglobine des globules rouges fixe le dioxygène.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-023",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Par quel processus les plantes vertes fabriquent-elles leur matière organique à la lumière ?",
+  "choix": [
+   "La photosynthèse",
+   "La transpiration",
+   "La fermentation",
+   "La respiration"
+  ],
+  "reponse": 0,
+  "explication": "La photosynthèse utilise la lumière, l'eau et le dioxyde de carbone.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-024",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel insecte transmet le paludisme ?",
+  "choix": [
+   "Le moustique anophèle femelle",
+   "Le moustique Aedes mâle",
+   "La mouche tsé-tsé",
+   "La punaise de lit"
+  ],
+  "reponse": 0,
+  "explication": "Le parasite Plasmodium est transmis par la piqûre de l'anophèle femelle.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-025",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel organe produit l'insuline ?",
+  "choix": [
+   "Le foie",
+   "La rate",
+   "Le rein",
+   "Le pancréas"
+  ],
+  "reponse": 3,
+  "explication": "L'insuline, qui fait baisser la glycémie, est sécrétée par le pancréas.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-026",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Combien de chromosomes contient en général une cellule somatique humaine ?",
+  "choix": [
+   "44",
+   "46",
+   "48",
+   "23"
+  ],
+  "reponse": 1,
+  "explication": "Soit 23 paires de chromosomes.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-027",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Où se déroule normalement la fécondation chez la femme ?",
+  "choix": [
+   "Dans la trompe",
+   "Dans l'ovaire",
+   "Dans le vagin",
+   "Dans l'utérus"
+  ],
+  "reponse": 0,
+  "explication": "Le spermatozoïde rencontre l'ovule dans la trompe, puis l'œuf migre vers l'utérus.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-028",
+  "matiere": "sci",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Dans quel organite se déroule principalement la respiration cellulaire ?",
+  "choix": [
+   "Le ribosome",
+   "Le chloroplaste",
+   "La mitochondrie",
+   "L'appareil de Golgi"
+  ],
+  "reponse": 2,
+  "explication": "La mitochondrie produit l'essentiel de l'ATP.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-029",
+  "matiere": "sci",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle division cellulaire produit les gamètes à partir de cellules à 2n chromosomes ?",
+  "choix": [
+   "La scissiparité",
+   "La mitose",
+   "La fécondation",
+   "La méiose"
+  ],
+  "reponse": 3,
+  "explication": "La méiose réduit de moitié le nombre de chromosomes.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-030",
+  "matiere": "sci",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle base azotée de l'ADN s'apparie avec l'adénine ?",
+  "choix": [
+   "La cytosine",
+   "La thymine",
+   "La guanine",
+   "L'uracile"
+  ],
+  "reponse": 1,
+  "explication": "Dans l'ADN, A s'associe à T et C à G ; l'uracile appartient à l'ARN.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ }
+]

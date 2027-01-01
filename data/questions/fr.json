@@ -1,0 +1,6617 @@
+[
+ {
+  "id": "fr-001",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quelle est la forme correcte : « Demain, nous ___ au marché. »",
+  "choix": [
+   "allerons",
+   "irions",
+   "irons",
+   "allons irons"
+  ],
+  "reponse": 2,
+  "explication": "Au futur simple, le verbe aller se conjugue : j'irai, nous irons.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-002",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "« Il faut que tu ___ tes devoirs. » Quelle forme convient ?",
+  "choix": [
+   "fais",
+   "feras",
+   "faisais",
+   "fasses"
+  ],
+  "reponse": 3,
+  "explication": "Après « il faut que », on emploie le subjonctif : que tu fasses.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-003",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel est le passé simple de « ils » avec le verbe « prendre » ?",
+  "choix": [
+   "ils prissent",
+   "ils prirent",
+   "ils prenèrent",
+   "ils prenaient"
+  ],
+  "reponse": 1,
+  "explication": "Le passé simple de prendre est : je pris, ils prirent.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-004",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "« Si j'avais de l'argent, j'___ une maison. »",
+  "choix": [
+   "achèterai",
+   "achèterais",
+   "aurai acheté",
+   "achetais"
+  ],
+  "reponse": 1,
+  "explication": "Après « si » suivi de l'imparfait, la principale est au conditionnel présent.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-005",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "« Bien qu'il ___ fatigué, il continue à travailler. »",
+  "choix": [
+   "sera",
+   "est",
+   "serait",
+   "soit"
+  ],
+  "reponse": 3,
+  "explication": "La conjonction « bien que » est suivie du subjonctif.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-006",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "À quel temps est le verbe dans « Nous avions terminé » ?",
+  "choix": [
+   "Plus-que-parfait",
+   "Passé composé",
+   "Imparfait",
+   "Passé antérieur"
+  ],
+  "reponse": 0,
+  "explication": "L'auxiliaire à l'imparfait suivi du participe passé forme le plus-que-parfait.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-007",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle phrase contient un passé antérieur ?",
+  "choix": [
+   "Quand il avait fini, il partait.",
+   "Quand il eut fini, il partit.",
+   "Quand il a fini, il est parti.",
+   "Quand il aura fini, il partira."
+  ],
+  "reponse": 1,
+  "explication": "Le passé antérieur se forme avec l'auxiliaire au passé simple.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-008",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel est le participe passé du verbe « résoudre » ?",
+  "choix": [
+   "résous",
+   "résolu",
+   "résolvé",
+   "résoudu"
+  ],
+  "reponse": 1,
+  "explication": "Résoudre fait « résolu » au participe passé.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-009",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quelle est la forme correcte au présent : « Vous ___ la vérité. »",
+  "choix": [
+   "disez",
+   "dites",
+   "disiez",
+   "dîtes"
+  ],
+  "reponse": 1,
+  "explication": "Le verbe dire fait « vous dites » au présent, sans accent.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-010",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quelle est la forme correcte au futur : « Tu ___ la lettre ce soir. » (envoyer)",
+  "choix": [
+   "enverras",
+   "enverrais",
+   "envoyeras",
+   "envoieras"
+  ],
+  "reponse": 0,
+  "explication": "Le futur de envoyer est irrégulier : j'enverrai, tu enverras.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-011",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel est le mode du verbe dans « Sachez que la porte est ouverte » pour « sachez » ?",
+  "choix": [
+   "Infinitif",
+   "Indicatif",
+   "Impératif",
+   "Subjonctif"
+  ],
+  "reponse": 2,
+  "explication": "« Sachez » s'adresse directement à quelqu'un, sans sujet exprimé : c'est l'impératif du verbe savoir.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-012",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle phrase est à la voix passive ?",
+  "choix": [
+   "Les députés ont voté la loi.",
+   "La loi a été votée par les députés.",
+   "La séance s'est ouverte à neuf heures.",
+   "Les députés sont arrivés tôt."
+  ],
+  "reponse": 1,
+  "explication": "À la voix passive, le sujet subit l'action et le complément d'agent est introduit par « par ».",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-013",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Choisissez la phrase correctement écrite.",
+  "choix": [
+   "Les enfant sont rentrés.",
+   "Les enfants sont rentré.",
+   "Les enfants sont rentrées.",
+   "Les enfants sont rentrés."
+  ],
+  "reponse": 3,
+  "explication": "Avec l'auxiliaire être, le participe passé s'accorde avec le sujet.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-014",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "« Les lettres que j'ai ___ sont arrivées. »",
+  "choix": [
+   "écrite",
+   "écrits",
+   "écrites",
+   "écrit"
+  ],
+  "reponse": 2,
+  "explication": "Avec avoir, le participe passé s'accorde avec le COD placé avant le verbe, ici « que » mis pour « les lettres ».",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-015",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "« Elles se sont ___ pendant une heure. »",
+  "choix": [
+   "parlés",
+   "parlée",
+   "parlé",
+   "parlées"
+  ],
+  "reponse": 2,
+  "explication": "On parle à quelqu'un : le pronom « se » est un COI, le participe reste invariable.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-016",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "« La robe qu'elle s'est ___ est très belle. »",
+  "choix": [
+   "acheter",
+   "achetée",
+   "achetés",
+   "acheté"
+  ],
+  "reponse": 1,
+  "explication": "Le COD « que » (la robe) précède le verbe : le participe s'accorde.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-017",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Complétez : « Il ___ parti ___ le dire. »",
+  "choix": [
+   "est, sans",
+   "et, s'en",
+   "et, sans",
+   "est, s'en"
+  ],
+  "reponse": 0,
+  "explication": "« Est » est le verbe être ; « sans » est la préposition qui marque l'absence.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-018",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Complétez : « Les élèves rangent ___ cahiers. »",
+  "choix": [
+   "leur",
+   "l'heure",
+   "leurs",
+   "leures"
+  ],
+  "reponse": 2,
+  "explication": "Devant un nom au pluriel, le déterminant possessif prend un s : leurs cahiers.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-019",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel est le pluriel de « un travail » ?",
+  "choix": [
+   "des travaus",
+   "des travails",
+   "des travaires",
+   "des travaux"
+  ],
+  "reponse": 3,
+  "explication": "Travail fait partie des noms en -ail qui ont un pluriel en -aux.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-020",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel est le pluriel de « un genou » ?",
+  "choix": [
+   "des genoua",
+   "des genoux",
+   "des genous",
+   "des genoues"
+  ],
+  "reponse": 1,
+  "explication": "Bijou, caillou, chou, genou, hibou, joujou et pou prennent un x.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-021",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel mot est correctement orthographié ?",
+  "choix": [
+   "développemment",
+   "devellopement",
+   "développement",
+   "dévelopement"
+  ],
+  "reponse": 2,
+  "explication": "Développement s'écrit avec un l et deux p.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-022",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel adverbe est correctement écrit ?",
+  "choix": [
+   "évidemant",
+   "évidament",
+   "évidemment",
+   "évidement"
+  ],
+  "reponse": 2,
+  "explication": "Les adjectifs en -ent forment un adverbe en -emment : évident, évidemment.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-023",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Choisissez la phrase correcte.",
+  "choix": [
+   "Quelque effort qu'il fasse, il échoue.",
+   "Quelques effort qu'il fasse, il échoue.",
+   "Quel que effort qu'il fasse, il échoue.",
+   "Quelqu'effort qu'il fasse, il échoue."
+  ],
+  "reponse": 0,
+  "explication": "Devant un nom, « quelque... que » a le sens de « quel que soit » et s'écrit en un mot, sans élision devant « effort ».",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-024",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Complétez : « ___ soient les difficultés, nous avancerons. »",
+  "choix": [
+   "Quel que",
+   "Quelles que",
+   "Quelles qu'elles",
+   "Quelque"
+  ],
+  "reponse": 1,
+  "explication": "Devant le verbe être, « quel que » s'écrit en deux mots et « quel » s'accorde avec le sujet « les difficultés ».",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-025",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Complétez : « Elle est ___ contente de son résultat. »",
+  "choix": [
+   "toutes",
+   "tout",
+   "toute",
+   "touts"
+  ],
+  "reponse": 2,
+  "explication": "« Tout » adverbe reste invariable, sauf devant un adjectif féminin commençant par une consonne : toute contente.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-026",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "« Les deux cent___ élèves et les trois mille___ livres. » Quelles terminaisons conviennent ?",
+  "choix": [
+   "s à cent, pas de s à mille",
+   "pas de s à cent, s à mille",
+   "s à cent et s à mille",
+   "Ni s à cent, ni s à mille"
+  ],
+  "reponse": 0,
+  "explication": "« Cent » multiplié et non suivi d'un autre nombre prend un s (deux cents élèves). « Mille » est invariable.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-027",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Dans « Le chien aboie fort », quelle est la nature de « fort » ?",
+  "choix": [
+   "Nom",
+   "Préposition",
+   "Adjectif",
+   "Adverbe"
+  ],
+  "reponse": 3,
+  "explication": "« Fort » modifie le verbe aboyer : c'est un adverbe.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-028",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Dans « Awa mange une mangue », quelle est la fonction de « une mangue » ?",
+  "choix": [
+   "Complément d'objet direct",
+   "Complément circonstanciel",
+   "Sujet",
+   "Attribut du sujet"
+  ],
+  "reponse": 0,
+  "explication": "Le groupe répond à la question « mange quoi ? » sans préposition.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-029",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Dans « Ce garçon est intelligent », quelle est la fonction de « intelligent » ?",
+  "choix": [
+   "Épithète",
+   "COD",
+   "Attribut du sujet",
+   "Apposition"
+  ],
+  "reponse": 2,
+  "explication": "L'adjectif est relié au sujet par le verbe d'état « être ».",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-030",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quelle est la nature de « qui » dans « L'homme qui passe est mon oncle » ?",
+  "choix": [
+   "Pronom interrogatif",
+   "Conjonction de subordination",
+   "Pronom relatif",
+   "Déterminant"
+  ],
+  "reponse": 2,
+  "explication": "« Qui » reprend l'antécédent « l'homme » et introduit une proposition relative.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-031",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Dans « Je reste parce qu'il pleut », la subordonnée exprime :",
+  "choix": [
+   "La concession",
+   "La conséquence",
+   "Le but",
+   "La cause"
+  ],
+  "reponse": 3,
+  "explication": "« Parce que » introduit la cause.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-032",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Dans « Parle plus fort afin qu'on t'entende », la subordonnée exprime :",
+  "choix": [
+   "La cause",
+   "Le but",
+   "La condition",
+   "La comparaison"
+  ],
+  "reponse": 1,
+  "explication": "« Afin que » introduit le but, avec le subjonctif.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-033",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Dans « Il a tant couru qu'il est essoufflé », la subordonnée exprime :",
+  "choix": [
+   "La conséquence",
+   "La concession",
+   "Le but",
+   "La cause"
+  ],
+  "reponse": 0,
+  "explication": "La tournure « tant... que » exprime la conséquence.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-034",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Transposez au discours indirect : il a dit : « Je viendrai. »",
+  "choix": [
+   "Il a dit que je viendrai.",
+   "Il a dit qu'il était venu.",
+   "Il a dit qu'il viendrait.",
+   "Il a dit qu'il est venu demain."
+  ],
+  "reponse": 2,
+  "explication": "Avec un verbe introducteur au passé, le futur devient conditionnel présent.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-035",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quelle phrase est interro-négative ?",
+  "choix": [
+   "Viens vite !",
+   "Tu ne viens pas.",
+   "Viens-tu ?",
+   "Ne viens-tu pas ?"
+  ],
+  "reponse": 3,
+  "explication": "Elle combine la forme interrogative et la négation.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-036",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel est le synonyme de « rapide » ?",
+  "choix": [
+   "Véloce",
+   "Lourd",
+   "Lent",
+   "Timide"
+  ],
+  "reponse": 0,
+  "explication": "Véloce signifie très rapide.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-037",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel est le contraire de « généreux » ?",
+  "choix": [
+   "Avare",
+   "Riche",
+   "Prodigue",
+   "Aimable"
+  ],
+  "reponse": 0,
+  "explication": "Un avare refuse de donner ou de dépenser.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-038",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Que signifie l'adjectif « éphémère » ?",
+  "choix": [
+   "Qui dure peu",
+   "Qui revient chaque année",
+   "Qui est très grand",
+   "Qui dure toujours"
+  ],
+  "reponse": 0,
+  "explication": "Éphémère qualifie ce qui ne dure qu'un court moment.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-039",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Que signifie « pallier » ?",
+  "choix": [
+   "Remédier à un manque",
+   "Aggraver un problème",
+   "Annoncer une nouvelle",
+   "Retarder un départ"
+  ],
+  "reponse": 0,
+  "explication": "Pallier un manque, c'est y remédier, souvent provisoirement ; le verbe est transitif direct.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-040",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel mot désigne une personne qui parle plusieurs langues ?",
+  "choix": [
+   "Philanthrope",
+   "Misanthrope",
+   "Polygone",
+   "Polyglotte"
+  ],
+  "reponse": 3,
+  "explication": "Poly signifie « plusieurs » et glotte vient du grec pour « langue ».",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-041",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel est le sens du préfixe dans « illisible » ?",
+  "choix": [
+   "L'excès",
+   "L'antériorité",
+   "La répétition",
+   "La négation"
+  ],
+  "reponse": 3,
+  "explication": "Le préfixe il- (forme de in-) marque la négation.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-042",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel homonyme complète la phrase : « Le ___ du village a réuni les habitants. »",
+  "choix": [
+   "mets",
+   "maire",
+   "mère",
+   "mer"
+  ],
+  "reponse": 1,
+  "explication": "Le maire est le premier responsable d'une commune.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-043",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel paronyme convient : « Il a été victime d'une ___ injuste » (accusation d'un crime) ?",
+  "choix": [
+   "inoculation",
+   "disculpation",
+   "inculpation",
+   "inculcation"
+  ],
+  "reponse": 2,
+  "explication": "L'inculpation est le fait d'imputer une infraction à quelqu'un.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-044",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Que signifie l'expression « mettre la charrue avant les bœufs » ?",
+  "choix": [
+   "Faire les choses dans le désordre",
+   "Abandonner un projet",
+   "Travailler très dur",
+   "Agir avec prudence"
+  ],
+  "reponse": 0,
+  "explication": "L'expression désigne le fait de commencer par ce qui devrait venir après.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-045",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel est le sens de « prolixe » ?",
+  "choix": [
+   "Qui ment souvent",
+   "Qui travaille vite",
+   "Qui parle très peu",
+   "Qui parle ou écrit trop longuement"
+  ],
+  "reponse": 3,
+  "explication": "Un discours prolixe est long et diffus.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-046",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "« Cet homme est fort comme un lion. » Il s'agit d'une :",
+  "choix": [
+   "Hyperbole",
+   "Comparaison",
+   "Métaphore",
+   "Personnification"
+  ],
+  "reponse": 1,
+  "explication": "La comparaison utilise un outil comparatif, ici « comme ».",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-047",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "« Cet homme est un lion. » Quelle figure de style ?",
+  "choix": [
+   "Comparaison",
+   "Litote",
+   "Métaphore",
+   "Antithèse"
+  ],
+  "reponse": 2,
+  "explication": "La métaphore rapproche deux éléments sans outil de comparaison.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-048",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "« Le vent murmure dans les arbres. » Quelle figure ?",
+  "choix": [
+   "Euphémisme",
+   "Personnification",
+   "Antithèse",
+   "Anaphore"
+  ],
+  "reponse": 1,
+  "explication": "On prête au vent une action humaine.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-049",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "« Je meurs de soif. » Quelle figure ?",
+  "choix": [
+   "Litote",
+   "Périphrase",
+   "Hyperbole",
+   "Euphémisme"
+  ],
+  "reponse": 2,
+  "explication": "L'hyperbole exagère la réalité.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-050",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "« Il nous a quittés » pour dire « il est mort » est :",
+  "choix": [
+   "Une antithèse",
+   "Un euphémisme",
+   "Une anaphore",
+   "Une hyperbole"
+  ],
+  "reponse": 1,
+  "explication": "L'euphémisme atténue une réalité pénible.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-051",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "« Va, je ne te hais point » (Corneille, Le Cid) est un exemple de :",
+  "choix": [
+   "Métonymie",
+   "Oxymore",
+   "Hyperbole",
+   "Litote"
+  ],
+  "reponse": 3,
+  "explication": "La litote dit moins pour faire entendre davantage : Chimène avoue son amour.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-052",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "« Cette obscure clarté » est :",
+  "choix": [
+   "Une gradation",
+   "Une anaphore",
+   "Une métonymie",
+   "Un oxymore"
+  ],
+  "reponse": 3,
+  "explication": "L'oxymore réunit deux termes contradictoires dans un même groupe.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-053",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "« Boire un verre » est un exemple de :",
+  "choix": [
+   "Métonymie",
+   "Antiphrase",
+   "Personnification",
+   "Métaphore"
+  ],
+  "reponse": 0,
+  "explication": "On désigne le contenu par le contenant.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-054",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La répétition d'un même mot au début de plusieurs phrases ou vers est :",
+  "choix": [
+   "L'allitération",
+   "La périphrase",
+   "La gradation",
+   "L'anaphore"
+  ],
+  "reponse": 3,
+  "explication": "L'anaphore répète un mot ou un groupe en tête de proposition ou de vers.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-055",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "« Pour qui sont ces serpents qui sifflent sur vos têtes ? » illustre :",
+  "choix": [
+   "Une allitération",
+   "Une périphrase",
+   "Une litote",
+   "Une antiphrase"
+  ],
+  "reponse": 0,
+  "explication": "La répétition de la consonne s imite le sifflement des serpents (Racine, Andromaque).",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-056",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Complétez : « Les fruits ___ nous avons cueillis sont mûrs. »",
+  "choix": [
+   "qui",
+   "où",
+   "dont",
+   "que"
+  ],
+  "reponse": 3,
+  "explication": "« Que » est le pronom relatif complément d'objet direct de « cueillis ».",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-057",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Complétez : « Voici le livre ___ je t'ai parlé. »",
+  "choix": [
+   "qui",
+   "dont",
+   "lequel",
+   "que"
+  ],
+  "reponse": 1,
+  "explication": "On parle « de » quelque chose : le relatif est « dont ».",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-058",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel est le féminin de « un acteur » ?",
+  "choix": [
+   "une actresse",
+   "une acteure",
+   "une acteuse",
+   "une actrice"
+  ],
+  "reponse": 3,
+  "explication": "Les noms en -teur comme acteur, directeur ou instituteur font souvent leur féminin en -trice.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-059",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel mot appartient à la famille de « terre » ?",
+  "choix": [
+   "enterrer",
+   "terrible",
+   "terminer",
+   "terreur"
+  ],
+  "reponse": 0,
+  "explication": "Enterrer signifie mettre en terre ; les autres mots ont une autre origine.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-060",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Complétez : « ___ va-t-il ce soir ? »",
+  "choix": [
+   "Août",
+   "Houx",
+   "Où",
+   "Ou"
+  ],
+  "reponse": 2,
+  "explication": "« Où » avec accent marque le lieu ; « ou » sans accent marque le choix.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-061",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel nom correspond correctement au verbe « remercier » ?",
+  "choix": [
+   "remerciament",
+   "remerciemment",
+   "remerciement",
+   "remerssiement"
+  ],
+  "reponse": 2,
+  "explication": "Le e du verbe est conservé.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-062",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel texte a pour but principal de convaincre ou persuader ?",
+  "choix": [
+   "Le texte argumentatif",
+   "Le texte descriptif",
+   "Le texte narratif",
+   "Le texte injonctif"
+  ],
+  "reponse": 0,
+  "explication": "Il défend une thèse.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-063",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Que signifie « frugal » (un repas frugal) ?",
+  "choix": [
+   "Très copieux",
+   "Très coûteux",
+   "Composé de fruits seulement",
+   "Simple et peu abondant"
+  ],
+  "reponse": 3,
+  "explication": "Frugal : qui se contente de peu.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-064",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Dans « Sur la branche chante un oiseau », quel est le sujet du verbe « chante » ?",
+  "choix": [
+   "Sur la branche",
+   "la branche",
+   "Il n'y en a pas",
+   "un oiseau"
+  ],
+  "reponse": 3,
+  "explication": "Le sujet est inversé : c'est l'oiseau qui chante.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-065",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Une longue réplique adressée à un autre personnage est :",
+  "choix": [
+   "Une stichomythie",
+   "Une tirade",
+   "Une didascalie",
+   "Un aparté"
+  ],
+  "reponse": 1,
+  "explication": "La tirade est ininterrompue.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-066",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Au futur simple : « Tu ___ ce film. » (voir)",
+  "choix": [
+   "voiras",
+   "verrais",
+   "verras",
+   "voyeras"
+  ],
+  "reponse": 2,
+  "explication": "Voir double le r au futur : tu verras.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-067",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Dans « La ville a été inondée par la pluie », quelle est la fonction de « par la pluie » ?",
+  "choix": [
+   "Complément d'agent",
+   "Complément du nom",
+   "Attribut du sujet",
+   "Complément d'objet direct"
+  ],
+  "reponse": 0,
+  "explication": "À la voix passive, le complément d'agent indique qui fait l'action.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-068",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Complétez : « Les filles sont ___. » (parti)",
+  "choix": [
+   "parties",
+   "partie",
+   "parti",
+   "partis"
+  ],
+  "reponse": 0,
+  "explication": "Avec être, le participe s'accorde avec le sujet.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-069",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel mot est correctement orthographié ?",
+  "choix": [
+   "accueil",
+   "accueuil",
+   "acceuil",
+   "acuueil"
+  ],
+  "reponse": 0,
+  "explication": "Après un c dur, on écrit « ueil ».",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-070",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel est le féminin de l'adjectif « public » ?",
+  "choix": [
+   "publique",
+   "publicque",
+   "publice",
+   "publiche"
+  ],
+  "reponse": 0,
+  "explication": "Le c devient que.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-071",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Au passé composé : « Elle ___ au marché. » (aller)",
+  "choix": [
+   "est allé",
+   "a allé",
+   "est allée",
+   "a allée"
+  ],
+  "reponse": 2,
+  "explication": "Aller se conjugue avec être et s'accorde avec le sujet.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-072",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Poser une question qui n'attend pas de réponse est :",
+  "choix": [
+   "Une prétérition",
+   "Une question rhétorique",
+   "Une anaphore",
+   "Une litote"
+  ],
+  "reponse": 1,
+  "explication": "La question sert à affirmer.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-073",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Dans « Je viens avec toi », quelle est la nature de « avec » ?",
+  "choix": [
+   "Conjonction de coordination",
+   "Pronom personnel",
+   "Adverbe de temps",
+   "Préposition"
+  ],
+  "reponse": 3,
+  "explication": "« Avec » introduit le complément « toi ».",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-074",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel est le pluriel de « un bijou » ?",
+  "choix": [
+   "des bijoues",
+   "des bijouxs",
+   "des bijoux",
+   "des bijous"
+  ],
+  "reponse": 2,
+  "explication": "Bijou fait partie des sept noms en -ou prenant un x.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-075",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel est le participe passé du verbe « naître » ?",
+  "choix": [
+   "naissé",
+   "naîtu",
+   "naqui",
+   "né"
+  ],
+  "reponse": 3,
+  "explication": "Naître : il est né.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-076",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel mot convient : « Le volcan est entré en ___. »",
+  "choix": [
+   "éruption",
+   "irruption",
+   "interruption",
+   "effraction"
+  ],
+  "reponse": 0,
+  "explication": "Éruption : jaillissement ; irruption : entrée brusque.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-077",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel est le groupe du verbe « finir » ?",
+  "choix": [
+   "Premier groupe",
+   "Troisième groupe",
+   "Il est auxiliaire",
+   "Deuxième groupe"
+  ],
+  "reponse": 3,
+  "explication": "Son participe présent est en -issant : finissant.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-078",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel est le féminin de l'adjectif « vif » ?",
+  "choix": [
+   "vive",
+   "vivette",
+   "vifve",
+   "vife"
+  ],
+  "reponse": 0,
+  "explication": "Le f devient v.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-079",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Un récit bref, avec peu de personnages et souvent une fin surprenante, est :",
+  "choix": [
+   "Une tragédie",
+   "Un essai",
+   "Une épopée",
+   "Une nouvelle"
+  ],
+  "reponse": 3,
+  "explication": "La nouvelle se distingue du roman par sa brièveté.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-080",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Dans « Plus il travaille, plus il progresse », le rapport exprimé est :",
+  "choix": [
+   "La concession",
+   "La proportion",
+   "La condition",
+   "Le but"
+  ],
+  "reponse": 1,
+  "explication": "La répétition de « plus » établit une variation parallèle.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-081",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Au passé simple : « Nous ___ à l'aube. » (partir)",
+  "choix": [
+   "partâmes",
+   "partirent",
+   "partions",
+   "partîmes"
+  ],
+  "reponse": 3,
+  "explication": "Passé simple de partir : nous partîmes.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-082",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Dans « Personne n'est venu », quelle est la nature de « Personne » ?",
+  "choix": [
+   "Pronom indéfini",
+   "Adverbe de négation",
+   "Pronom relatif",
+   "Nom commun féminin"
+  ],
+  "reponse": 0,
+  "explication": "Employé avec « ne » et sans déterminant, « personne » est un pronom indéfini.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-083",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Dans un schéma narratif, quel événement rompt la situation initiale ?",
+  "choix": [
+   "Le dénouement",
+   "L'élément perturbateur",
+   "La morale",
+   "La situation finale"
+  ],
+  "reponse": 1,
+  "explication": "Il déclenche les péripéties.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-084",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel est le féminin de « un vendeur » ?",
+  "choix": [
+   "une vendeure",
+   "une vendeuse",
+   "une vendresse",
+   "une vendrice"
+  ],
+  "reponse": 1,
+  "explication": "Vendeur fait vendeuse.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-085",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel niveau de langue correspond au mot « bagnole » ?",
+  "choix": [
+   "Technique",
+   "Courant",
+   "Familier",
+   "Soutenu"
+  ],
+  "reponse": 2,
+  "explication": "Le terme courant est « voiture ».",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-086",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Au subjonctif présent : « Avant qu'il ne ___, rentrons. » (pleuvoir)",
+  "choix": [
+   "plut",
+   "pleuvra",
+   "pleuve",
+   "pleut"
+  ],
+  "reponse": 2,
+  "explication": "« Avant que » est suivi du subjonctif.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-087",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Complétez : « Toi et ton frère ___ invités. »",
+  "choix": [
+   "es",
+   "sommes",
+   "est",
+   "êtes"
+  ],
+  "reponse": 3,
+  "explication": "« Toi et ton frère » équivaut à « vous ».",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-088",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Que signifie « apercevoir » ?",
+  "choix": [
+   "Toucher doucement",
+   "Entendre clairement",
+   "Oublier vite",
+   "Voir brièvement ou de loin"
+  ],
+  "reponse": 3,
+  "explication": "Apercevoir : commencer à voir, voir un instant.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-089",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Complétez : « Si tu travailles, tu ___. » (réussir)",
+  "choix": [
+   "réussissais",
+   "réussiras",
+   "réussisses",
+   "réussirais"
+  ],
+  "reponse": 1,
+  "explication": "Avec « si » + présent, la principale peut être au futur.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-090",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "« Je vais, je cours, je vole ! » Quelle figure ?",
+  "choix": [
+   "Oxymore",
+   "Litote",
+   "Gradation",
+   "Comparaison"
+  ],
+  "reponse": 2,
+  "explication": "Les verbes montent en intensité.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-091",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Complétez : « Si tu étais venu, tu ___ la fête. » (voir)",
+  "choix": [
+   "aurais voir",
+   "verrais vu",
+   "auras vu",
+   "aurais vu"
+  ],
+  "reponse": 3,
+  "explication": "Avec « si » + plus-que-parfait, on emploie le conditionnel passé.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-092",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Qui est l'auteur de « Les Bouts de bois de Dieu » ?",
+  "choix": [
+   "Olympe Bhêly-Quenum",
+   "Bernard Dadié",
+   "Ousmane Sembène",
+   "Tchicaya U Tam'si"
+  ],
+  "reponse": 2,
+  "explication": "Roman de 1960 sur la grève des cheminots du Dakar-Niger.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-093",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel est l'antonyme de « prodigue » ?",
+  "choix": [
+   "Économe",
+   "Dépensier",
+   "Fastueux",
+   "Généreux"
+  ],
+  "reponse": 0,
+  "explication": "Le prodigue dépense sans mesure.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-094",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Que signifie « procrastiner » ?",
+  "choix": [
+   "Agir avec précipitation",
+   "Prévoir l'avenir",
+   "Protester fortement",
+   "Remettre à plus tard"
+  ],
+  "reponse": 3,
+  "explication": "Procrastiner : ajourner ses tâches.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-095",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel verbe appartient au troisième groupe ?",
+  "choix": [
+   "partir",
+   "grandir",
+   "chanter",
+   "finir"
+  ],
+  "reponse": 0,
+  "explication": "« Partir » fait « partant » et non « partissant ».",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-096",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Laquelle de ces phrases contient un euphémisme ?",
+  "choix": [
+   "Le soleil sourit.",
+   "Je meurs de faim.",
+   "Elle a rendu son dernier souffle.",
+   "Il est grand comme un baobab."
+  ],
+  "reponse": 2,
+  "explication": "La mort est évoquée de façon adoucie.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-097",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Dans une pièce classique, les premières scènes qui présentent la situation forment :",
+  "choix": [
+   "L'épilogue",
+   "L'exposition",
+   "La catastrophe",
+   "Le dénouement"
+  ],
+  "reponse": 1,
+  "explication": "Elles informent le spectateur.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-098",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La règle des trois unités du théâtre classique concerne :",
+  "choix": [
+   "Le décor, la musique et la danse",
+   "Le rire, les larmes et la peur",
+   "L'action, le temps et le lieu",
+   "L'auteur, le public et la scène"
+  ],
+  "reponse": 2,
+  "explication": "Une seule action, en un jour, en un lieu.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-099",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel est le synonyme de « abondant » ?",
+  "choix": [
+   "Modique",
+   "Maigre",
+   "Copieux",
+   "Rare"
+  ],
+  "reponse": 2,
+  "explication": "Copieux signifie en grande quantité.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-100",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Complétez : « Je me demande ___ il a renoncé. »",
+  "choix": [
+   "pour quoi que",
+   "pourquoi",
+   "pour-quoi",
+   "pourquoique"
+  ],
+  "reponse": 1,
+  "explication": "« Pourquoi » en un mot interroge sur la cause.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-101",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Au subjonctif présent : « Il faut qu'il ___ à l'école. » (aller)",
+  "choix": [
+   "allât",
+   "va",
+   "ira",
+   "aille"
+  ],
+  "reponse": 3,
+  "explication": "Aller : qu'il aille.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-102",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel mot est correctement orthographié ?",
+  "choix": [
+   "toujour",
+   "toutjours",
+   "toujourt",
+   "toujours"
+  ],
+  "reponse": 3,
+  "explication": "L'adverbe se termine par un s.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-103",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel est le pluriel de « un bal » ?",
+  "choix": [
+   "des bals",
+   "des baux",
+   "des baus",
+   "des balx"
+  ],
+  "reponse": 0,
+  "explication": "« Bal » fait exception et prend un s.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-104",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel mot convient : « Son ___ dans la salle a surpris tout le monde. » (entrée soudaine)",
+  "choix": [
+   "éviction",
+   "irruption",
+   "éruption",
+   "érection"
+  ],
+  "reponse": 1,
+  "explication": "Faire irruption : entrer brusquement.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-105",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Au subjonctif présent : « Pourvu qu'elle ___ venir ! » (pouvoir)",
+  "choix": [
+   "pourra",
+   "puisse",
+   "pouvait",
+   "peut"
+  ],
+  "reponse": 1,
+  "explication": "Pouvoir : qu'elle puisse.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-106",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Que signifie « imminent » ?",
+  "choix": [
+   "Qui va se produire très bientôt",
+   "Qui est très haut",
+   "Qui est déjà passé",
+   "Qui est très important"
+  ],
+  "reponse": 0,
+  "explication": "Imminent : sur le point d'arriver.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-107",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Au futur simple : « Ils ___ heureux. » (être)",
+  "choix": [
+   "seraient",
+   "étreront",
+   "serons",
+   "seront"
+  ],
+  "reponse": 3,
+  "explication": "Être : ils seront.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-108",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "« La lune est comme une lampe dans la nuit. » Quelle figure ?",
+  "choix": [
+   "Anaphore",
+   "Litote",
+   "Comparaison",
+   "Métaphore"
+  ],
+  "reponse": 2,
+  "explication": "L'outil « comme » relie les deux éléments.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-109",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Dans « Je doute qu'il ait compris », le verbe « ait compris » est au :",
+  "choix": [
+   "Conditionnel passé",
+   "Passé composé de l'indicatif",
+   "Subjonctif passé",
+   "Subjonctif présent"
+  ],
+  "reponse": 2,
+  "explication": "L'auxiliaire « avoir » est au subjonctif présent.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-110",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Au passé simple : « Elle ___ très heureuse. » (être)",
+  "choix": [
+   "étut",
+   "fut",
+   "fût",
+   "fus"
+  ],
+  "reponse": 1,
+  "explication": "Passé simple d'être : il ou elle fut, sans accent.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-111",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "« La vieille horloge se plaint dans le couloir. » Quelle figure ?",
+  "choix": [
+   "Antithèse",
+   "Personnification",
+   "Gradation",
+   "Métonymie"
+  ],
+  "reponse": 1,
+  "explication": "Un objet reçoit un comportement humain.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-112",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "À la voix passive, « Les paysans cultivaient ces champs » devient :",
+  "choix": [
+   "Ces champs avaient été cultivés par les paysans.",
+   "Ces champs étaient cultivés par les paysans.",
+   "Ces champs sont cultivés par les paysans.",
+   "Ces champs furent cultivés par les paysans."
+  ],
+  "reponse": 1,
+  "explication": "Le temps de l'auxiliaire être reste l'imparfait.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-113",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "« Un silence assourdissant » est :",
+  "choix": [
+   "Un oxymore",
+   "Une comparaison",
+   "Une anaphore",
+   "Une métonymie"
+  ],
+  "reponse": 0,
+  "explication": "Deux termes contradictoires sont réunis dans un même groupe.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-114",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le rejet d'un élément de phrase au début du vers suivant relève de :",
+  "choix": [
+   "L'enjambement",
+   "L'hémistiche",
+   "La césure",
+   "La diérèse"
+  ],
+  "reponse": 0,
+  "explication": "La phrase déborde les limites du vers.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-115",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Lequel de ces mots appartient à la famille de « dent » ?",
+  "choix": [
+   "dentiste",
+   "danse",
+   "dense",
+   "danger"
+  ],
+  "reponse": 0,
+  "explication": "Dentiste est formé sur « dent ».",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-116",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Que signifie « donner sa langue au chat » ?",
+  "choix": [
+   "Nourrir un animal",
+   "Garder un secret",
+   "Parler sans arrêt",
+   "Renoncer à trouver la réponse"
+  ],
+  "reponse": 3,
+  "explication": "On avoue qu'on ne sait pas.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-117",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Complétez : « ___ frappe à la porte. »",
+  "choix": [
+   "Onc",
+   "Ont",
+   "Om",
+   "On"
+  ],
+  "reponse": 3,
+  "explication": "« On » est un pronom sujet : on peut dire « quelqu'un ».",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-118",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Au conditionnel présent : « À ta place, nous ___ autrement. » (agir)",
+  "choix": [
+   "agirions",
+   "agissions",
+   "agirons",
+   "agissons"
+  ],
+  "reponse": 0,
+  "explication": "Le conditionnel ajoute les terminaisons de l'imparfait au radical du futur.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-119",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Complétez : « Peu de gens ___ cette histoire. »",
+  "choix": [
+   "connais",
+   "connaissons",
+   "connaît",
+   "connaissent"
+  ],
+  "reponse": 3,
+  "explication": "Après « peu de » + nom pluriel, le verbe est au pluriel.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-120",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel est l'antonyme de « optimiste » ?",
+  "choix": [
+   "Enthousiaste",
+   "Réaliste",
+   "Confiant",
+   "Pessimiste"
+  ],
+  "reponse": 3,
+  "explication": "Le pessimiste s'attend au pire.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-121",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Que signifie « jeter l'éponge » ?",
+  "choix": [
+   "Se mettre en colère",
+   "Gagner facilement",
+   "Abandonner",
+   "Faire le ménage"
+  ],
+  "reponse": 2,
+  "explication": "L'image vient de la boxe.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-122",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Au futur simple : « Elle ___ la course. » (courir)",
+  "choix": [
+   "courrait",
+   "courira",
+   "courra",
+   "coura"
+  ],
+  "reponse": 2,
+  "explication": "Courir prend deux r au futur.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-123",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Au passé simple : « Il ___ un long discours. » (tenir)",
+  "choix": [
+   "tenit",
+   "tint",
+   "tena",
+   "tînt"
+  ],
+  "reponse": 1,
+  "explication": "Passé simple de tenir : il tint, sans accent circonflexe.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-124",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "« Monter en haut » est :",
+  "choix": [
+   "Un pléonasme",
+   "Une litote",
+   "Une métaphore",
+   "Un oxymore"
+  ],
+  "reponse": 0,
+  "explication": "Les deux mots disent la même idée.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-125",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Complétez : « Elles se sont ___ les mains. » (lavé)",
+  "choix": [
+   "lavé",
+   "lavés",
+   "lavée",
+   "lavées"
+  ],
+  "reponse": 0,
+  "explication": "Le COD « les mains » est placé après : pas d'accord.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-126",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Que désigne un « philanthrope » ?",
+  "choix": [
+   "Celui qui hait les hommes",
+   "Celui qui collectionne les timbres",
+   "Celui qui aime l'humanité et œuvre pour elle",
+   "Celui qui étudie les langues"
+  ],
+  "reponse": 2,
+  "explication": "Du grec : ami de l'homme. Le contraire est misanthrope.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-127",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Que signifie le préfixe « re- » dans « relire » ?",
+  "choix": [
+   "La répétition",
+   "La privation",
+   "La négation",
+   "L'excès"
+  ],
+  "reponse": 0,
+  "explication": "Relire, c'est lire à nouveau.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-128",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Complétez : « Il est trois heures et ___. » (demi)",
+  "choix": [
+   "demies",
+   "demie",
+   "demis",
+   "demi"
+  ],
+  "reponse": 1,
+  "explication": "Après le nom, « demi » prend le genre de « heure ».",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-129",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Au présent : « Nous ___ un colis. » (envoyer)",
+  "choix": [
+   "envoyions",
+   "envoyons",
+   "envoyerons",
+   "envoions"
+  ],
+  "reponse": 1,
+  "explication": "Le y se maintient devant une terminaison prononcée.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-130",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Complétez : « Elles se sont ___ avant de manger. » (lavé)",
+  "choix": [
+   "lavé",
+   "lavés",
+   "lavées",
+   "lavée"
+  ],
+  "reponse": 2,
+  "explication": "Le pronom « se » est COD et représente un féminin pluriel.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-131",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Complétez : « ___ enfants jouent dehors. »",
+  "choix": [
+   "C'est",
+   "Ces",
+   "S'est",
+   "Ses là"
+  ],
+  "reponse": 1,
+  "explication": "« Ces » est le pluriel du démonstratif.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-132",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Au théâtre, le discours d'un personnage seul sur scène est :",
+  "choix": [
+   "Une didascalie",
+   "Un chœur",
+   "Un dialogue",
+   "Un monologue"
+  ],
+  "reponse": 3,
+  "explication": "« Mono » signifie un seul.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-133",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Complétez : « Les efforts ___ il a consentis sont grands. »",
+  "choix": [
+   "à qui",
+   "desquels",
+   "dont",
+   "qu'"
+  ],
+  "reponse": 3,
+  "explication": "« Qu'» est le COD de « consentis », accordé au masculin pluriel.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-134",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel type de phrase est « Fermez la porte. » ?",
+  "choix": [
+   "Interrogative",
+   "Exclamative",
+   "Déclarative",
+   "Impérative"
+  ],
+  "reponse": 3,
+  "explication": "Elle exprime un ordre.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-135",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Lequel de ces mots est une conjonction de subordination ?",
+  "choix": [
+   "mais",
+   "donc",
+   "lorsque",
+   "or"
+  ],
+  "reponse": 2,
+  "explication": "« Lorsque » introduit une proposition subordonnée.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-136",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Au présent : « Ils ___ leurs devoirs. » (faire)",
+  "choix": [
+   "faient",
+   "faisent",
+   "font",
+   "fond"
+  ],
+  "reponse": 2,
+  "explication": "Faire : ils font.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-137",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Complétez : « Tout le monde ___ prêt. »",
+  "choix": [
+   "sommes",
+   "est",
+   "êtes",
+   "sont"
+  ],
+  "reponse": 1,
+  "explication": "« Tout le monde » est singulier.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-138",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel adverbe est correctement écrit ?",
+  "choix": [
+   "prudement",
+   "prudemment",
+   "prudamment",
+   "prudammant"
+  ],
+  "reponse": 1,
+  "explication": "Prudent donne prudemment.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-139",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "À l'imparfait, « Chaque matin, il balayait la cour » exprime :",
+  "choix": [
+   "Une action soudaine",
+   "Une action future",
+   "Un ordre",
+   "Une habitude"
+  ],
+  "reponse": 3,
+  "explication": "La répétition est marquée par « chaque matin ».",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-140",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Que signifie « tirer les vers du nez » ?",
+  "choix": [
+   "Soigner une maladie",
+   "Mentir effrontément",
+   "Se moquer de quelqu'un",
+   "Faire avouer habilement"
+  ],
+  "reponse": 3,
+  "explication": "Amener quelqu'un à dire ce qu'il cache.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-141",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel mot est correctement orthographié ?",
+  "choix": [
+   "beaucoups",
+   "beaucou",
+   "beaucoup",
+   "baucoup"
+  ],
+  "reponse": 2,
+  "explication": "L'adverbe s'écrit avec un p final.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-142",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Au passé simple : « Ils ___ la nouvelle avec joie. » (recevoir)",
+  "choix": [
+   "recevèrent",
+   "recevaient",
+   "reçurent",
+   "reçoivirent"
+  ],
+  "reponse": 2,
+  "explication": "Passé simple de recevoir : ils reçurent.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-143",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Un récit court, transmis oralement, commençant souvent par « Il était une fois » est :",
+  "choix": [
+   "Un conte",
+   "Une autobiographie",
+   "Un roman",
+   "Un essai"
+  ],
+  "reponse": 0,
+  "explication": "Le conte mêle souvent le merveilleux.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-144",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "À l'impératif, deuxième personne du singulier : « ___ tes leçons. » (apprendre)",
+  "choix": [
+   "Apprend",
+   "Apprends",
+   "Apprenne",
+   "Apprendes"
+  ],
+  "reponse": 1,
+  "explication": "L'impératif d'apprendre garde le s : apprends.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-145",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Des rimes disposées selon le schéma ABAB sont :",
+  "choix": [
+   "Embrassées",
+   "Croisées",
+   "Libres",
+   "Suivies"
+  ],
+  "reponse": 1,
+  "explication": "Les rimes alternent.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-146",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Complétez : « Nous avons ___ des mangues. » (mangé)",
+  "choix": [
+   "mangé",
+   "manger",
+   "mangés",
+   "mangées"
+  ],
+  "reponse": 0,
+  "explication": "Avec avoir, pas d'accord avec le sujet et le COD est placé après.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-147",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Dans « Le garçon [que tu vois] est mon frère », la proposition entre crochets est :",
+  "choix": [
+   "Une proposition principale",
+   "Une subordonnée complétive",
+   "Une subordonnée interrogative",
+   "Une subordonnée relative"
+  ],
+  "reponse": 3,
+  "explication": "Elle complète l'antécédent « garçon » et débute par le relatif « que ».",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-148",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel est le participe passé du verbe « ouvrir » ?",
+  "choix": [
+   "ouvrit",
+   "ouvert",
+   "ouvri",
+   "ouvru"
+  ],
+  "reponse": 1,
+  "explication": "Ouvrir : j'ai ouvert.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-149",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Au discours indirect, « Elle demanda : \"Où vas-tu ?\" » devient :",
+  "choix": [
+   "Elle demanda où vas-tu.",
+   "Elle demanda qu'où il allait.",
+   "Elle demanda où il allait.",
+   "Elle demanda où est-ce que tu vas."
+  ],
+  "reponse": 2,
+  "explication": "L'interrogative indirecte n'a ni inversion ni point d'interrogation, et le présent passe à l'imparfait.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-150",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel mot est correctement orthographié ?",
+  "choix": [
+   "rythm",
+   "rythme",
+   "rhytme",
+   "rytme"
+  ],
+  "reponse": 1,
+  "explication": "Un seul h, placé après le t.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-151",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Que signifie « exhaustif » ?",
+  "choix": [
+   "Complet, qui n'omet rien",
+   "Approximatif",
+   "Fatigant",
+   "Très court"
+  ],
+  "reponse": 0,
+  "explication": "Une liste exhaustive contient tous les éléments.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-152",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Dans « Quoiqu'il soit riche, il vit simplement », la subordonnée exprime :",
+  "choix": [
+   "La concession",
+   "Le but",
+   "La cause",
+   "La condition"
+  ],
+  "reponse": 0,
+  "explication": "« Quoique » introduit un fait qui aurait pu empêcher l'action principale.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-153",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Un poème exprimant la plainte et la mélancolie est :",
+  "choix": [
+   "Une comédie",
+   "Une élégie",
+   "Une épigramme",
+   "Un pamphlet"
+  ],
+  "reponse": 1,
+  "explication": "L'élégie chante le regret et la douleur.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-154",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel mouvement littéraire Léopold Sédar Senghor et Aimé Césaire ont-ils fondé avec Léon-Gontran Damas ?",
+  "choix": [
+   "Le réalisme",
+   "La Négritude",
+   "Le romantisme",
+   "Le surréalisme"
+  ],
+  "reponse": 1,
+  "explication": "La Négritude revendique les valeurs culturelles du monde noir.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-155",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Conjuguez au présent : « Nous ___ le repas. » (manger)",
+  "choix": [
+   "mangeions",
+   "mangeont",
+   "mangons",
+   "mangeons"
+  ],
+  "reponse": 3,
+  "explication": "Les verbes en -ger prennent un e devant o.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-156",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Complétez : « des ___ » (chou-fleur)",
+  "choix": [
+   "chous-fleurs",
+   "chou-fleurs",
+   "choux-fleurs",
+   "choux-fleur"
+  ],
+  "reponse": 2,
+  "explication": "Deux noms en apposition prennent la marque du pluriel.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-157",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "« Il mange des oranges. » devient, avec un pronom :",
+  "choix": [
+   "Il leur mange.",
+   "Il y mange.",
+   "Il en mange.",
+   "Il les mange des."
+  ],
+  "reponse": 2,
+  "explication": "« En » remplace un complément introduit par « des ».",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-158",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Complétez : « C'est toi qui ___ venu le premier. »",
+  "choix": [
+   "es",
+   "ai",
+   "est",
+   "êtes"
+  ],
+  "reponse": 0,
+  "explication": "« Qui » reprend « toi », deuxième personne.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-159",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Au présent : « Tu ___ les légumes. » (peler)",
+  "choix": [
+   "pèles",
+   "pêles",
+   "pèlles",
+   "peles"
+  ],
+  "reponse": 0,
+  "explication": "Peler prend un accent grave devant une syllabe muette.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-160",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Complétez : « Plus d'un candidat ___ échoué. »",
+  "choix": [
+   "ont",
+   "avez",
+   "a",
+   "avons"
+  ],
+  "reponse": 2,
+  "explication": "Après « plus d'un », le verbe se met en principe au singulier.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-161",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "« La capitale économique du Burkina Faso » pour désigner Bobo-Dioulasso est :",
+  "choix": [
+   "Une antithèse",
+   "Une litote",
+   "Une périphrase",
+   "Un oxymore"
+  ],
+  "reponse": 2,
+  "explication": "On remplace un nom par une expression qui le décrit.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-162",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "À l'impératif, deuxième personne du singulier : « ___ la porte. » (fermer)",
+  "choix": [
+   "Fermez",
+   "Ferme",
+   "Fermes",
+   "Ferment"
+  ],
+  "reponse": 1,
+  "explication": "Les verbes en -er ne prennent pas de s à l'impératif singulier.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-163",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Un narrateur qui dit « je » et participe à l'histoire produit un récit :",
+  "choix": [
+   "À la première personne",
+   "Purement descriptif",
+   "À la troisième personne",
+   "Sans narrateur"
+  ],
+  "reponse": 0,
+  "explication": "Le pronom « je » désigne le narrateur personnage.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-164",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Dans « Il pleut ; nous restons à la maison », les deux propositions sont :",
+  "choix": [
+   "Subordonnées",
+   "Juxtaposées",
+   "Coordonnées",
+   "Enchâssées"
+  ],
+  "reponse": 1,
+  "explication": "Elles sont séparées par un simple signe de ponctuation.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-165",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Dans « Fatou, viens ici ! », quelle est la fonction de « Fatou » ?",
+  "choix": [
+   "Apostrophe",
+   "Attribut",
+   "Sujet",
+   "Apposition"
+  ],
+  "reponse": 0,
+  "explication": "Le mot désigne la personne à qui l'on s'adresse.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-166",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Un vers de dix syllabes est :",
+  "choix": [
+   "Un octosyllabe",
+   "Un heptasyllabe",
+   "Un alexandrin",
+   "Un décasyllabe"
+  ],
+  "reponse": 3,
+  "explication": "« Déca » signifie dix.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-167",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Au présent : « Je t'___ demain matin. » (appeler)",
+  "choix": [
+   "apelle",
+   "appele",
+   "appelle",
+   "appèle"
+  ],
+  "reponse": 2,
+  "explication": "Appeler double le l devant un e muet.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-168",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Complétez : « Il travaille ___ il est malade. »",
+  "choix": [
+   "quoi qu'",
+   "quoiqu'",
+   "quoi-qu'",
+   "quoique qu'"
+  ],
+  "reponse": 1,
+  "explication": "« Quoique » en un mot signifie « bien que ».",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-169",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Que signifie « circonspect » ?",
+  "choix": [
+   "Fier et méprisant",
+   "Imprudent et bavard",
+   "Prudent et réservé",
+   "Joyeux et confiant"
+  ],
+  "reponse": 2,
+  "explication": "Circonspect : qui agit avec précaution.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-170",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Dans « Moussa offre un cadeau à sa sœur », quelle est la fonction de « à sa sœur » ?",
+  "choix": [
+   "Complément d'objet direct",
+   "Complément d'objet indirect",
+   "Attribut du sujet",
+   "Sujet"
+  ],
+  "reponse": 1,
+  "explication": "Le complément second est introduit par la préposition « à ».",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-171",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Complétez : « Elles se sont ___ de l'erreur. » (aperçu)",
+  "choix": [
+   "aperçus",
+   "aperçu",
+   "aperçue",
+   "aperçues"
+  ],
+  "reponse": 3,
+  "explication": "S'apercevoir s'accorde avec le sujet.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-172",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Pour dire qu'une personne est aveugle, « non-voyant » est :",
+  "choix": [
+   "Une allitération",
+   "Un euphémisme",
+   "Une hyperbole",
+   "Une gradation"
+  ],
+  "reponse": 1,
+  "explication": "Le terme atténue la réalité.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-173",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Complétez : « Il ___ un vélo neuf. »",
+  "choix": [
+   "ah",
+   "a",
+   "à",
+   "as"
+  ],
+  "reponse": 1,
+  "explication": "« A » sans accent est le verbe avoir : on peut dire « avait ».",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-174",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Des rimes disposées selon le schéma ABBA sont dites :",
+  "choix": [
+   "Croisées",
+   "Embrassées",
+   "Mêlées",
+   "Plates"
+  ],
+  "reponse": 1,
+  "explication": "Une rime en enferme une autre.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-175",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Un texte argumentatif en prose où l'auteur expose librement sa réflexion est :",
+  "choix": [
+   "Un essai",
+   "Une ode",
+   "Un conte",
+   "Une farce"
+  ],
+  "reponse": 0,
+  "explication": "Le genre est illustré par Montaigne.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-176",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Au présent : « Je ___ la réponse. » (savoir)",
+  "choix": [
+   "sès",
+   "sait",
+   "sai",
+   "sais"
+  ],
+  "reponse": 3,
+  "explication": "Savoir : je sais.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-177",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Un poème de quatorze vers composé de deux quatrains et deux tercets est :",
+  "choix": [
+   "Un sonnet",
+   "Un haïku",
+   "Une ballade",
+   "Une ode"
+  ],
+  "reponse": 0,
+  "explication": "C'est la forme fixe du sonnet.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-178",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Au subjonctif présent : « Il faut que nous ___ à l'heure. » (être)",
+  "choix": [
+   "soyons",
+   "soyions",
+   "sommes",
+   "serons"
+  ],
+  "reponse": 0,
+  "explication": "Que nous soyons, sans i après le y.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-179",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Complétez : « Ma mère est ___ hier soir. » (arrivé)",
+  "choix": [
+   "arrivé",
+   "arrivée",
+   "arriver",
+   "arrivés"
+  ],
+  "reponse": 1,
+  "explication": "Avec être, accord au féminin singulier.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-180",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Dans « Cette maison est ancienne », quelle est la nature de « Cette » ?",
+  "choix": [
+   "Déterminant démonstratif",
+   "Déterminant possessif",
+   "Pronom démonstratif",
+   "Article défini"
+  ],
+  "reponse": 0,
+  "explication": "« Cette » accompagne le nom « maison » et le désigne.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-181",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Que signifie « acrimonie » ?",
+  "choix": [
+   "Douceur de caractère",
+   "Aigreur dans les propos ou le ton",
+   "Habileté manuelle",
+   "Grande générosité"
+  ],
+  "reponse": 1,
+  "explication": "L'acrimonie traduit une mauvaise humeur mordante.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-182",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Au subjonctif présent : « Je veux que tu ___ du courage. » (avoir)",
+  "choix": [
+   "auras",
+   "ais",
+   "as",
+   "aies"
+  ],
+  "reponse": 3,
+  "explication": "Avoir : que tu aies.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-183",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Au présent : « Elle ___ son pagne. » (coudre)",
+  "choix": [
+   "cout",
+   "coud",
+   "coude",
+   "couds"
+  ],
+  "reponse": 1,
+  "explication": "Coudre garde le d : elle coud.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-184",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel mot est correctement orthographié ?",
+  "choix": [
+   "professeur",
+   "proffeseur",
+   "proffesseur",
+   "profeseur"
+  ],
+  "reponse": 0,
+  "explication": "Un seul f et deux s.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-185",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel est le synonyme de « loquace » ?",
+  "choix": [
+   "Sévère",
+   "Discret",
+   "Bavard",
+   "Taciturne"
+  ],
+  "reponse": 2,
+  "explication": "Loquace : qui parle volontiers.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-186",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Complétez : « Il vend des ___. » (timbre-poste)",
+  "choix": [
+   "timbre-poste",
+   "timbres-poste",
+   "timbres-postes",
+   "timbre-postes"
+  ],
+  "reponse": 1,
+  "explication": "Des timbres de la poste : seul le premier nom varie.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-187",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quelle phrase est correctement accordée ?",
+  "choix": [
+   "Les élèves de ma classe travailles bien.",
+   "Les élèves de ma classe travaille bien.",
+   "Les élèves de ma classe travaillent bien.",
+   "Les élèves de ma classe travaillons bien."
+  ],
+  "reponse": 2,
+  "explication": "Le verbe s'accorde avec « les élèves ».",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-188",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Dans « À condition que tu travailles, tu réussiras », la subordonnée exprime :",
+  "choix": [
+   "La conséquence",
+   "La comparaison",
+   "La condition",
+   "La concession"
+  ],
+  "reponse": 2,
+  "explication": "« À condition que » pose ce qui doit être réalisé.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-189",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "« Toute la ville était dehors » pour « les habitants de la ville » est :",
+  "choix": [
+   "Une litote",
+   "Un oxymore",
+   "Une comparaison",
+   "Une métonymie"
+  ],
+  "reponse": 3,
+  "explication": "Le lieu désigne ceux qui l'occupent.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-190",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Complétez : « Ils sont partis depuis ___ jours. » (80)",
+  "choix": [
+   "quatres-vingts",
+   "quatre-vingt",
+   "quatres-vingt",
+   "quatre-vingts"
+  ],
+  "reponse": 3,
+  "explication": "« Vingt » multiplié et non suivi d'un autre nombre prend un s.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-191",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Qui a écrit « L'Avare » ?",
+  "choix": [
+   "Molière",
+   "Beaumarchais",
+   "Racine",
+   "Corneille"
+  ],
+  "reponse": 0,
+  "explication": "Comédie créée en 1668.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-192",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Qui a écrit « Les Soleils des indépendances » ?",
+  "choix": [
+   "Alioum Fantouré",
+   "Sony Labou Tansi",
+   "Ahmadou Kourouma",
+   "Henri Lopes"
+  ],
+  "reponse": 2,
+  "explication": "Premier roman de l'auteur ivoirien.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-193",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Que signifie « tomber de Charybde en Scylla » ?",
+  "choix": [
+   "Hésiter entre deux amis",
+   "Aller d'un mal à un autre plus grave",
+   "Réussir après un échec",
+   "Passer de la pauvreté à la richesse"
+  ],
+  "reponse": 1,
+  "explication": "Charybde et Scylla sont deux dangers de la légende grecque.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-194",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Complétez : « des chaussures ___ » (marron)",
+  "choix": [
+   "marron",
+   "marronne",
+   "marrons",
+   "marronnes"
+  ],
+  "reponse": 0,
+  "explication": "Un nom employé comme adjectif de couleur reste invariable.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-195",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La rupture de construction dans « Le nez de Cléopâtre, s'il eût été plus court, toute la face de la terre aurait changé » (Pascal) est :",
+  "choix": [
+   "Une périphrase",
+   "Une anaphore",
+   "Une anacoluthe",
+   "Une assonance"
+  ],
+  "reponse": 2,
+  "explication": "La phrase commence sur un sujet qui reste sans verbe.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-196",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La construction en croix « Il faut manger pour vivre et non pas vivre pour manger » est :",
+  "choix": [
+   "Une métonymie",
+   "Un chiasme",
+   "Une allégorie",
+   "Une litote"
+  ],
+  "reponse": 1,
+  "explication": "Les termes sont repris dans l'ordre inverse.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-197",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Complétez : « La fille et le garçon sont ___. » (content)",
+  "choix": [
+   "contente",
+   "contents",
+   "content",
+   "contentes"
+  ],
+  "reponse": 1,
+  "explication": "Masculin et féminin réunis : accord au masculin pluriel.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-198",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel est le synonyme de « courageux » ?",
+  "choix": [
+   "Timide",
+   "Brave",
+   "Paresseux",
+   "Peureux"
+  ],
+  "reponse": 1,
+  "explication": "Brave et courageux ont le même sens.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-199",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Une strophe de quatre vers est :",
+  "choix": [
+   "Un quatrain",
+   "Un tercet",
+   "Un sizain",
+   "Un distique"
+  ],
+  "reponse": 0,
+  "explication": "Quatre vers forment un quatrain.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-200",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel mot convient : « La ___ du fleuve a inondé les champs. »",
+  "choix": [
+   "crue",
+   "cru",
+   "croûte",
+   "crique"
+  ],
+  "reponse": 0,
+  "explication": "La crue est la montée des eaux d'un cours d'eau.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-201",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel paronyme convient : « Le ministre a fait une ___ à la télévision. » ?",
+  "choix": [
+   "élocution",
+   "allocution",
+   "allégation",
+   "allocation"
+  ],
+  "reponse": 1,
+  "explication": "Une allocution est un bref discours ; une allocation est une somme versée.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-202",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel est le contraire de « victoire » ?",
+  "choix": [
+   "Triomphe",
+   "Succès",
+   "Défaite",
+   "Exploit"
+  ],
+  "reponse": 2,
+  "explication": "La défaite est la perte d'un combat ou d'un match.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-203",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Représenter la Justice par une femme aux yeux bandés tenant une balance est :",
+  "choix": [
+   "Une allégorie",
+   "Un pléonasme",
+   "Une allitération",
+   "Une litote"
+  ],
+  "reponse": 0,
+  "explication": "Une idée abstraite prend une forme concrète et développée.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-204",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Complétez : « ___ nous voyagions ensemble, je le connais mal. »",
+  "choix": [
+   "Bien que",
+   "Bienque",
+   "Biens que",
+   "Bien-que"
+  ],
+  "reponse": 0,
+  "explication": "La locution s'écrit en deux mots.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-205",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Un vers de douze syllabes est :",
+  "choix": [
+   "Un octosyllabe",
+   "Un hexasyllabe",
+   "Un alexandrin",
+   "Un décasyllabe"
+  ],
+  "reponse": 2,
+  "explication": "L'alexandrin compte douze syllabes.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-206",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel mot est correctement orthographié ?",
+  "choix": [
+   "appartement",
+   "apartement",
+   "apartemment",
+   "appartemment"
+  ],
+  "reponse": 0,
+  "explication": "Deux p et un seul m avant « ent ».",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-207",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel est le participe passé du verbe « devoir » au masculin singulier ?",
+  "choix": [
+   "devu",
+   "dû",
+   "du",
+   "dut"
+  ],
+  "reponse": 1,
+  "explication": "Le participe « dû » porte un accent circonflexe au masculin singulier.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-208",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Complétez : « Toi et moi ___ amis. »",
+  "choix": [
+   "êtes",
+   "sont",
+   "sommes",
+   "suis"
+  ],
+  "reponse": 2,
+  "explication": "« Toi et moi » équivaut à « nous ».",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-209",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Complétez : « Il boit un ___ d'eau. »",
+  "choix": [
+   "vert",
+   "ver",
+   "vers",
+   "verre"
+  ],
+  "reponse": 3,
+  "explication": "Le récipient s'écrit « verre ».",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-210",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Dans « La petite fille chante », quelle est la nature de « petite » ?",
+  "choix": [
+   "Pronom",
+   "Nom commun",
+   "Adverbe",
+   "Adjectif qualificatif"
+  ],
+  "reponse": 3,
+  "explication": "« Petite » qualifie le nom « fille ».",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-211",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Qui est l'auteur de « Crépuscule des temps anciens » ?",
+  "choix": [
+   "Titinga Frédéric Pacéré",
+   "Nazi Boni",
+   "Norbert Zongo",
+   "Patrick G. Ilboudo"
+  ],
+  "reponse": 1,
+  "explication": "Roman publié en 1962 par cet écrivain de Haute-Volta.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-212",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Conjuguez au présent : « Nous ___ la leçon. » (commencer)",
+  "choix": [
+   "commenceons",
+   "commençeons",
+   "commencons",
+   "commençons"
+  ],
+  "reponse": 3,
+  "explication": "Le c prend une cédille devant o.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-213",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Complétez : « des yeux ___ » (bleu clair)",
+  "choix": [
+   "bleu clair",
+   "bleus clairs",
+   "bleu claires",
+   "bleus clair"
+  ],
+  "reponse": 0,
+  "explication": "L'adjectif de couleur composé est invariable.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-214",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Complétez : « ___ les jours, il lit. »",
+  "choix": [
+   "Toute",
+   "Tous",
+   "Toutes",
+   "Tout"
+  ],
+  "reponse": 1,
+  "explication": "« Jours » est masculin pluriel.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-215",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Complétez : « une ___-heure de marche » (demi)",
+  "choix": [
+   "demis",
+   "demie",
+   "demi",
+   "demies"
+  ],
+  "reponse": 2,
+  "explication": "Devant le nom, « demi » est invariable et suivi d'un trait d'union.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-216",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel mot est un terme générique englobant « table », « chaise » et « armoire » ?",
+  "choix": [
+   "meuble",
+   "outil",
+   "ustensile",
+   "véhicule"
+  ],
+  "reponse": 0,
+  "explication": "C'est l'hyperonyme de ces trois mots.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-217",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Qui a écrit « Une si longue lettre » ?",
+  "choix": [
+   "Aminata Sow Fall",
+   "Ken Bugul",
+   "Mariama Bâ",
+   "Calixthe Beyala"
+  ],
+  "reponse": 2,
+  "explication": "Roman épistolaire publié en 1979.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-218",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "« Je ne vous dirai pas qu'il a menti » est un exemple de :",
+  "choix": [
+   "Métonymie",
+   "Personnification",
+   "Prétérition",
+   "Gradation"
+  ],
+  "reponse": 2,
+  "explication": "On annonce taire ce que l'on dit précisément.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-219",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Que signifie « ubiquité » ?",
+  "choix": [
+   "Faculté d'être présent partout à la fois",
+   "Grande intelligence",
+   "Manque d'unité",
+   "Ancienneté d'un objet"
+  ],
+  "reponse": 0,
+  "explication": "Avoir le don d'ubiquité, c'est être en plusieurs lieux à la fois.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-220",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Complétez : « ___ tu fasses, je te soutiendrai. »",
+  "choix": [
+   "Quoique que",
+   "Quoique",
+   "Quoi que",
+   "Quoi-que"
+  ],
+  "reponse": 2,
+  "explication": "En deux mots, « quoi que » signifie « quelle que soit la chose que ».",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-221",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel est le nom de la personne qui soigne les animaux ?",
+  "choix": [
+   "Zoologiste",
+   "Vétérinaire",
+   "Pédiatre",
+   "Herboriste"
+  ],
+  "reponse": 1,
+  "explication": "Le vétérinaire est le médecin des animaux.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-222",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Complétez : « Les rois se sont ___ sur le trône. » (succédé)",
+  "choix": [
+   "succédé",
+   "succédés",
+   "succédée",
+   "succédées"
+  ],
+  "reponse": 0,
+  "explication": "On succède « à » quelqu'un : « se » est COI.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-223",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel est le subjonctif imparfait du verbe « être » à la troisième personne du singulier ?",
+  "choix": [
+   "qu'il fut",
+   "qu'il était",
+   "qu'il fût",
+   "qu'il soit"
+  ],
+  "reponse": 2,
+  "explication": "Le subjonctif imparfait porte un accent circonflexe : qu'il fût.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-224",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel mot est correctement orthographié ?",
+  "choix": [
+   "exhigence",
+   "éxigence",
+   "exigence",
+   "exigeance"
+  ],
+  "reponse": 2,
+  "explication": "Exigence s'écrit avec « en ».",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-225",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Complétez : « Nous allons ___ Bobo-Dioulasso. »",
+  "choix": [
+   "as",
+   "a",
+   "ah",
+   "à"
+  ],
+  "reponse": 3,
+  "explication": "« À » est ici une préposition.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-226",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Complétez : « Elle marche ___-pieds. » (nu)",
+  "choix": [
+   "nus",
+   "nue",
+   "nues",
+   "nu"
+  ],
+  "reponse": 3,
+  "explication": "Placé devant le nom, « nu » est invariable : nu-pieds.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-227",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel mot est correctement orthographié ?",
+  "choix": [
+   "appercevoire",
+   "apercevoir",
+   "apercevoire",
+   "appercevoir"
+  ],
+  "reponse": 1,
+  "explication": "Apercevoir ne prend qu'un p.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-228",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Une strophe de trois vers est :",
+  "choix": [
+   "Un distique",
+   "Un tercet",
+   "Un quatrain",
+   "Un quintil"
+  ],
+  "reponse": 1,
+  "explication": "Trois vers forment un tercet.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-229",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quelle phrase emploie correctement le pronom relatif ?",
+  "choix": [
+   "La ville qui je suis né est calme.",
+   "La ville que je suis né est calme.",
+   "La ville dont je suis né là est calme.",
+   "La ville où je suis né est calme."
+  ],
+  "reponse": 3,
+  "explication": "« Où » reprend un antécédent désignant un lieu.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-230",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Dans « La terre tourne autour du soleil », le présent exprime :",
+  "choix": [
+   "Un passé récent",
+   "Un futur proche",
+   "Un ordre",
+   "Une vérité générale"
+  ],
+  "reponse": 3,
+  "explication": "Le fait est vrai en tout temps.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-231",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel est le pluriel de « un cheval » ?",
+  "choix": [
+   "des chevaus",
+   "des chevauxs",
+   "des chevaux",
+   "des chevals"
+  ],
+  "reponse": 2,
+  "explication": "Les noms en -al font en général -aux.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-232",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Des rimes disposées selon le schéma AABB sont :",
+  "choix": [
+   "Croisées",
+   "Plates (ou suivies)",
+   "Embrassées",
+   "Intérieures seulement"
+  ],
+  "reponse": 1,
+  "explication": "Les rimes se suivent deux à deux.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-233",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel est le pluriel de « un œil » désignant l'organe de la vue ?",
+  "choix": [
+   "des yeux",
+   "des yeuls",
+   "des œuils",
+   "des œils"
+  ],
+  "reponse": 0,
+  "explication": "Pluriel irrégulier.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-234",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Complétez : « Ils ___ partis tôt. »",
+  "choix": [
+   "sons",
+   "son",
+   "sonts",
+   "sont"
+  ],
+  "reponse": 3,
+  "explication": "« Sont » est le verbe être.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-235",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel est le contraire de « autoriser » ?",
+  "choix": [
+   "Interdire",
+   "Permettre",
+   "Accepter",
+   "Approuver"
+  ],
+  "reponse": 0,
+  "explication": "Interdire, c'est défendre de faire.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-236",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Au présent : « Elle ___ la vérité. » (dire)",
+  "choix": [
+   "die",
+   "dit",
+   "dis",
+   "dise"
+  ],
+  "reponse": 1,
+  "explication": "À la troisième personne du singulier : il ou elle dit.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-237",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "À l'impératif : « ___ sages, les enfants ! » (être)",
+  "choix": [
+   "Êtes",
+   "Soyez",
+   "Soyiez",
+   "Serez"
+  ],
+  "reponse": 1,
+  "explication": "Impératif d'être : sois, soyons, soyez.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-238",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Dans « Partir, c'est mourir un peu », « Partir » est :",
+  "choix": [
+   "Un participe passé",
+   "Un verbe à l'impératif",
+   "Un verbe au gérondif",
+   "Un verbe à l'infinitif en fonction de sujet"
+  ],
+  "reponse": 3,
+  "explication": "L'infinitif peut occuper les fonctions d'un nom.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-239",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Complétez : « C'est un projet ___ je tiens beaucoup. »",
+  "choix": [
+   "dont",
+   "auquel",
+   "duquel",
+   "que"
+  ],
+  "reponse": 1,
+  "explication": "On tient « à » quelque chose : à + lequel donne « auquel ».",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-240",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Au présent : « Il ___ la situation. » (résoudre)",
+  "choix": [
+   "résous",
+   "résolt",
+   "résout",
+   "résoud"
+  ],
+  "reponse": 2,
+  "explication": "Les verbes en -soudre font -sout à la troisième personne.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-241",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Complétez : « Le cordonnier répare le ___ de ma chaussure. »",
+  "choix": [
+   "tallon",
+   "étalon",
+   "talent",
+   "talon"
+  ],
+  "reponse": 3,
+  "explication": "Le talon est la partie arrière de la chaussure.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-242",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Laquelle de ces phrases contient une comparaison ?",
+  "choix": [
+   "Il est rusé tel un renard.",
+   "Ce renard de Paul a gagné.",
+   "La nuit avale la ville.",
+   "Je t'ai dit mille fois de venir."
+  ],
+  "reponse": 0,
+  "explication": "« Tel » est un outil de comparaison.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-243",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Comment écrit-on 83 ?",
+  "choix": [
+   "quatres-vingt-trois",
+   "quatre-vingt-trois",
+   "quatre-vingts-trois",
+   "quatre-vingt-troi"
+  ],
+  "reponse": 1,
+  "explication": "« Vingt » suivi d'un autre nombre ne prend pas de s.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-244",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Complétez : « Des romans, j'en ai ___ beaucoup. » (lu)",
+  "choix": [
+   "lus",
+   "lues",
+   "lue",
+   "lu"
+  ],
+  "reponse": 3,
+  "explication": "Selon l'usage recommandé, le participe reste invariable avec « en ».",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-245",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Dans « Les élèves travaillent dans la cour », quelle est la fonction de « dans la cour » ?",
+  "choix": [
+   "Complément d'objet indirect",
+   "Attribut du sujet",
+   "Complément circonstanciel de lieu",
+   "Complément du nom"
+  ],
+  "reponse": 2,
+  "explication": "Le groupe répond à la question « où ? ».",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-246",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "À l'imparfait : « Nous ___ souvent au bord du fleuve. » (aller)",
+  "choix": [
+   "irions",
+   "allâmes",
+   "allions",
+   "allons"
+  ],
+  "reponse": 2,
+  "explication": "Imparfait d'aller : nous allions.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-247",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Complétez : « Il ___ lave chaque matin. »",
+  "choix": [
+   "s'est",
+   "ceux",
+   "se",
+   "ce"
+  ],
+  "reponse": 2,
+  "explication": "« Se » est un pronom réfléchi devant un verbe.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-248",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel genre théâtral met en scène des personnages nobles voués à un destin fatal ?",
+  "choix": [
+   "La farce",
+   "La comédie de mœurs",
+   "Le vaudeville",
+   "La tragédie"
+  ],
+  "reponse": 3,
+  "explication": "La tragédie classique suscite terreur et pitié.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-249",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Complétez : « C'est moi qui ___ raison. »",
+  "choix": [
+   "a",
+   "as",
+   "est",
+   "ai"
+  ],
+  "reponse": 3,
+  "explication": "Le relatif « qui » prend la personne de son antécédent « moi ».",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-250",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel genre raconte en vers ou en prose les exploits d'un héros avec du merveilleux ?",
+  "choix": [
+   "L'épopée",
+   "La farce",
+   "La satire",
+   "L'élégie"
+  ],
+  "reponse": 0,
+  "explication": "Exemple : l'Iliade.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-251",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Le récit de la vie d'une personne écrit par quelqu'un d'autre est :",
+  "choix": [
+   "Une biographie",
+   "Une autobiographie",
+   "Une nouvelle à chute",
+   "Un journal intime"
+  ],
+  "reponse": 0,
+  "explication": "« Bio » : la vie ; « graphie » : l'écriture.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-252",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "« Ô temps, suspends ton vol ! » (Lamartine) : le fait de s'adresser au temps est :",
+  "choix": [
+   "Une métonymie",
+   "Une litote",
+   "Une apostrophe",
+   "Un euphémisme"
+  ],
+  "reponse": 2,
+  "explication": "Le poète interpelle une notion comme une personne.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-253",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Dire « Bravo, quelle réussite ! » devant un échec complet relève de :",
+  "choix": [
+   "La litote",
+   "L'antiphrase",
+   "La gradation",
+   "La périphrase"
+  ],
+  "reponse": 1,
+  "explication": "On dit le contraire de ce que l'on pense, par ironie.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-254",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "À l'imparfait : « Vous ___ chaque soir. » (étudier)",
+  "choix": [
+   "étudierez",
+   "étudîtes",
+   "étudiez",
+   "étudiiez"
+  ],
+  "reponse": 3,
+  "explication": "Le radical étudi- est suivi de la terminaison -iez.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-255",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel mot est correctement orthographié ?",
+  "choix": [
+   "parralèle",
+   "parallelle",
+   "paralèlle",
+   "parallèle"
+  ],
+  "reponse": 3,
+  "explication": "Deux l puis un l.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-256",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Que signifie l'expression « avoir le cœur sur la main » ?",
+  "choix": [
+   "Être très généreux",
+   "Être amoureux",
+   "Être gravement malade",
+   "Être très méfiant"
+  ],
+  "reponse": 0,
+  "explication": "L'expression décrit la générosité.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-257",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel est le féminin de « un héros » ?",
+  "choix": [
+   "une héroesse",
+   "une hérose",
+   "une héroïne",
+   "une héroïsse"
+  ],
+  "reponse": 2,
+  "explication": "Le féminin de héros est héroïne.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-258",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel mot est correctement orthographié ?",
+  "choix": [
+   "ocurence",
+   "ocurrence",
+   "occurence",
+   "occurrence"
+  ],
+  "reponse": 3,
+  "explication": "Deux c et deux r.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-259",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Une pièce de théâtre destinée à faire rire est :",
+  "choix": [
+   "Une tragédie",
+   "Une comédie",
+   "Une élégie",
+   "Une épopée"
+  ],
+  "reponse": 1,
+  "explication": "La comédie fait rire et finit bien.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-260",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Laquelle de ces phrases contient une hyperbole ?",
+  "choix": [
+   "J'ai un million de choses à faire.",
+   "Il s'est éteint paisiblement.",
+   "Les feuilles dansent.",
+   "La mer est un miroir."
+  ],
+  "reponse": 0,
+  "explication": "L'exagération est manifeste.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-261",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Complétez : « Ces histoires, je les ai ___. » (entendu)",
+  "choix": [
+   "entendus",
+   "entendu",
+   "entendue",
+   "entendues"
+  ],
+  "reponse": 3,
+  "explication": "Le pronom « les » reprend « ces histoires », féminin pluriel.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-262",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel mot est correctement orthographié ?",
+  "choix": [
+   "bibliotèque",
+   "bibliothèque",
+   "bibliothéque",
+   "biblithèque"
+  ],
+  "reponse": 1,
+  "explication": "Avec « th » et un accent grave.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-263",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel mot est correctement orthographié ?",
+  "choix": [
+   "adresse",
+   "addrese",
+   "adrese",
+   "addresse"
+  ],
+  "reponse": 0,
+  "explication": "En français, « adresse » ne prend qu'un d.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-264",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "« Ce n'est pas mauvais » pour dire « c'est très bon » est :",
+  "choix": [
+   "Une hyperbole",
+   "Une anaphore",
+   "Une litote",
+   "Une allégorie"
+  ],
+  "reponse": 2,
+  "explication": "On dit moins pour faire entendre davantage.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-265",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Dans « J'aurais aimé venir », le verbe principal « aurais aimé » est au :",
+  "choix": [
+   "Conditionnel passé",
+   "Futur antérieur",
+   "Plus-que-parfait",
+   "Subjonctif passé"
+  ],
+  "reponse": 0,
+  "explication": "Auxiliaire au conditionnel présent suivi du participe passé.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-266",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Complétez : « Chacun des candidats ___ sa carte. »",
+  "choix": [
+   "présentons",
+   "présentent",
+   "présentes",
+   "présente"
+  ],
+  "reponse": 3,
+  "explication": "« Chacun » commande le singulier.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-267",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Dans « Le toit de la maison fuit », quelle est la fonction de « de la maison » ?",
+  "choix": [
+   "Sujet",
+   "Complément d'objet indirect",
+   "Complément du nom",
+   "Complément circonstanciel de lieu"
+  ],
+  "reponse": 2,
+  "explication": "Le groupe complète le nom « toit ».",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-268",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Des paroles dites par un personnage que les autres sur scène sont censés ne pas entendre forment :",
+  "choix": [
+   "Une tirade",
+   "Un prologue",
+   "Un aparté",
+   "Un épilogue"
+  ],
+  "reponse": 2,
+  "explication": "Le public, lui, les entend.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-269",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Au passé simple : « Il ___ dans sa chambre et lut. » (s'asseoir)",
+  "choix": [
+   "s'asseyit",
+   "s'assit",
+   "s'asseya",
+   "s'assoya"
+  ],
+  "reponse": 1,
+  "explication": "Passé simple de s'asseoir : il s'assit.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-270",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Au futur simple : « Je ___ te voir. » (venir)",
+  "choix": [
+   "viendrai",
+   "venirai",
+   "viendrais",
+   "venai"
+  ],
+  "reponse": 0,
+  "explication": "Venir a le radical viendr- au futur.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-271",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La moitié d'un alexandrin s'appelle :",
+  "choix": [
+   "Une césure",
+   "Un hémistiche",
+   "Un distique",
+   "Une strophe"
+  ],
+  "reponse": 1,
+  "explication": "La césure sépare les deux hémistiches.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-272",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Au théâtre, les indications de mise en scène écrites par l'auteur sont :",
+  "choix": [
+   "Les didascalies",
+   "Les répliques",
+   "Les apartés",
+   "Les monologues"
+  ],
+  "reponse": 0,
+  "explication": "Les didascalies ne sont pas prononcées.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-273",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Dans « Je vis, je meurs » (Louise Labé), quelle figure domine ?",
+  "choix": [
+   "Périphrase",
+   "Euphémisme",
+   "Antithèse",
+   "Comparaison"
+  ],
+  "reponse": 2,
+  "explication": "« Vivre » et « mourir » sont opposés dans deux propositions.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-274",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Que signifie « fallacieux » ?",
+  "choix": [
+   "Évident",
+   "Courageux",
+   "Trompeur",
+   "Ancien"
+  ],
+  "reponse": 2,
+  "explication": "Un argument fallacieux vise à induire en erreur.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-275",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Complétez : « Au village ___ de nombreux artisans. »",
+  "choix": [
+   "vivez",
+   "vis",
+   "vivent",
+   "vit"
+  ],
+  "reponse": 2,
+  "explication": "Le sujet inversé « de nombreux artisans » est pluriel.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-276",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Complétez : « Les mangues que nous avons ___ étaient sucrées. » (mangé)",
+  "choix": [
+   "mangées",
+   "manger",
+   "mangé",
+   "mangés"
+  ],
+  "reponse": 0,
+  "explication": "Le COD « que », mis pour « mangues », est placé avant.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-277",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Remplacez le complément : « Je parle à mon père » devient :",
+  "choix": [
+   "J'y parle.",
+   "J'en parle.",
+   "Je lui parle.",
+   "Je le parle."
+  ],
+  "reponse": 2,
+  "explication": "Un complément introduit par « à » désignant une personne se remplace par « lui ».",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-278",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quelle est la nature de la proposition soulignée par les crochets : « Je pense [qu'il viendra] » ?",
+  "choix": [
+   "Proposition indépendante",
+   "Subordonnée circonstancielle",
+   "Subordonnée relative",
+   "Subordonnée complétive"
+  ],
+  "reponse": 3,
+  "explication": "Elle est complément d'objet direct du verbe « pense ».",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-279",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Que signifie « poser un lapin » ?",
+  "choix": [
+   "Ne pas venir à un rendez-vous",
+   "Arriver très en avance",
+   "Préparer un piège",
+   "Offrir un cadeau"
+  ],
+  "reponse": 0,
+  "explication": "On fait attendre quelqu'un en vain.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-280",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Comment écrit-on « 5 000 francs » en lettres ?",
+  "choix": [
+   "cinqs mille francs",
+   "cinq mille francs",
+   "cinq milles francs",
+   "cinq mils francs"
+  ],
+  "reponse": 1,
+  "explication": "« Mille » numéral est invariable.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-281",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "« Une voile à l'horizon » pour désigner un bateau est :",
+  "choix": [
+   "Une antiphrase",
+   "Un pléonasme",
+   "Un euphémisme",
+   "Une synecdoque"
+  ],
+  "reponse": 3,
+  "explication": "La partie désigne le tout.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-282",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Qui a écrit la pièce « Le Cid » ?",
+  "choix": [
+   "Jean Racine",
+   "Molière",
+   "Voltaire",
+   "Pierre Corneille"
+  ],
+  "reponse": 3,
+  "explication": "La pièce est créée en 1637.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-283",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Au présent : « Il ___ de froid. » (geler)",
+  "choix": [
+   "gêle",
+   "gelle",
+   "gele",
+   "gèle"
+  ],
+  "reponse": 3,
+  "explication": "Geler prend un accent grave et ne double pas le l.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-284",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Dans « Il est important de lire », quelle est la nature de « Il » ?",
+  "choix": [
+   "Pronom démonstratif",
+   "Pronom relatif",
+   "Pronom impersonnel",
+   "Pronom possessif"
+  ],
+  "reponse": 2,
+  "explication": "« Il » ne renvoie à aucun être ni objet.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-285",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel connecteur introduit une conséquence ?",
+  "choix": [
+   "en effet",
+   "d'abord",
+   "pourtant",
+   "par conséquent"
+  ],
+  "reponse": 3,
+  "explication": "« Par conséquent » annonce le résultat de ce qui précède.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-286",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Complétez : « Il a plu ___ la nuit. »",
+  "choix": [
+   "toute",
+   "tout",
+   "toutes",
+   "tous"
+  ],
+  "reponse": 0,
+  "explication": "« Nuit » est féminin singulier.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-287",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Qui a écrit « Les Misérables » ?",
+  "choix": [
+   "Honoré de Balzac",
+   "Gustave Flaubert",
+   "Victor Hugo",
+   "Émile Zola"
+  ],
+  "reponse": 2,
+  "explication": "Roman publié en 1862.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-288",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel court poème d'origine japonaise compte traditionnellement trois vers de 5, 7 et 5 syllabes ?",
+  "choix": [
+   "Le madrigal",
+   "Le sonnet",
+   "Le rondeau",
+   "Le haïku"
+  ],
+  "reponse": 3,
+  "explication": "La forme est très brève.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-289",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel genre met en scène des animaux qui parlent et se termine par une morale ?",
+  "choix": [
+   "La biographie",
+   "La fable",
+   "Le sonnet",
+   "Le reportage"
+  ],
+  "reponse": 1,
+  "explication": "La Fontaine en est l'auteur français le plus connu.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-290",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Complétez : « Il ___ blessé en tombant. »",
+  "choix": [
+   "c'est",
+   "s'est",
+   "sait",
+   "ces"
+  ],
+  "reponse": 1,
+  "explication": "Verbe pronominal « se blesser » avec l'auxiliaire être.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-291",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Qui est l'auteur de « L'Étrange Destin de Wangrin » ?",
+  "choix": [
+   "Amadou Hampâté Bâ",
+   "Djibril Tamsir Niane",
+   "Massa Makan Diabaté",
+   "Boubou Hama"
+  ],
+  "reponse": 0,
+  "explication": "Le livre paraît en 1973.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-292",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Complétez : « Combien de lettres as-tu ___ ? » (écrit)",
+  "choix": [
+   "écrits",
+   "écrite",
+   "écrivez",
+   "écrites"
+  ],
+  "reponse": 3,
+  "explication": "Le COD « combien de lettres » est placé avant.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-293",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Que signifie le préfixe « anti- » dans « antivol » ?",
+  "choix": [
+   "Autour",
+   "Avant",
+   "Avec",
+   "Contre"
+  ],
+  "reponse": 3,
+  "explication": "« Anti- » marque l'opposition.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-294",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel mot est correctement orthographié ?",
+  "choix": [
+   "language",
+   "langague",
+   "lengage",
+   "langage"
+  ],
+  "reponse": 3,
+  "explication": "En français, on écrit « langage » sans u.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-295",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Dans un récit au passé, « demain » du discours direct devient au discours indirect :",
+  "choix": [
+   "le lendemain",
+   "le jour même",
+   "la veille",
+   "l'avant-veille"
+  ],
+  "reponse": 0,
+  "explication": "Les repères de temps s'adaptent au moment du récit.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-296",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Complétez : « Les enfants ___ faim. »",
+  "choix": [
+   "om",
+   "ont",
+   "on",
+   "onts"
+  ],
+  "reponse": 1,
+  "explication": "« Ont » est le verbe avoir : ils avaient.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-297",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Dans « Paul, mon voisin, est médecin », quelle est la fonction de « mon voisin » ?",
+  "choix": [
+   "Attribut du sujet",
+   "Apposition",
+   "Apostrophe",
+   "Complément d'objet direct"
+  ],
+  "reponse": 1,
+  "explication": "Le groupe, détaché par des virgules, désigne le même être que « Paul ».",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-298",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Lequel de ces mots est une conjonction de coordination ?",
+  "choix": [
+   "car",
+   "quand",
+   "puisque",
+   "parce que"
+  ],
+  "reponse": 0,
+  "explication": "Les conjonctions de coordination sont mais, ou, et, donc, or, ni, car.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-299",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quelle phrase est à la voix active ?",
+  "choix": [
+   "Les candidats sont félicités.",
+   "Le jury félicite les candidats.",
+   "Les candidats seront félicités demain.",
+   "Les candidats ont été félicités par le jury."
+  ],
+  "reponse": 1,
+  "explication": "Le sujet « le jury » fait l'action.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-300",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Dans « Ces fleurs sentent bon », quelle est la nature de « bon » ?",
+  "choix": [
+   "Déterminant",
+   "Nom commun",
+   "Adjectif employé comme adverbe",
+   "Préposition"
+  ],
+  "reponse": 2,
+  "explication": "Il modifie le verbe et reste invariable.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-301",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Que signifie « obsolète » ?",
+  "choix": [
+   "Dépassé, périmé",
+   "Très solide",
+   "Inconnu",
+   "Obligatoire"
+  ],
+  "reponse": 0,
+  "explication": "Obsolète : qui n'est plus en usage.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-302",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Complétez : « ___ la lettre que vous demandez. » (ci-joint, en tête de phrase)",
+  "choix": [
+   "Ci-jointes",
+   "Ci-joint",
+   "Ci-joints",
+   "Ci-jointe"
+  ],
+  "reponse": 1,
+  "explication": "En tête de phrase devant le groupe nominal, « ci-joint » est invariable.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-303",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Au présent : « Vous ___ toujours la même erreur. » (refaire)",
+  "choix": [
+   "refaisiez",
+   "refaites",
+   "refesez",
+   "refaisez"
+  ],
+  "reponse": 1,
+  "explication": "Refaire suit faire : vous refaites.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-304",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Qu'est-ce qu'un « talon d'Achille » ?",
+  "choix": [
+   "Une course rapide",
+   "Le point faible d'une personne",
+   "Une blessure guérie",
+   "Une grande force physique"
+  ],
+  "reponse": 1,
+  "explication": "Achille n'était vulnérable qu'au talon selon la légende.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-305",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Complétez : « ___ pleut, prends ton parapluie. »",
+  "choix": [
+   "Cil",
+   "C'il",
+   "S'il",
+   "Si il"
+  ],
+  "reponse": 2,
+  "explication": "« Si » s'élide devant « il ».",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-306",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Complétez : « Les chaleurs qu'il a ___ ont été fortes. » (faire, impersonnel)",
+  "choix": [
+   "fait",
+   "faites",
+   "faite",
+   "faits"
+  ],
+  "reponse": 0,
+  "explication": "Le participe d'un verbe impersonnel est invariable.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-307",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Comment appelle-t-on deux propositions reliées par « et » sans dépendance entre elles ?",
+  "choix": [
+   "Des propositions juxtaposées",
+   "Des propositions subordonnées",
+   "Des propositions relatives",
+   "Des propositions coordonnées"
+  ],
+  "reponse": 3,
+  "explication": "La coordination se fait par une conjonction de coordination ou un adverbe de liaison.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-308",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Que signifie le suffixe « -vore » dans « herbivore » ?",
+  "choix": [
+   "Qui tue",
+   "Qui craint",
+   "Qui porte",
+   "Qui mange"
+  ],
+  "reponse": 3,
+  "explication": "Un herbivore se nourrit de végétaux.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-309",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "« Tu penses à ton avenir. » devient :",
+  "choix": [
+   "Tu en penses.",
+   "Tu le penses.",
+   "Tu y penses.",
+   "Tu lui penses."
+  ],
+  "reponse": 2,
+  "explication": "Pour une chose introduite par « à », on emploie « y ».",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-310",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Complétez : « Ils se sont ___ de nous. » (moqué)",
+  "choix": [
+   "moquées",
+   "moqué",
+   "moqués",
+   "moquer"
+  ],
+  "reponse": 2,
+  "explication": "Verbe essentiellement pronominal : accord avec le sujet.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-311",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel est l'antécédent du pronom relatif dans « La fille de mon ami qui est ingénieure travaille ici » ?",
+  "choix": [
+   "La fille",
+   "travaille",
+   "ici",
+   "mon ami"
+  ],
+  "reponse": 0,
+  "explication": "L'accord « ingénieure » au féminin montre que « qui » reprend « la fille ».",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-312",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "« Il pleure des torrents de larmes. » Quelle figure ?",
+  "choix": [
+   "Euphémisme",
+   "Litote",
+   "Périphrase",
+   "Hyperbole"
+  ],
+  "reponse": 3,
+  "explication": "L'expression exagère la quantité de larmes.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-313",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Complétez : « une jupe et une robe ___ » (bleu)",
+  "choix": [
+   "bleue",
+   "bleu",
+   "bleues",
+   "bleus"
+  ],
+  "reponse": 2,
+  "explication": "Deux noms féminins donnent un féminin pluriel.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-314",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Dans « Il marche lentement », quelle est la nature de « lentement » ?",
+  "choix": [
+   "Adjectif",
+   "Préposition",
+   "Adverbe",
+   "Conjonction"
+  ],
+  "reponse": 2,
+  "explication": "Mot invariable qui précise le verbe « marche ».",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-315",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Comment appelle-t-on la répétition d'un même son voyelle ?",
+  "choix": [
+   "Une assonance",
+   "Une antithèse",
+   "Une anaphore",
+   "Une allitération"
+  ],
+  "reponse": 0,
+  "explication": "L'assonance porte sur les voyelles, l'allitération sur les consonnes.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-316",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Un narrateur qui connaît les pensées de tous les personnages adopte un point de vue :",
+  "choix": [
+   "Neutre et limité aux gestes",
+   "Omniscient",
+   "Externe",
+   "Interne"
+  ],
+  "reponse": 1,
+  "explication": "C'est la focalisation zéro.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-317",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Que signifie le préfixe « péri- » dans « périphérie » ?",
+  "choix": [
+   "Autour",
+   "À travers",
+   "Contre",
+   "Sous"
+  ],
+  "reponse": 0,
+  "explication": "« Péri- » vient du grec et signifie autour.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-318",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel mot désigne celui qui écrit des romans ?",
+  "choix": [
+   "Dramaturge",
+   "Poète",
+   "Biographe",
+   "Romancier"
+  ],
+  "reponse": 3,
+  "explication": "Le romancier est l'auteur de romans.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-319",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Complétez : « Quelle chanson as-tu ___ ? » (choisi)",
+  "choix": [
+   "choisis",
+   "choisie",
+   "choisi",
+   "choisies"
+  ],
+  "reponse": 1,
+  "explication": "Le COD « quelle chanson » précède le verbe.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-320",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel est le contraire de « opaque » ?",
+  "choix": [
+   "Terne",
+   "Sombre",
+   "Épais",
+   "Transparent"
+  ],
+  "reponse": 3,
+  "explication": "Opaque : qui ne laisse pas passer la lumière.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-321",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Dans « Demain, nous partirons », quelle est la fonction de « Demain » ?",
+  "choix": [
+   "Complément d'objet direct",
+   "Sujet",
+   "Apposition",
+   "Complément circonstanciel de temps"
+  ],
+  "reponse": 3,
+  "explication": "Le mot répond à la question « quand ? ».",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-322",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Le récit qu'un auteur fait de sa propre vie est :",
+  "choix": [
+   "Une biographie",
+   "Une chronique judiciaire",
+   "Une fable",
+   "Une autobiographie"
+  ],
+  "reponse": 3,
+  "explication": "Auteur, narrateur et personnage principal sont la même personne.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-323",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Dans quel groupe les mots sont-ils des homonymes ?",
+  "choix": [
+   "grand, petit, moyen",
+   "lourd, pesant, massif",
+   "chat, chien, chèvre",
+   "ver, verre, vert"
+  ],
+  "reponse": 3,
+  "explication": "Ils se prononcent de la même façon avec des sens différents.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-324",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel est le synonyme de « pérenne » ?",
+  "choix": [
+   "Durable",
+   "Fragile",
+   "Récent",
+   "Passager"
+  ],
+  "reponse": 0,
+  "explication": "Pérenne : qui dure longtemps.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-325",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Une recette de cuisine est un texte :",
+  "choix": [
+   "Poétique",
+   "Injonctif",
+   "Narratif",
+   "Argumentatif"
+  ],
+  "reponse": 1,
+  "explication": "Il dit comment agir.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-326",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quelle est la forme négative correcte de « J'ai déjà vu ce film » ?",
+  "choix": [
+   "J'ai ne jamais vu ce film.",
+   "Je n'ai plus vu jamais ce film.",
+   "Je n'ai jamais vu ce film.",
+   "Je n'ai pas déjà jamais vu ce film."
+  ],
+  "reponse": 2,
+  "explication": "La négation « ne... jamais » encadre l'auxiliaire.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-327",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Complétez avec l'homonyme correct : « Le boucher vend la viande au ___ du marché. »",
+  "choix": [
+   "coing",
+   "cuin",
+   "coin",
+   "quoi"
+  ],
+  "reponse": 2,
+  "explication": "Le « coin » est un angle ; le « coing » est un fruit.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-328",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel mot est correctement orthographié ?",
+  "choix": [
+   "nécéssaire",
+   "nécesaire",
+   "nécessaire",
+   "neccessaire"
+  ],
+  "reponse": 2,
+  "explication": "Un seul c et deux s, sans accent sur le deuxième e.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-329",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Complétez : « ___ une belle journée. »",
+  "choix": [
+   "C'est",
+   "S'est",
+   "Ses",
+   "Ces"
+  ],
+  "reponse": 0,
+  "explication": "« C'est » signifie « cela est ».",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-330",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Qui est l'auteur de « L'Enfant noir » ?",
+  "choix": [
+   "Mongo Beti",
+   "Seydou Badian",
+   "Ferdinand Oyono",
+   "Camara Laye"
+  ],
+  "reponse": 3,
+  "explication": "Roman autobiographique publié en 1953.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-331",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Complétez : « Quelle que soit ta décision et ___ que soient tes raisons, préviens-nous. »",
+  "choix": [
+   "quelles",
+   "quels",
+   "quelle",
+   "quel"
+  ],
+  "reponse": 0,
+  "explication": "« Raisons » est féminin pluriel.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-332",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel mot désigne la crainte des espaces clos ?",
+  "choix": [
+   "Arachnophobie",
+   "Claustrophobie",
+   "Xénophobie",
+   "Agoraphobie"
+  ],
+  "reponse": 1,
+  "explication": "La claustrophobie est la peur de l'enfermement.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-333",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Dans « En 1960, la Haute-Volta accède à l'indépendance », le présent est un présent :",
+  "choix": [
+   "De futur proche",
+   "D'ordre",
+   "De narration",
+   "D'habitude"
+  ],
+  "reponse": 2,
+  "explication": "Il raconte au présent un fait passé.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-334",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Au présent : « Tu ___ venir demain. » (pouvoir)",
+  "choix": [
+   "pourx",
+   "peus",
+   "peut",
+   "peux"
+  ],
+  "reponse": 3,
+  "explication": "Pouvoir : je peux, tu peux, il peut.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-335",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Un roman composé de lettres échangées entre les personnages est un roman :",
+  "choix": [
+   "Policier",
+   "Picaresque",
+   "Épistolaire",
+   "Historique"
+  ],
+  "reponse": 2,
+  "explication": "« Épistole » signifie lettre.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-336",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Dans « Quand il aura fini, il partira », le verbe « aura fini » est au :",
+  "choix": [
+   "Conditionnel passé",
+   "Passé composé",
+   "Futur simple",
+   "Futur antérieur"
+  ],
+  "reponse": 3,
+  "explication": "L'auxiliaire est au futur et le verbe au participe passé.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-337",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Comment appelle-t-on l'étude de l'origine des mots ?",
+  "choix": [
+   "La syntaxe",
+   "L'étymologie",
+   "La phonétique",
+   "La sémantique"
+  ],
+  "reponse": 1,
+  "explication": "L'étymologie retrace l'histoire et l'origine des mots.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-338",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Au futur simple : « Nous ___ la réponse demain. » (avoir)",
+  "choix": [
+   "aurons",
+   "avrons",
+   "aurions",
+   "avions"
+  ],
+  "reponse": 0,
+  "explication": "Avoir : nous aurons.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-339",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Que signifie la racine « chrono » ?",
+  "choix": [
+   "La terre",
+   "La couleur",
+   "Le temps",
+   "La lumière"
+  ],
+  "reponse": 2,
+  "explication": "Chronomètre : instrument qui mesure le temps.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-340",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Complétez : « La raison pour ___ il est parti reste inconnue. »",
+  "choix": [
+   "lequel",
+   "laquelle",
+   "quoi",
+   "dont"
+  ],
+  "reponse": 1,
+  "explication": "Le relatif s'accorde avec « raison », féminin singulier.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-341",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Dans « Vêtu de probité candide et de lin blanc » (Victor Hugo), la coordination d'un terme abstrait et d'un terme concret est :",
+  "choix": [
+   "Une litote",
+   "Une allitération",
+   "Un zeugme",
+   "Un chiasme"
+  ],
+  "reponse": 2,
+  "explication": "Un même mot gouverne deux compléments de nature différente.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-342",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La fin d'une pièce, où l'intrigue se résout, s'appelle :",
+  "choix": [
+   "Le nœud",
+   "La péripétie initiale",
+   "Le dénouement",
+   "L'exposition"
+  ],
+  "reponse": 2,
+  "explication": "L'exposition ouvre la pièce, le dénouement la clôt.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-343",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Dans un poème, un ensemble de vers séparé des autres par un blanc s'appelle :",
+  "choix": [
+   "Une strophe",
+   "Un acte",
+   "Un paragraphe",
+   "Une tirade"
+  ],
+  "reponse": 0,
+  "explication": "La strophe est l'unité de composition du poème.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-344",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Dans « On l'a élu maire », quelle est la fonction de « maire » ?",
+  "choix": [
+   "Attribut du sujet",
+   "Attribut du complément d'objet",
+   "Complément d'objet direct",
+   "Apposition"
+  ],
+  "reponse": 1,
+  "explication": "« Maire » se rapporte au complément « l' » par l'intermédiaire du verbe.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-345",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Qui a écrit « L'Aventure ambiguë » ?",
+  "choix": [
+   "Cheikh Hamidou Kane",
+   "Birago Diop",
+   "Amadou Hampâté Bâ",
+   "Ousmane Sembène"
+  ],
+  "reponse": 0,
+  "explication": "Le roman paraît en 1961.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-346",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Dans « Il apprend en écoutant », « en écoutant » est :",
+  "choix": [
+   "Un infinitif",
+   "Un participe passé",
+   "Un gérondif",
+   "Un adjectif verbal"
+  ],
+  "reponse": 2,
+  "explication": "Le gérondif est formé de « en » suivi du participe présent.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-347",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel mot est correctement orthographié ?",
+  "choix": [
+   "dillemme",
+   "dilemme",
+   "dilème",
+   "dilemne"
+  ],
+  "reponse": 1,
+  "explication": "Le mot s'écrit avec deux m.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-348",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Au présent : « Vous me ___. » (contredire)",
+  "choix": [
+   "contredites",
+   "contredisiez",
+   "contredirez",
+   "contredisez"
+  ],
+  "reponse": 3,
+  "explication": "Contrairement à dire et redire, contredire fait « contredisez ».",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-349",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Que signifie « bénévole » ?",
+  "choix": [
+   "Qui est malveillant",
+   "Qui est très riche",
+   "Qui travaille sans être payé",
+   "Qui travaille la nuit"
+  ],
+  "reponse": 2,
+  "explication": "Le bénévole agit gratuitement.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-350",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Que signifie le suffixe « -cide » dans « insecticide » ?",
+  "choix": [
+   "Qui tue",
+   "Qui aime",
+   "Qui étudie",
+   "Qui mange"
+  ],
+  "reponse": 0,
+  "explication": "Du latin caedere, tuer.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-351",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel adverbe est correctement écrit ?",
+  "choix": [
+   "courammant",
+   "couramment",
+   "courrament",
+   "courament"
+  ],
+  "reponse": 1,
+  "explication": "Courant donne couramment.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-352",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Dans « Ce livre est le mien », quelle est la nature de « le mien » ?",
+  "choix": [
+   "Pronom démonstratif",
+   "Pronom indéfini",
+   "Déterminant possessif",
+   "Pronom possessif"
+  ],
+  "reponse": 3,
+  "explication": "Il remplace un nom en indiquant la possession.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-353",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Qui a écrit « Les Contes d'Amadou Koumba » ?",
+  "choix": [
+   "David Diop",
+   "Bernard Dadié",
+   "Amadou Hampâté Bâ",
+   "Birago Diop"
+  ],
+  "reponse": 3,
+  "explication": "Recueil publié en 1947.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-354",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Dans « Je me demande [si elle viendra] », la proposition entre crochets est :",
+  "choix": [
+   "Une subordonnée de condition",
+   "Une subordonnée de concession",
+   "Une subordonnée relative",
+   "Une interrogative indirecte"
+  ],
+  "reponse": 3,
+  "explication": "Elle rapporte la question « Viendra-t-elle ? ».",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-355",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Complétez : « Elles sont ___ heureuses. » (« tout » au sens de « tout à fait »)",
+  "choix": [
+   "toute",
+   "toutes",
+   "tous",
+   "tout"
+  ],
+  "reponse": 3,
+  "explication": "Devant un adjectif féminin commençant par un h muet, l'adverbe « tout » reste invariable.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-356",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Complétez : « La maison que j'ai ___ construire est grande. » (fait)",
+  "choix": [
+   "fait",
+   "faites",
+   "faite",
+   "faits"
+  ],
+  "reponse": 0,
+  "explication": "« Fait » suivi d'un infinitif est invariable.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-357",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Dans « Quand le coq chante, le village se réveille », la subordonnée exprime :",
+  "choix": [
+   "Le temps",
+   "La conséquence",
+   "Le but",
+   "La concession"
+  ],
+  "reponse": 0,
+  "explication": "« Quand » situe l'action dans le temps.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-358",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Au passé simple : « Il ___ la porte et sortit. » (ouvrir)",
+  "choix": [
+   "ouvrit",
+   "ouvrait",
+   "ouvra",
+   "ouvrut"
+  ],
+  "reponse": 0,
+  "explication": "Passé simple d'ouvrir : il ouvrit.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-359",
+  "matiere": "fr",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel est le féminin de « un boulanger » ?",
+  "choix": [
+   "une boulangére",
+   "une boulangeuse",
+   "une boulangère",
+   "une boulangette"
+  ],
+  "reponse": 2,
+  "explication": "Les noms en -er font -ère.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fr-360",
+  "matiere": "fr",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel est le contraire de « concis » ?",
+  "choix": [
+   "Dense",
+   "Précis",
+   "Bref",
+   "Verbeux"
+  ],
+  "reponse": 3,
+  "explication": "Concis : qui dit beaucoup en peu de mots.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ }
+]

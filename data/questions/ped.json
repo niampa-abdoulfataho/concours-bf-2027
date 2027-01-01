@@ -1,0 +1,560 @@
+[
+ {
+  "id": "ped-001",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La pédagogie s'intéresse principalement :",
+  "choix": [
+   "à l'étude des sols",
+   "aux soins des pieds",
+   "aux méthodes et pratiques d'enseignement et d'éducation",
+   "à la gestion des marchés publics"
+  ],
+  "reponse": 2,
+  "explication": "La pédagogie porte sur l'art d'enseigner et d'accompagner les apprentissages.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-002",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La didactique d'une discipline étudie surtout :",
+  "choix": [
+   "l'organisation des élections scolaires",
+   "la transmission et l'acquisition des contenus de cette discipline",
+   "la construction des salles de classe",
+   "le calcul des salaires des enseignants"
+  ],
+  "reponse": 1,
+  "explication": "La didactique s'intéresse aux savoirs à enseigner et aux difficultés propres à leur apprentissage.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-003",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel est l'objet de la loi n°013-2007/AN du 30 juillet 2007 au Burkina Faso ?",
+  "choix": [
+   "La santé publique",
+   "Le statut des collectivités",
+   "L'orientation de l'éducation",
+   "Le code minier"
+  ],
+  "reponse": 2,
+  "explication": "Cette loi fixe les grandes orientations du système éducatif.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-004",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Selon la loi d'orientation de l'éducation de 2007, l'obligation scolaire couvre la période :",
+  "choix": [
+   "de 10 à 21 ans",
+   "de 7 à 12 ans",
+   "de 3 à 10 ans",
+   "de 6 à 16 ans"
+  ],
+  "reponse": 3,
+  "explication": "La loi n°013-2007/AN rend l'enseignement de base obligatoire de 6 à 16 ans.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-005",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Au Burkina Faso, le cycle de l'enseignement primaire dure normalement :",
+  "choix": [
+   "8 ans",
+   "5 ans",
+   "6 ans",
+   "4 ans"
+  ],
+  "reponse": 2,
+  "explication": "Le primaire va du CP1 au CM2.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-006",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quelle est la première classe de l'enseignement primaire au Burkina Faso ?",
+  "choix": [
+   "Le CM1",
+   "Le CE1",
+   "La sixième",
+   "Le CP1"
+  ],
+  "reponse": 3,
+  "explication": "Le cycle commence au CP1, suivi du CP2, CE1, CE2, CM1 et CM2.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-007",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel examen sanctionne la fin du primaire au Burkina Faso ?",
+  "choix": [
+   "Le BEPC",
+   "Le baccalauréat",
+   "Le CAP",
+   "Le CEP"
+  ],
+  "reponse": 3,
+  "explication": "Le certificat d'études primaires se passe à la fin du CM2.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-008",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Que signifie le sigle ENEP ?",
+  "choix": [
+   "Établissement national des examens publics",
+   "École nouvelle d'éducation populaire",
+   "École nationale des enseignants du primaire",
+   "École nationale d'études politiques"
+  ],
+  "reponse": 2,
+  "explication": "Les ENEP assurent la formation des enseignants du primaire.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-009",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel auteur a décrit les stades du développement de l'intelligence chez l'enfant, dont le stade sensori-moteur ?",
+  "choix": [
+   "Max Weber",
+   "Émile Durkheim",
+   "Jean Piaget",
+   "Ivan Pavlov"
+  ],
+  "reponse": 2,
+  "explication": "Piaget distingue notamment les stades sensori-moteur, préopératoire, des opérations concrètes et des opérations formelles.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-010",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La « zone proximale de développement » est un concept de :",
+  "choix": [
+   "Lev Vygotsky",
+   "Célestin Freinet",
+   "Burrhus Skinner",
+   "Sigmund Freud"
+  ],
+  "reponse": 0,
+  "explication": "Elle désigne ce que l'enfant peut réussir avec l'aide d'un adulte ou d'un pair plus avancé avant de le réussir seul.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-011",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le behaviorisme explique l'apprentissage principalement par :",
+  "choix": [
+   "la modification des comportements sous l'effet de stimuli et de renforcements",
+   "la seule maturation du cerveau",
+   "l'intuition innée sans expérience",
+   "l'hérédité des connaissances"
+  ],
+  "reponse": 0,
+  "explication": "Ce courant, illustré par Watson et Skinner, observe les comportements et leurs conditions.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-012",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Selon le constructivisme, l'apprenant :",
+  "choix": [
+   "n'apprend que par la punition",
+   "construit activement ses connaissances",
+   "ne peut rien apprendre avant l'âge adulte",
+   "reçoit passivement un savoir tout fait"
+  ],
+  "reponse": 1,
+  "explication": "L'élève transforme ses représentations en agissant et en résolvant des problèmes.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-013",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "L'évaluation faite au début d'un apprentissage pour connaître les acquis des élèves est dite :",
+  "choix": [
+   "diagnostique",
+   "finale",
+   "sommative",
+   "certificative"
+  ],
+  "reponse": 0,
+  "explication": "L'évaluation diagnostique permet d'adapter l'enseignement avant de commencer.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-014",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "L'évaluation faite en cours d'apprentissage pour repérer et corriger les difficultés est dite :",
+  "choix": [
+   "formative",
+   "certificative",
+   "administrative",
+   "pronostique de concours"
+  ],
+  "reponse": 0,
+  "explication": "L'évaluation formative informe l'enseignant et l'élève afin d'améliorer l'apprentissage.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-015",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "L'évaluation qui fait le bilan des acquis à la fin d'une période est dite :",
+  "choix": [
+   "spontanée",
+   "formative",
+   "diagnostique",
+   "sommative"
+  ],
+  "reponse": 3,
+  "explication": "L'évaluation sommative mesure le niveau atteint, souvent par une note.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-016",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Dans la préparation d'une leçon, l'objectif d'apprentissage indique :",
+  "choix": [
+   "le salaire de l'enseignant",
+   "ce que l'élève doit être capable de faire à la fin",
+   "le nombre de tables de la classe",
+   "la taille du tableau"
+  ],
+  "reponse": 1,
+  "explication": "Un bon objectif est formulé du point de vue de l'élève et peut être observé.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-017",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel verbe convient le mieux pour un objectif observable ?",
+  "choix": [
+   "Apprécier intérieurement",
+   "Être conscient de",
+   "Sentir",
+   "Citer"
+  ],
+  "reponse": 3,
+  "explication": "On peut vérifier qu'un élève cite des éléments, alors qu'un état intérieur ne s'observe pas directement.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-018",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La pédagogie différenciée consiste à :",
+  "choix": [
+   "donner la même aide à tous sans observer",
+   "adapter les démarches aux besoins différents des élèves",
+   "réserver la classe aux meilleurs",
+   "séparer définitivement les élèves faibles"
+  ],
+  "reponse": 1,
+  "explication": "Elle varie les supports, le temps ou l'accompagnement pour faire progresser chacun.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-019",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Face à un élève qui fait une erreur, l'attitude la plus formatrice est de :",
+  "choix": [
+   "l'humilier devant la classe",
+   "ignorer l'erreur définitivement",
+   "analyser l'erreur avec lui pour la dépasser",
+   "l'exclure du cours"
+  ],
+  "reponse": 2,
+  "explication": "L'erreur renseigne sur le raisonnement de l'élève et sert de point d'appui pour progresser.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-020",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La méthode active se caractérise par :",
+  "choix": [
+   "la copie silencieuse toute la journée",
+   "la participation de l'élève à la recherche et à la découverte",
+   "le monologue continu du maître",
+   "l'absence de tout objectif"
+  ],
+  "reponse": 1,
+  "explication": "Les méthodes actives placent l'élève en situation d'agir et de réfléchir.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-021",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La « classe multigrade » désigne une classe où :",
+  "choix": [
+   "un enseignant prend en charge plusieurs niveaux en même temps",
+   "les cours ont lieu uniquement la nuit",
+   "plusieurs enseignants se partagent un élève",
+   "tous les élèves ont le même grade militaire"
+  ],
+  "reponse": 0,
+  "explication": "Elle est fréquente là où les effectifs par niveau sont faibles.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-022",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "L'éducation inclusive vise à :",
+  "choix": [
+   "supprimer toute évaluation",
+   "regrouper les filles hors de l'école",
+   "accueillir tous les enfants, y compris ceux en situation de handicap, et répondre à leurs besoins",
+   "réserver l'école aux enfants sans difficulté"
+  ],
+  "reponse": 2,
+  "explication": "L'inclusion adapte l'école à la diversité des élèves.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-023",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Dans la taxonomie de Bloom, quel niveau est le plus élémentaire ?",
+  "choix": [
+   "La connaissance (mémorisation)",
+   "La synthèse",
+   "L'analyse",
+   "L'évaluation"
+  ],
+  "reponse": 0,
+  "explication": "La taxonomie de 1956 part de la connaissance et va vers des opérations plus complexes.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-024",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La motivation intrinsèque est celle d'un élève qui travaille :",
+  "choix": [
+   "par intérêt pour l'activité elle-même",
+   "uniquement pour une récompense",
+   "seulement pour faire plaisir à un voisin",
+   "par peur d'une punition"
+  ],
+  "reponse": 0,
+  "explication": "Elle naît de l'intérêt et du plaisir d'apprendre.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-025",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Célestin Freinet est notamment connu pour avoir développé :",
+  "choix": [
+   "le code pénal scolaire",
+   "l'imprimerie à l'école et le texte libre",
+   "la théorie de la relativité",
+   "le vaccin contre la rage"
+  ],
+  "reponse": 1,
+  "explication": "Freinet a promu une pédagogie fondée sur l'expression, la coopération et le travail réel.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-026",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La pédagogie de Maria Montessori met l'accent sur :",
+  "choix": [
+   "les châtiments corporels",
+   "la récitation collective exclusive",
+   "l'absence de matériel",
+   "l'autonomie de l'enfant dans un environnement préparé"
+  ],
+  "reponse": 3,
+  "explication": "L'enfant choisit des activités avec un matériel conçu pour favoriser son développement.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-027",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Les châtiments corporels à l'école :",
+  "choix": [
+   "portent atteinte aux droits et à la sécurité de l'enfant et sont à proscrire",
+   "sont la meilleure méthode d'apprentissage",
+   "remplacent l'évaluation formative",
+   "sont obligatoires pour les absents"
+  ],
+  "reponse": 0,
+  "explication": "La discipline éducative respecte l'intégrité physique et la dignité de l'enfant.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-028",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La Convention internationale relative aux droits de l'enfant a été adoptée par l'ONU en :",
+  "choix": [
+   "1975",
+   "1989",
+   "1948",
+   "2000"
+  ],
+  "reponse": 1,
+  "explication": "Elle a été adoptée le 20 novembre 1989 et reconnaît notamment le droit à l'éducation.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-029",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "L'approche par les compétences cherche avant tout à rendre l'élève capable de :",
+  "choix": [
+   "copier les réponses d'un voisin",
+   "réciter sans comprendre",
+   "mémoriser seulement des dates",
+   "mobiliser savoirs et savoir-faire pour résoudre des situations"
+  ],
+  "reponse": 3,
+  "explication": "Une compétence se manifeste par la mobilisation de ressources dans une situation.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-030",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Avant d'aborder une notion nouvelle, rappeler les acquis antérieurs permet surtout :",
+  "choix": [
+   "de remplacer les exercices",
+   "de relier le nouveau savoir à ce que l'élève sait déjà",
+   "de réduire l'année scolaire",
+   "de supprimer la leçon"
+  ],
+  "reponse": 1,
+  "explication": "Les apprentissages nouveaux s'appuient sur les connaissances antérieures.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ }
+]

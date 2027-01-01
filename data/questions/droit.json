@@ -1,0 +1,560 @@
+[
+ {
+  "id": "droit-001",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quelle norme se trouve au sommet de la hiérarchie des normes internes d'un État ?",
+  "choix": [
+   "La circulaire",
+   "L'arrêté",
+   "Le décret",
+   "La Constitution"
+  ],
+  "reponse": 3,
+  "explication": "La Constitution est la norme suprême de l'ordre juridique interne : les lois et les règlements doivent la respecter.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-002",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "En quelle année a été adoptée par référendum la Constitution du Burkina Faso qui fonde la IVe République ?",
+  "choix": [
+   "2000",
+   "1991",
+   "1983",
+   "1960"
+  ],
+  "reponse": 1,
+  "explication": "La Constitution a été adoptée par référendum le 2 juin 1991 et promulguée le 11 juin 1991.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-003",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Qui a théorisé la séparation des pouvoirs législatif, exécutif et judiciaire dans « De l'esprit des lois » ?",
+  "choix": [
+   "Jean-Jacques Rousseau",
+   "Auguste Comte",
+   "Thomas Hobbes",
+   "Montesquieu"
+  ],
+  "reponse": 3,
+  "explication": "Montesquieu expose cette théorie en 1748 : le pouvoir doit arrêter le pouvoir.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-004",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel pouvoir est principalement chargé de voter les lois ?",
+  "choix": [
+   "Le pouvoir exécutif",
+   "Le pouvoir judiciaire",
+   "Le pouvoir législatif",
+   "Le pouvoir réglementaire"
+  ],
+  "reponse": 2,
+  "explication": "Le pouvoir législatif, exercé par le Parlement, vote la loi.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-005",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Selon le principe de la présomption d'innocence, une personne poursuivie est considérée comme innocente :",
+  "choix": [
+   "tant qu'elle n'a pas d'avocat",
+   "jusqu'à l'ouverture de l'enquête",
+   "tant que sa culpabilité n'a pas été légalement établie",
+   "jusqu'à son arrestation"
+  ],
+  "reponse": 2,
+  "explication": "La culpabilité doit être établie par une juridiction à l'issue d'un procès respectant les droits de la défense.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-006",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Que signifie le principe de non-rétroactivité de la loi pénale plus sévère ?",
+  "choix": [
+   "Elle s'applique à toutes les affaires passées",
+   "Elle ne concerne que les étrangers",
+   "Elle ne peut jamais être modifiée",
+   "Elle ne s'applique pas aux faits commis avant son entrée en vigueur"
+  ],
+  "reponse": 3,
+  "explication": "Nul ne peut être puni plus sévèrement que ne le permettait la loi en vigueur au moment des faits.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-007",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La Déclaration universelle des droits de l'homme a été adoptée en :",
+  "choix": [
+   "1966",
+   "1948",
+   "1945",
+   "1919"
+  ],
+  "reponse": 1,
+  "explication": "L'Assemblée générale des Nations unies l'a adoptée le 10 décembre 1948 à Paris.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-008",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La Charte africaine des droits de l'homme et des peuples, adoptée en 1981, est aussi appelée :",
+  "choix": [
+   "Charte de Banjul",
+   "Charte du Mandé",
+   "Acte de Bamako",
+   "Charte de Lomé"
+  ],
+  "reponse": 0,
+  "explication": "Elle est désignée par le nom de Banjul, capitale de la Gambie, où son projet a été finalisé.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-009",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel est l'objet de la loi n°081-2015/CNT du 24 novembre 2015 au Burkina Faso ?",
+  "choix": [
+   "Le code des impôts",
+   "La loi d'orientation de l'éducation",
+   "Le statut général de la Fonction publique d'État",
+   "Le code forestier"
+  ],
+  "reponse": 2,
+  "explication": "Cette loi fixe le statut général de la Fonction publique d'État : droits, obligations et carrière des agents.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-010",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La commune est au Burkina Faso :",
+  "choix": [
+   "une collectivité territoriale",
+   "un service déconcentré de l'État",
+   "une juridiction",
+   "une société d'État"
+  ],
+  "reponse": 0,
+  "explication": "La commune est une collectivité territoriale dotée de la personnalité juridique et de l'autonomie financière.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-011",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La décentralisation se distingue de la déconcentration parce qu'elle :",
+  "choix": [
+   "ne concerne que les tribunaux",
+   "supprime tout contrôle de l'État",
+   "déplace des agents sans changer l'autorité de décision",
+   "transfère des compétences à des personnes morales distinctes de l'État"
+  ],
+  "reponse": 3,
+  "explication": "La décentralisation confie des compétences à des collectivités ayant la personnalité juridique. La déconcentration délègue au sein même de l'État.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-012",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Devant la juridiction administrative, quel recours vise à faire annuler un acte administratif illégal ?",
+  "choix": [
+   "L'opposition à mariage",
+   "Le recours pour excès de pouvoir",
+   "La citation directe",
+   "Le pourvoi en grâce"
+  ],
+  "reponse": 1,
+  "explication": "Le recours pour excès de pouvoir permet de demander au juge administratif l'annulation d'une décision illégale.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-013",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Lequel de ces actes est un acte administratif unilatéral ?",
+  "choix": [
+   "Un contrat de bail entre particuliers",
+   "Un testament",
+   "Un arrêté de nomination",
+   "Un contrat de vente entre commerçants"
+  ],
+  "reponse": 2,
+  "explication": "L'arrêté de nomination est pris par une autorité administrative sans que l'accord du destinataire soit une condition de sa validité.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-014",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La juridiction chargée de juger les litiges entre un citoyen et l'administration est en principe :",
+  "choix": [
+   "le tribunal administratif",
+   "le tribunal de commerce",
+   "le tribunal du travail",
+   "le tribunal pour enfants"
+  ],
+  "reponse": 0,
+  "explication": "Les litiges mettant en cause l'administration relèvent en principe de la juridiction administrative.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-015",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Les différends individuels nés d'un contrat de travail entre un employeur privé et un salarié relèvent :",
+  "choix": [
+   "du tribunal administratif",
+   "de la Cour des comptes",
+   "du tribunal du travail",
+   "du tribunal militaire"
+  ],
+  "reponse": 2,
+  "explication": "Le tribunal du travail connaît des différends individuels nés du contrat de travail.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-016",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Que signifie le sigle OHADA ?",
+  "choix": [
+   "Organisation des hautes autorités des droits africains",
+   "Organisation pour l'harmonisation en Afrique du droit des affaires",
+   "Office pour l'harmonisation des douanes africaines",
+   "Organisation humanitaire africaine de développement agricole"
+  ],
+  "reponse": 1,
+  "explication": "L'OHADA a été créée par le traité de Port-Louis en 1993 pour harmoniser le droit des affaires.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-017",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Où siège la Cour commune de justice et d'arbitrage (CCJA) de l'OHADA ?",
+  "choix": [
+   "À Ouagadougou",
+   "À Dakar",
+   "À Yaoundé",
+   "À Abidjan"
+  ],
+  "reponse": 3,
+  "explication": "La CCJA a son siège à Abidjan. Le Secrétariat permanent de l'OHADA est à Yaoundé.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-018",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Une personne morale est :",
+  "choix": [
+   "une personne de bonne moralité",
+   "un groupement doté de la personnalité juridique",
+   "un simple bâtiment public",
+   "un mineur émancipé"
+  ],
+  "reponse": 1,
+  "explication": "La personne morale, comme une société ou une association déclarée, a des droits et des obligations propres.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-019",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Lequel de ces éléments est une condition de validité d'un contrat ?",
+  "choix": [
+   "Le consentement des parties",
+   "La publication au journal officiel",
+   "La présence d'un journaliste",
+   "La signature d'un maire"
+  ],
+  "reponse": 0,
+  "explication": "Sans consentement libre et éclairé des parties, le contrat n'est pas valablement formé.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-020",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Pour engager la responsabilité civile pour faute, il faut réunir :",
+  "choix": [
+   "une faute, un dommage et un lien de causalité",
+   "une plainte, une amende et une prison",
+   "un contrat, un prix et un délai",
+   "une enquête, un aveu et un témoin"
+  ],
+  "reponse": 0,
+  "explication": "La victime doit prouver la faute, le préjudice subi et le lien entre les deux.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-021",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "L'adage « Nul n'est censé ignorer la loi » signifie que :",
+  "choix": [
+   "seuls les juristes sont soumis à la loi",
+   "l'ignorance de la loi ne dispense pas de la respecter",
+   "la loi ne s'applique qu'après explication individuelle",
+   "chaque citoyen doit réciter tous les codes"
+  ],
+  "reponse": 1,
+  "explication": "Une fois la loi publiée, on ne peut en principe invoquer son ignorance pour y échapper.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-022",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel texte est pris par le pouvoir exécutif ?",
+  "choix": [
+   "La loi votée au Parlement",
+   "Le décret",
+   "La jurisprudence",
+   "L'arrêt de la Cour de cassation"
+  ],
+  "reponse": 1,
+  "explication": "Le décret est un acte signé par le chef de l'État ou le chef du gouvernement.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-023",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La jurisprudence désigne :",
+  "choix": [
+   "les opinions des journalistes",
+   "les coutumes orales uniquement",
+   "les projets de loi non votés",
+   "l'ensemble des solutions rendues par les juridictions"
+  ],
+  "reponse": 3,
+  "explication": "La jurisprudence est formée par les décisions de justice qui interprètent et appliquent le droit.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-024",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel est l'objet principal du droit pénal ?",
+  "choix": [
+   "Il réprime les infractions et fixe les peines",
+   "Il fixe le budget de l'État",
+   "Il organise les successions",
+   "Il régit les sociétés commerciales"
+  ],
+  "reponse": 0,
+  "explication": "Le droit pénal définit les comportements interdits et les sanctions applicables.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-025",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Les infractions sont classées, de la moins grave à la plus grave, dans l'ordre suivant :",
+  "choix": [
+   "délit, contravention, crime",
+   "contravention, délit, crime",
+   "crime, délit, contravention",
+   "contravention, crime, délit"
+  ],
+  "reponse": 1,
+  "explication": "Cette classification repose sur la gravité de l'infraction et la peine encourue.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-026",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Laquelle de ces obligations incombe à un fonctionnaire ?",
+  "choix": [
+   "Le droit de refuser tout travail",
+   "La vente des documents du service",
+   "La discrétion professionnelle",
+   "L'usage du service à des fins personnelles"
+  ],
+  "reponse": 2,
+  "explication": "L'agent public doit garder la discrétion sur les faits et informations connus dans l'exercice de ses fonctions.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-027",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le principe de continuité du service public signifie que :",
+  "choix": [
+   "le service doit fonctionner sans interruption anormale",
+   "le service ne peut jamais être réformé",
+   "les agents ne peuvent jamais prendre de congé",
+   "le service est toujours gratuit"
+  ],
+  "reponse": 0,
+  "explication": "La continuité impose un fonctionnement régulier, ce qui justifie l'encadrement du droit de grève.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-028",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Le principe d'égalité devant le service public implique que :",
+  "choix": [
+   "tous les agents ont le même salaire",
+   "les riches sont servis en premier",
+   "les usagers dans la même situation sont traités de la même façon",
+   "l'administration choisit librement ses usagers"
+  ],
+  "reponse": 2,
+  "explication": "L'égalité interdit les discriminations injustifiées entre usagers placés dans une situation identique.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-029",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "En démocratie, le référendum est :",
+  "choix": [
+   "une consultation directe du peuple sur un texte ou une question",
+   "une nomination par décret",
+   "une élection réservée aux députés",
+   "une décision de justice"
+  ],
+  "reponse": 0,
+  "explication": "Le référendum est un instrument de démocratie directe.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-030",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La promulgation d'une loi est l'acte par lequel :",
+  "choix": [
+   "le citoyen approuve la loi par écrit",
+   "les députés déposent une proposition",
+   "un juge annule le texte",
+   "le chef de l'État atteste son existence et ordonne son exécution"
+  ],
+  "reponse": 3,
+  "explication": "La promulgation rend la loi exécutoire. La publication la porte ensuite à la connaissance du public.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ }
+]

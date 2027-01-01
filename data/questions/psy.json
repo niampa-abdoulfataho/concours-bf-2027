@@ -1,0 +1,5718 @@
+[
+ {
+  "id": "psy-001",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Combien d'années bissextiles y a-t-il de 2021 à 2032 inclus ?",
+  "choix": [
+   "3",
+   "4",
+   "2",
+   "12"
+  ],
+  "reponse": 0,
+  "explication": "Ce sont 2024, 2028 et 2032.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-002",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Ali est plus grand que Binta. Binta est plus grande que Cheick. Désiré est plus grand qu'Ali. Qui est le plus petit ?",
+  "choix": [
+   "Binta",
+   "Désiré",
+   "Cheick",
+   "Ali"
+  ],
+  "reponse": 2,
+  "explication": "L'ordre est : Désiré, Ali, Binta, Cheick.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-003",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Combien de fois le chiffre 7 apparaît-il dans les nombres de 1 à 100 ?",
+  "choix": [
+   "19",
+   "10",
+   "11",
+   "20"
+  ],
+  "reponse": 3,
+  "explication": "10 fois aux unités et 10 fois aux dizaines.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-004",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Si A = 1, B = 2, C = 3 et ainsi de suite, quelle est la somme des lettres du mot FASO ?",
+  "choix": [
+   "40",
+   "39",
+   "45",
+   "41"
+  ],
+  "reponse": 3,
+  "explication": "F(6) + A(1) + S(19) + O(15) = 41.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-005",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La mère de Paul est la fille unique de Marie. Qu'est Marie pour Paul ?",
+  "choix": [
+   "Sa grand-mère",
+   "Sa tante",
+   "Sa mère",
+   "Sa sœur"
+  ],
+  "reponse": 0,
+  "explication": "La mère de la mère de Paul est sa grand-mère.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-006",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel nombre complète la suite : 1, 8, 27, 64, 125, ... ?",
+  "choix": [
+   "216",
+   "196",
+   "225",
+   "250"
+  ],
+  "reponse": 0,
+  "explication": "Cubes des entiers : le suivant est 6³.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-007",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel nombre complète la suite : 3, 7, 15, 31, 63, ... ?",
+  "choix": [
+   "125",
+   "127",
+   "126",
+   "95"
+  ],
+  "reponse": 1,
+  "explication": "Chaque terme vaut le double du précédent plus 1.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-008",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Dans une file, Moussa est le 7e en partant de l'avant et le 9e en partant de l'arrière. Combien y a-t-il de personnes ?",
+  "choix": [
+   "15",
+   "16",
+   "17",
+   "14"
+  ],
+  "reponse": 0,
+  "explication": "7 + 9 - 1, car Moussa est compté deux fois.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-009",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Livre est à lire ce que fourchette est à :",
+  "choix": [
+   "couteau",
+   "cuisine",
+   "assiette",
+   "manger"
+  ],
+  "reponse": 3,
+  "explication": "On relie un objet à l'action qu'il sert à faire.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-010",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Trouvez l'intrus parmi ces figures.",
+  "choix": [
+   "losange",
+   "cercle",
+   "carré",
+   "triangle"
+  ],
+  "reponse": 1,
+  "explication": "Le cercle est la seule figure sans côtés droits.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-011",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel nombre complète la suite : 1, 2, 6, 24, 120, ... ?",
+  "choix": [
+   "600",
+   "720",
+   "144",
+   "240"
+  ],
+  "reponse": 1,
+  "explication": "On multiplie successivement par 2, 3, 4, 5, puis 6.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-012",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Si hier était jeudi, quel jour sera après-demain ?",
+  "choix": [
+   "samedi",
+   "lundi",
+   "dimanche",
+   "vendredi"
+  ],
+  "reponse": 2,
+  "explication": "Aujourd'hui est vendredi, après-demain est dimanche.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-013",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quelle lettre complète la suite : A, C, E, G, I, ... ?",
+  "choix": [
+   "M",
+   "L",
+   "J",
+   "K"
+  ],
+  "reponse": 3,
+  "explication": "On avance de deux lettres.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-014",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Tous les agents de ce service sont ponctuels. Awa est un agent de ce service. Que peut-on conclure ?",
+  "choix": [
+   "Toutes les personnes ponctuelles travaillent dans ce service",
+   "Awa n'est pas ponctuelle",
+   "Awa est ponctuelle",
+   "On ne peut rien conclure"
+  ],
+  "reponse": 2,
+  "explication": "Ce qui est vrai pour tous les agents du service l'est pour Awa.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-015",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel angle forment les aiguilles d'une montre à 3 h 30 ?",
+  "choix": [
+   "75°",
+   "60°",
+   "90°",
+   "105°"
+  ],
+  "reponse": 0,
+  "explication": "La petite aiguille est à 105° et la grande à 180°.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-016",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "3 poules pondent 3 œufs en 3 jours. Au même rythme, combien d'œufs pondent 6 poules en 6 jours ?",
+  "choix": [
+   "36",
+   "6",
+   "12",
+   "18"
+  ],
+  "reponse": 2,
+  "explication": "Une poule pond un œuf tous les 3 jours : 6 poules × 2 œufs = 12.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-017",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Dans un code, chaque lettre est remplacée par la suivante dans l'alphabet. Comment s'écrit MIL ?",
+  "choix": [
+   "OKN",
+   "NJM",
+   "LHK",
+   "NJL"
+  ],
+  "reponse": 1,
+  "explication": "M devient N, I devient J, L devient M.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-018",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel nombre complète la suite : 0, 3, 8, 15, 24, ... ?",
+  "choix": [
+   "35",
+   "34",
+   "36",
+   "33"
+  ],
+  "reponse": 0,
+  "explication": "Chaque terme est un carré moins 1 : 6² - 1 = 35.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-019",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Une brique pèse 1 kg plus la moitié d'une brique. Combien pèse la brique ?",
+  "choix": [
+   "3 kg",
+   "1,5 kg",
+   "1 kg",
+   "2 kg"
+  ],
+  "reponse": 3,
+  "explication": "La moitié de la brique pèse 1 kg.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-020",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel nombre complète la suite : 3, 6, 8, 16, 18, 36, ... ?",
+  "choix": [
+   "40",
+   "54",
+   "72",
+   "38"
+  ],
+  "reponse": 3,
+  "explication": "On alterne : multiplier par 2, puis ajouter 2.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-021",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quelle lettre complète la suite : Z, X, V, T, R, ... ?",
+  "choix": [
+   "P",
+   "O",
+   "Q",
+   "S"
+  ],
+  "reponse": 0,
+  "explication": "On recule de deux lettres.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-022",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel nombre complète la suite : 7, 10, 8, 11, 9, 12, ... ?",
+  "choix": [
+   "10",
+   "15",
+   "9",
+   "13"
+  ],
+  "reponse": 0,
+  "explication": "On alterne : ajouter 3, puis retrancher 2.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-023",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel nombre complète la suite : 1, 4, 9, 16, 25, ... ?",
+  "choix": [
+   "35",
+   "36",
+   "34",
+   "49"
+  ],
+  "reponse": 1,
+  "explication": "Carrés des entiers : le suivant est 6².",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-024",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel nombre complète la suite : 3, 6, 12, 24, 48, ... ?",
+  "choix": [
+   "60",
+   "72",
+   "96",
+   "108"
+  ],
+  "reponse": 2,
+  "explication": "Chaque terme est le double du précédent.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-025",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Thermomètre est à température ce que baromètre est à :",
+  "choix": [
+   "altitude des nuages",
+   "pression atmosphérique",
+   "humidité",
+   "vitesse du vent"
+  ],
+  "reponse": 1,
+  "explication": "On relie un instrument à la grandeur qu'il mesure.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-026",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Un père a 40 ans et son fils 10 ans. Dans combien d'années l'âge du père sera-t-il le double de celui du fils ?",
+  "choix": [
+   "10",
+   "15",
+   "30",
+   "20"
+  ],
+  "reponse": 3,
+  "explication": "40 + n = 2 × (10 + n) donne n = 20.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-027",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel nombre complète la suite : 10, 3, 13, 6, 16, 9, ... ?",
+  "choix": [
+   "22",
+   "19",
+   "15",
+   "12"
+  ],
+  "reponse": 1,
+  "explication": "Deux suites alternées : 10, 13, 16, 19 et 3, 6, 9.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-028",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel nombre complète le tableau : ligne 1 : 2, 4, 6 ; ligne 2 : 3, 6, 9 ; ligne 3 : 4, 8, ... ?",
+  "choix": [
+   "12",
+   "14",
+   "16",
+   "10"
+  ],
+  "reponse": 0,
+  "explication": "Chaque ligne contient n, 2n et 3n.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-029",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Oiseau est à nid ce que abeille est à :",
+  "choix": [
+   "essaim",
+   "miel",
+   "ruche",
+   "fleur"
+  ],
+  "reponse": 2,
+  "explication": "On relie un animal à son abri.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-030",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Le frère de ma mère est mon :",
+  "choix": [
+   "oncle paternel",
+   "grand-père maternel",
+   "oncle maternel",
+   "cousin germain"
+  ],
+  "reponse": 2,
+  "explication": "Le frère d'un parent est un oncle, ici du côté de la mère.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-031",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel nombre complète la suite : 2, 3, 5, 8, 12, 17, ... ?",
+  "choix": [
+   "24",
+   "29",
+   "22",
+   "23"
+  ],
+  "reponse": 3,
+  "explication": "Les écarts augmentent de 1 : 1, 2, 3, 4, 5, puis 6.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-032",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel nombre complète la suite : 11, 22, 33, 44, 55, ... ?",
+  "choix": [
+   "77",
+   "56",
+   "65",
+   "66"
+  ],
+  "reponse": 3,
+  "explication": "On ajoute 11 à chaque terme.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-033",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Médecin est à hôpital ce que enseignant est à :",
+  "choix": [
+   "école",
+   "craie",
+   "élève",
+   "leçon"
+  ],
+  "reponse": 0,
+  "explication": "On relie un métier à son lieu d'exercice.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-034",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel nombre complète la suite : 2, 50, 4, 45, 8, 40, ... ?",
+  "choix": [
+   "48",
+   "35",
+   "16",
+   "12"
+  ],
+  "reponse": 2,
+  "explication": "Deux suites alternées : 2, 4, 8, 16 (doubles) et 50, 45, 40.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-035",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel nombre complète la suite : 4, 9, 14, 19, 24, ... ?",
+  "choix": [
+   "34",
+   "28",
+   "29",
+   "30"
+  ],
+  "reponse": 2,
+  "explication": "On ajoute 5 à chaque terme.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-036",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Nous sommes un lundi. Quel jour serons-nous dans 100 jours ?",
+  "choix": [
+   "lundi",
+   "jeudi",
+   "mardi",
+   "mercredi"
+  ],
+  "reponse": 3,
+  "explication": "100 = 14 × 7 + 2, donc lundi + 2 jours.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-037",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Dans une course, vous dépassez le deuxième. À quelle place êtes-vous ?",
+  "choix": [
+   "Premier",
+   "Dernier",
+   "Troisième",
+   "Deuxième"
+  ],
+  "reponse": 3,
+  "explication": "Vous prenez la place du coureur dépassé.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-038",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel nombre complète la suite : 5, 6, 9, 14, 21, ... ?",
+  "choix": [
+   "29",
+   "32",
+   "30",
+   "28"
+  ],
+  "reponse": 2,
+  "explication": "Les écarts sont les nombres impairs : 1, 3, 5, 7, puis 9.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-039",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Certains commerçants sont des éleveurs. Tous les éleveurs sont des cotisants. Que peut-on affirmer ?",
+  "choix": [
+   "Aucun commerçant n'est cotisant",
+   "Tous les cotisants sont des éleveurs",
+   "Certains commerçants sont des cotisants",
+   "Tous les commerçants sont des cotisants"
+  ],
+  "reponse": 2,
+  "explication": "Les commerçants qui sont éleveurs sont forcément des cotisants.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-040",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle lettre complète la suite : A, Z, B, Y, C, X, ... ?",
+  "choix": [
+   "W",
+   "D",
+   "E",
+   "V"
+  ],
+  "reponse": 1,
+  "explication": "Deux suites alternées : A, B, C, D et Z, Y, X.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-041",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Un homme marche 3 km vers le nord puis 4 km vers l'est. À quelle distance à vol d'oiseau est-il du départ ?",
+  "choix": [
+   "7 km",
+   "12 km",
+   "1 km",
+   "5 km"
+  ],
+  "reponse": 3,
+  "explication": "Pythagore : la racine de 9 + 16 est 5.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-042",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel mot n'appartient pas à la même famille que les autres ?",
+  "choix": [
+   "papaye",
+   "mangue",
+   "carotte",
+   "orange"
+  ],
+  "reponse": 2,
+  "explication": "La carotte est une racine ; les trois autres sont des fruits.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-043",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quelle lettre complète la suite : A, B, D, G, K, ... ?",
+  "choix": [
+   "P",
+   "N",
+   "O",
+   "Q"
+  ],
+  "reponse": 0,
+  "explication": "Les écarts augmentent : 1, 2, 3, 4, puis 5 lettres.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-044",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel nombre complète la suite : 1, 1, 2, 3, 5, 8, ... ?",
+  "choix": [
+   "13",
+   "16",
+   "12",
+   "11"
+  ],
+  "reponse": 0,
+  "explication": "Chaque terme est la somme des deux précédents.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-045",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel nombre complète la suite : 2, 5, 14, 41, 122, ... ?",
+  "choix": [
+   "366",
+   "365",
+   "363",
+   "244"
+  ],
+  "reponse": 1,
+  "explication": "Chaque terme vaut le triple du précédent moins 1.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-046",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel nombre complète la suite : 729, 243, 81, 27, ... ?",
+  "choix": [
+   "9",
+   "18",
+   "13",
+   "3"
+  ],
+  "reponse": 0,
+  "explication": "Chaque terme est le précédent divisé par 3.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-047",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Face à l'est, vous faites un quart de tour à gauche. Vers où regardez-vous ?",
+  "choix": [
+   "L'ouest",
+   "Le sud",
+   "Le nord",
+   "L'est"
+  ],
+  "reponse": 2,
+  "explication": "Depuis l'est, un quart de tour à gauche mène au nord.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-048",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel nombre complète la suite : 100, 99, 97, 94, 90, ... ?",
+  "choix": [
+   "85",
+   "87",
+   "86",
+   "84"
+  ],
+  "reponse": 0,
+  "explication": "On retranche 1, 2, 3, 4, puis 5.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-049",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Jour est à semaine ce que mois est à :",
+  "choix": [
+   "saison",
+   "siècle",
+   "année",
+   "jour"
+  ],
+  "reponse": 2,
+  "explication": "Le premier élément est une division du second (l'année compte 12 mois).",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-050",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel nombre complète la suite : 81, 74, 67, 60, 53, ... ?",
+  "choix": [
+   "47",
+   "46",
+   "44",
+   "45"
+  ],
+  "reponse": 1,
+  "explication": "On retranche 7 à chaque terme.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-051",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "S'il pleut, la route est mouillée. La route n'est pas mouillée. Que peut-on conclure ?",
+  "choix": [
+   "Il ne pleut pas",
+   "On ne peut rien conclure",
+   "Il va pleuvoir",
+   "Il pleut"
+  ],
+  "reponse": 0,
+  "explication": "C'est la contraposée : sans route mouillée, il n'y a pas de pluie.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-052",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Le 1er janvier 2027 est un vendredi. Quel jour sera le 1er février 2027 ?",
+  "choix": [
+   "vendredi",
+   "dimanche",
+   "mardi",
+   "lundi"
+  ],
+  "reponse": 3,
+  "explication": "31 jours plus tard : 31 = 4 × 7 + 3, donc vendredi + 3.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-053",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Un escargot monte un mur de 10 m. Il monte de 3 m le jour et glisse de 2 m la nuit. Quel jour atteint-il le sommet ?",
+  "choix": [
+   "Le 9e",
+   "Le 7e",
+   "Le 10e",
+   "Le 8e"
+  ],
+  "reponse": 3,
+  "explication": "Après 7 jours et 7 nuits il est à 7 m ; le 8e jour il monte de 3 m.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-054",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Cinq amis se serrent la main, chacun une fois avec chaque autre. Combien y a-t-il de poignées de main ?",
+  "choix": [
+   "25",
+   "10",
+   "5",
+   "20"
+  ],
+  "reponse": 1,
+  "explication": "5 × 4 / 2 = 10.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-055",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Une montre indique 3 h 00. Quel angle forment les deux aiguilles ?",
+  "choix": [
+   "180°",
+   "90°",
+   "120°",
+   "60°"
+  ],
+  "reponse": 1,
+  "explication": "Chaque heure représente 30°, donc 3 × 30 = 90°.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-056",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Vous marchez vers le nord, puis vous tournez à droite, puis encore à droite. Dans quelle direction allez-vous ?",
+  "choix": [
+   "Le nord",
+   "Le sud",
+   "L'est",
+   "L'ouest"
+  ],
+  "reponse": 1,
+  "explication": "Nord, puis est, puis sud.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-057",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quelle lettre complète la suite : B, E, H, K, N, ... ?",
+  "choix": [
+   "O",
+   "Q",
+   "R",
+   "P"
+  ],
+  "reponse": 1,
+  "explication": "On avance de trois lettres.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-058",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La somme des âges de Fati et de Salif est 36 ans. Fati a le double de l'âge de Salif. Quel âge a Salif ?",
+  "choix": [
+   "18",
+   "24",
+   "12",
+   "9"
+  ],
+  "reponse": 2,
+  "explication": "3 fois l'âge de Salif vaut 36.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-059",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel nombre complète la suite : 4, 5, 7, 11, 19, 35, ... ?",
+  "choix": [
+   "63",
+   "67",
+   "51",
+   "70"
+  ],
+  "reponse": 1,
+  "explication": "Les écarts doublent : 1, 2, 4, 8, 16, puis 32.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-060",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Dans un code, CHAT s'écrit FKDW. Comment s'écrit RIZ avec le même code ?",
+  "choix": [
+   "ULB",
+   "TKB",
+   "OFW",
+   "ULC"
+  ],
+  "reponse": 3,
+  "explication": "Chaque lettre avance de 3 rangs ; après Z on revient à A, donc Z devient C.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-061",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel nombre complète la suite : 2, 3, 5, 7, 11, 13, ... ?",
+  "choix": [
+   "15",
+   "16",
+   "19",
+   "17"
+  ],
+  "reponse": 3,
+  "explication": "Ce sont les nombres premiers consécutifs.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-062",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel nombre complète la suite : 4, 9, 25, 49, 121, ... ?",
+  "choix": [
+   "144",
+   "132",
+   "169",
+   "225"
+  ],
+  "reponse": 2,
+  "explication": "Ce sont les carrés des nombres premiers : 13² = 169.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-063",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel nombre complète la suite : 1, 3, 6, 10, 15, ... ?",
+  "choix": [
+   "20",
+   "22",
+   "18",
+   "21"
+  ],
+  "reponse": 3,
+  "explication": "On ajoute 2, puis 3, puis 4, puis 5, puis 6.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-064",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel nombre complète la suite : 2, 6, 12, 20, 30, ... ?",
+  "choix": [
+   "40",
+   "36",
+   "42",
+   "44"
+  ],
+  "reponse": 2,
+  "explication": "Les écarts sont 4, 6, 8, 10, 12.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-065",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel nombre complète la suite : 2, 5, 10, 17, 26, ... ?",
+  "choix": [
+   "37",
+   "35",
+   "36",
+   "39"
+  ],
+  "reponse": 0,
+  "explication": "Chaque terme est un carré augmenté de 1.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-066",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel nombre complète la suite : 0, 7, 26, 63, 124, ... ?",
+  "choix": [
+   "217",
+   "216",
+   "215",
+   "186"
+  ],
+  "reponse": 2,
+  "explication": "Chaque terme est un cube diminué de 1.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-067",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel nombre complète la suite : 2, 10, 30, 68, 130, ... ?",
+  "choix": [
+   "222",
+   "216",
+   "210",
+   "224"
+  ],
+  "reponse": 0,
+  "explication": "Le terme de rang n vaut n³ + n.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-068",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel nombre complète la suite : 1, 4, 27, 256, ... ?",
+  "choix": [
+   "625",
+   "1 024",
+   "3 125",
+   "3 025"
+  ],
+  "reponse": 2,
+  "explication": "Le terme de rang n vaut n à la puissance n.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-069",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel nombre complète la suite : 3, 5, 9, 17, 33, ... ?",
+  "choix": [
+   "49",
+   "57",
+   "65",
+   "66"
+  ],
+  "reponse": 2,
+  "explication": "On double puis on retire 1.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-070",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel nombre complète la suite : 5, 11, 23, 47, 95, ... ?",
+  "choix": [
+   "189",
+   "190",
+   "193",
+   "191"
+  ],
+  "reponse": 3,
+  "explication": "On double puis on ajoute 1.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-071",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel nombre complète la suite : 1, 4, 13, 40, 121, ... ?",
+  "choix": [
+   "363",
+   "243",
+   "362",
+   "364"
+  ],
+  "reponse": 3,
+  "explication": "On multiplie par 3 et on ajoute 1.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-072",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel nombre complète la suite : 3, 8, 23, 68, 203, ... ?",
+  "choix": [
+   "609",
+   "608",
+   "606",
+   "406"
+  ],
+  "reponse": 1,
+  "explication": "On multiplie par 3 et on retire 1.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-073",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel nombre complète la suite : 1, 2, 4, 7, 11, 16, ... ?",
+  "choix": [
+   "21",
+   "22",
+   "23",
+   "20"
+  ],
+  "reponse": 1,
+  "explication": "Les écarts augmentent de 1 à chaque pas.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-074",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel nombre complète la suite : 1, 2, 6, 15, 31, ... ?",
+  "choix": [
+   "47",
+   "56",
+   "55",
+   "62"
+  ],
+  "reponse": 1,
+  "explication": "On ajoute les carrés successifs : 1, 4, 9, 16, 25.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-075",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel nombre complète la suite : 3, 4, 12, 39, 103, ... ?",
+  "choix": [
+   "167",
+   "216",
+   "228",
+   "230"
+  ],
+  "reponse": 2,
+  "explication": "On ajoute les cubes successifs : 1, 8, 27, 64, 125.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-076",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel nombre complète la suite : 1, 3, 4, 7, 11, 18, ... ?",
+  "choix": [
+   "25",
+   "27",
+   "29",
+   "31"
+  ],
+  "reponse": 2,
+  "explication": "Chaque terme est la somme des deux précédents.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-077",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel nombre complète la suite : 1, 1, 2, 4, 7, 13, 24, ... ?",
+  "choix": [
+   "37",
+   "41",
+   "48",
+   "44"
+  ],
+  "reponse": 3,
+  "explication": "Chaque terme est la somme des trois précédents.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-078",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel nombre complète la suite : 2, 3, 6, 18, 108, ... ?",
+  "choix": [
+   "216",
+   "648",
+   "1 080",
+   "1 944"
+  ],
+  "reponse": 3,
+  "explication": "Chaque terme est le produit des deux précédents.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-079",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel nombre complète la suite : 3, 3, 6, 18, 72, ... ?",
+  "choix": [
+   "144",
+   "288",
+   "360",
+   "216"
+  ],
+  "reponse": 2,
+  "explication": "On multiplie par 1, 2, 3, 4, puis 5.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-080",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel nombre complète la suite : 5, 10, 8, 16, 14, 28, ... ?",
+  "choix": [
+   "56",
+   "26",
+   "30",
+   "24"
+  ],
+  "reponse": 1,
+  "explication": "On alterne multiplication par 2 et retrait de 2.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-081",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel nombre complète la suite : 2, 6, 7, 21, 22, 66, ... ?",
+  "choix": [
+   "67",
+   "198",
+   "68",
+   "132"
+  ],
+  "reponse": 0,
+  "explication": "On alterne fois 3 et plus 1.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-082",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel nombre complète la suite : 92, 46, 48, 24, 26, ... ?",
+  "choix": [
+   "28",
+   "52",
+   "13",
+   "12"
+  ],
+  "reponse": 2,
+  "explication": "On alterne division par 2 et ajout de 2.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-083",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel nombre complète la suite : 4, 8, 5, 10, 7, 14, ... ?",
+  "choix": [
+   "11",
+   "28",
+   "17",
+   "12"
+  ],
+  "reponse": 0,
+  "explication": "On alterne fois 2 et moins 3.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-084",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel nombre complète la suite : 1, 10, 2, 20, 3, 30, ... ?",
+  "choix": [
+   "40",
+   "31",
+   "4",
+   "33"
+  ],
+  "reponse": 2,
+  "explication": "Deux suites entrelacées : 1, 2, 3, 4 et 10, 20, 30.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-085",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel nombre complète la suite : 5, 40, 10, 35, 15, 30, ... ?",
+  "choix": [
+   "25",
+   "35",
+   "45",
+   "20"
+  ],
+  "reponse": 3,
+  "explication": "Les rangs impairs montent de 5, les rangs pairs descendent de 5.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-086",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel nombre complète la suite : 1, 1, 4, 8, 9, 27, 16, ... ?",
+  "choix": [
+   "32",
+   "25",
+   "64",
+   "54"
+  ],
+  "reponse": 2,
+  "explication": "Carrés et cubes alternés : le terme suivant est 4³.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-087",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel nombre complète la suite : 1 000, 500, 250, 125, ... ?",
+  "choix": [
+   "25",
+   "62,5",
+   "60",
+   "75"
+  ],
+  "reponse": 1,
+  "explication": "Chaque terme est la moitié du précédent.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-088",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel nombre complète la suite : 48, 47, 45, 42, 38, ... ?",
+  "choix": [
+   "34",
+   "33",
+   "32",
+   "35"
+  ],
+  "reponse": 1,
+  "explication": "On retire 1, puis 2, 3, 4, 5.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-089",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel nombre complète la suite : 200, 180, 162, 146, 132, ... ?",
+  "choix": [
+   "124",
+   "118",
+   "120",
+   "122"
+  ],
+  "reponse": 2,
+  "explication": "On retire 20, 18, 16, 14 puis 12.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-090",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel nombre complète la suite : 5, 6, 10, 19, 35, ... ?",
+  "choix": [
+   "51",
+   "60",
+   "56",
+   "71"
+  ],
+  "reponse": 1,
+  "explication": "Les écarts sont les carrés 1, 4, 9, 16, 25.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-091",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel nombre complète la suite : 12, 21, 23, 32, 34, 43, ... ?",
+  "choix": [
+   "52",
+   "54",
+   "44",
+   "45"
+  ],
+  "reponse": 3,
+  "explication": "On alterne + 9 et + 2.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-092",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel nombre complète la suite : 13, 17, 25, 32, 37, ... ?",
+  "choix": [
+   "47",
+   "42",
+   "44",
+   "49"
+  ],
+  "reponse": 0,
+  "explication": "Chaque terme ajoute au précédent la somme de ses chiffres : 37 + 10 = 47.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-093",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel nombre complète la suite : 77, 49, 36, 18, ... ?",
+  "choix": [
+   "9",
+   "8",
+   "6",
+   "16"
+  ],
+  "reponse": 1,
+  "explication": "On multiplie les chiffres du terme précédent : 1 × 8 = 8.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-094",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel nombre complète la suite : 1, 11, 21, 1211, 111221, ... ?",
+  "choix": [
+   "122221",
+   "1112221",
+   "312221",
+   "312211"
+  ],
+  "reponse": 3,
+  "explication": "Chaque terme décrit le précédent : trois 1, deux 2, un 1.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-095",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel nombre complète la suite : 121, 144, 169, 196, ... ?",
+  "choix": [
+   "215",
+   "224",
+   "225",
+   "256"
+  ],
+  "reponse": 2,
+  "explication": "Ce sont les carrés de 11, 12, 13, 14 puis 15.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-096",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel nombre complète la suite : 6, 11, 21, 36, 56, ... ?",
+  "choix": [
+   "76",
+   "71",
+   "86",
+   "81"
+  ],
+  "reponse": 3,
+  "explication": "Les écarts sont 5, 10, 15, 20, 25.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-097",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel nombre complète la suite : 2, 4, 12, 48, 240, ... ?",
+  "choix": [
+   "480",
+   "960",
+   "1 200",
+   "1 440"
+  ],
+  "reponse": 3,
+  "explication": "On multiplie par 2, 3, 4, 5, puis 6.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-098",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel nombre complète la suite : 840, 168, 42, 14, ... ?",
+  "choix": [
+   "2",
+   "7",
+   "4",
+   "12"
+  ],
+  "reponse": 1,
+  "explication": "On divise par 5, 4, 3 puis 2.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-099",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel nombre complète la suite : 3, 9, 8, 24, 23, 69, ... ?",
+  "choix": [
+   "207",
+   "70",
+   "68",
+   "72"
+  ],
+  "reponse": 2,
+  "explication": "On alterne fois 3 et moins 1.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-100",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel nombre complète la suite : 2, 7, 24, 77, ... ?",
+  "choix": [
+   "236",
+   "240",
+   "238",
+   "231"
+  ],
+  "reponse": 2,
+  "explication": "Le terme de rang n vaut 3^n - n : 243 - 5.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-101",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel nombre complète la suite : 3, 6, 11, 20, 37, ... ?",
+  "choix": [
+   "70",
+   "69",
+   "72",
+   "74"
+  ],
+  "reponse": 0,
+  "explication": "Le terme de rang n vaut 2^n + n.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-102",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel nombre complète la suite : 0, 2, 6, 14, 30, ... ?",
+  "choix": [
+   "46",
+   "60",
+   "64",
+   "62"
+  ],
+  "reponse": 3,
+  "explication": "Chaque terme est une puissance de 2 diminuée de 2.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-103",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel nombre complète la suite : 15, 13, 16, 12, 17, 11, ... ?",
+  "choix": [
+   "10",
+   "18",
+   "19",
+   "16"
+  ],
+  "reponse": 1,
+  "explication": "Les rangs impairs augmentent de 1, les rangs pairs diminuent de 1.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-104",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel nombre complète la suite : 7, 8, 16, 17, 34, ... ?",
+  "choix": [
+   "36",
+   "68",
+   "51",
+   "35"
+  ],
+  "reponse": 3,
+  "explication": "On alterne plus 1 et fois 2.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-105",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel nombre complète la suite : 1, 5, 14, 30, 55, ... ?",
+  "choix": [
+   "80",
+   "91",
+   "85",
+   "100"
+  ],
+  "reponse": 1,
+  "explication": "On ajoute 4, 9, 16, 25 puis 36.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-106",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel nombre complète la suite : 5, -10, 20, -40, ... ?",
+  "choix": [
+   "80",
+   "-80",
+   "60",
+   "-60"
+  ],
+  "reponse": 0,
+  "explication": "On multiplie par -2.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-107",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel nombre complète la suite : 0,5, 1,5, 4,5, 13,5, ... ?",
+  "choix": [
+   "27",
+   "39,5",
+   "40,5",
+   "41,5"
+  ],
+  "reponse": 2,
+  "explication": "Chaque terme est le triple du précédent.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-108",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Trouvez le terme manquant : 4 ; 11 ; 18 ; ? ; 32 ; 39.",
+  "choix": [
+   "25",
+   "24",
+   "26",
+   "22"
+  ],
+  "reponse": 0,
+  "explication": "On ajoute 7 à chaque pas.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-109",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Trouvez le terme manquant : 2 ; 6 ; ? ; 54 ; 162.",
+  "choix": [
+   "12",
+   "24",
+   "36",
+   "18"
+  ],
+  "reponse": 3,
+  "explication": "Chaque terme est le triple du précédent.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-110",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Trouvez le terme manquant : 3 ; 4 ; 7 ; 12 ; ? ; 28 ; 39.",
+  "choix": [
+   "21",
+   "19",
+   "17",
+   "24"
+  ],
+  "reponse": 1,
+  "explication": "Les écarts sont les nombres impairs : 1, 3, 5, 7, 9, 11.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-111",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Trouvez le terme manquant : 3 ; 5 ; 8 ; ? ; 21 ; 34 ; 55.",
+  "choix": [
+   "11",
+   "12",
+   "13",
+   "15"
+  ],
+  "reponse": 2,
+  "explication": "Chaque terme est la somme des deux précédents.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-112",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Trouvez le terme manquant : 90 ; 81 ; ? ; 63 ; 54 ; 45.",
+  "choix": [
+   "70",
+   "73",
+   "75",
+   "72"
+  ],
+  "reponse": 3,
+  "explication": "On retire 9 à chaque pas.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-113",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quelle lettre complète la suite : A, D, G, J, M, ... ?",
+  "choix": [
+   "O",
+   "P",
+   "N",
+   "Q"
+  ],
+  "reponse": 1,
+  "explication": "On avance de 3 lettres.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-114",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quelle lettre complète la suite : A, C, F, J, O, ... ?",
+  "choix": [
+   "T",
+   "V",
+   "U",
+   "S"
+  ],
+  "reponse": 2,
+  "explication": "On avance de 2, 3, 4, 5 puis 6 rangs.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-115",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quelle lettre complète la suite : Z, W, T, Q, N, ... ?",
+  "choix": [
+   "L",
+   "J",
+   "M",
+   "K"
+  ],
+  "reponse": 3,
+  "explication": "On recule de 3 lettres.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-116",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quelle lettre complète la suite : B, D, G, I, L, ... ?",
+  "choix": [
+   "N",
+   "O",
+   "M",
+   "P"
+  ],
+  "reponse": 0,
+  "explication": "On avance alternativement de 2 et de 3.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-117",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle lettre complète la suite : A, E, I, M, Q, ... ?",
+  "choix": [
+   "U",
+   "T",
+   "V",
+   "S"
+  ],
+  "reponse": 0,
+  "explication": "On avance de 4 lettres.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-118",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle lettre complète la suite : B, C, E, G, K, ... ?",
+  "choix": [
+   "L",
+   "M",
+   "N",
+   "O"
+  ],
+  "reponse": 1,
+  "explication": "Les rangs sont les nombres premiers : 2, 3, 5, 7, 11, 13.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-119",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle lettre complète la suite : A, D, I, P, ... ?",
+  "choix": [
+   "Y",
+   "V",
+   "X",
+   "Z"
+  ],
+  "reponse": 0,
+  "explication": "Les rangs sont les carrés 1, 4, 9, 16, 25.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-120",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle lettre complète la suite : A, B, C, E, H, M, ... ?",
+  "choix": [
+   "R",
+   "U",
+   "S",
+   "T"
+  ],
+  "reponse": 1,
+  "explication": "Les rangs suivent la suite de Fibonacci : le suivant est 21.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-121",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quelle lettre complète la suite : A, Z, C, X, E, V, ... ?",
+  "choix": [
+   "F",
+   "U",
+   "G",
+   "H"
+  ],
+  "reponse": 2,
+  "explication": "Deux suites alternées : A, C, E, G depuis le début et Z, X, V depuis la fin.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-122",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quelle lettre complète la suite : C, E, D, F, E, G, ... ?",
+  "choix": [
+   "F",
+   "H",
+   "E",
+   "I"
+  ],
+  "reponse": 0,
+  "explication": "On alterne + 2 et - 1.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-123",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle lettre complète la suite : A, B, D, H, P, ... ?",
+  "choix": [
+   "Q",
+   "X",
+   "F",
+   "Z"
+  ],
+  "reponse": 2,
+  "explication": "Les rangs doublent : 1, 2, 4, 8, 16, puis 32, qui revient à 6 après Z.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-124",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel groupe vient ensuite : AB, CD, EF, GH, ... ?",
+  "choix": [
+   "HI",
+   "JK",
+   "IJ",
+   "IK"
+  ],
+  "reponse": 2,
+  "explication": "Les lettres sont prises deux par deux.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-125",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel groupe vient ensuite : AZ, BY, CX, DW, ... ?",
+  "choix": [
+   "EU",
+   "FV",
+   "VE",
+   "EV"
+  ],
+  "reponse": 3,
+  "explication": "La première lettre avance, la seconde recule.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-126",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel groupe vient ensuite : A1, C3, E5, G7, ... ?",
+  "choix": [
+   "H8",
+   "I9",
+   "I8",
+   "J9"
+  ],
+  "reponse": 1,
+  "explication": "La lettre avance de 2 et le nombre est son rang.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-127",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel groupe vient ensuite : B4, C9, D16, E25, ... ?",
+  "choix": [
+   "F30",
+   "F49",
+   "G36",
+   "F36"
+  ],
+  "reponse": 3,
+  "explication": "Le nombre est le carré du rang de la lettre.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-128",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel groupe vient ensuite : ACE, BDF, CEG, DFH, ... ?",
+  "choix": [
+   "EGI",
+   "EFG",
+   "EHI",
+   "FHJ"
+  ],
+  "reponse": 0,
+  "explication": "Chaque lettre avance d'un rang.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-129",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel groupe vient ensuite : Z1, X2, V4, T8, ... ?",
+  "choix": [
+   "R16",
+   "S16",
+   "R12",
+   "R10"
+  ],
+  "reponse": 0,
+  "explication": "La lettre recule de 2 et le nombre double.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-130",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel groupe vient ensuite : AAB, BBD, CCF, DDH, ... ?",
+  "choix": [
+   "EEI",
+   "EEK",
+   "FFJ",
+   "EEJ"
+  ],
+  "reponse": 3,
+  "explication": "Les deux premières lettres avancent de 1, la dernière de 2.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-131",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel groupe vient ensuite : 2A4, 3B9, 4C16, 5D25, ... ?",
+  "choix": [
+   "6E30",
+   "6F36",
+   "7E49",
+   "6E36"
+  ],
+  "reponse": 3,
+  "explication": "Un nombre, la lettre suivante, puis le carré du nombre.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-132",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel nombre complète le tableau ? ligne 1 : 2, 5, 7 ; ligne 2 : 4, 3, 7 ; ligne 3 : 6, 9, ?.",
+  "choix": [
+   "54",
+   "3",
+   "15",
+   "16"
+  ],
+  "reponse": 2,
+  "explication": "La troisième case est la somme des deux premières.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-133",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel nombre complète le tableau ? ligne 1 : 9, 4, 5 ; ligne 2 : 12, 7, 5 ; ligne 3 : 20, 6, ?.",
+  "choix": [
+   "14",
+   "26",
+   "12",
+   "15"
+  ],
+  "reponse": 0,
+  "explication": "On soustrait la deuxième case de la première.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-134",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel nombre complète le tableau ? ligne 1 : 3, 4, 12 ; ligne 2 : 5, 6, 30 ; ligne 3 : 7, 8, ?.",
+  "choix": [
+   "15",
+   "56",
+   "54",
+   "48"
+  ],
+  "reponse": 1,
+  "explication": "On multiplie les deux premières cases.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-135",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel nombre complète le tableau ? ligne 1 : 24, 3, 8 ; ligne 2 : 35, 5, 7 ; ligne 3 : 54, 6, ?.",
+  "choix": [
+   "8",
+   "9",
+   "48",
+   "60"
+  ],
+  "reponse": 1,
+  "explication": "On divise la première case par la deuxième.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-136",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel nombre complète le tableau ? ligne 1 : 2, 3, 7 ; ligne 2 : 4, 5, 21 ; ligne 3 : 6, 7, ?.",
+  "choix": [
+   "42",
+   "43",
+   "41",
+   "13"
+  ],
+  "reponse": 1,
+  "explication": "Produit des deux premières, plus 1.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-137",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel nombre complète le tableau ? ligne 1 : 5, 2, 21 ; ligne 2 : 6, 3, 27 ; ligne 3 : 7, 4, ?.",
+  "choix": [
+   "28",
+   "33",
+   "21",
+   "11"
+  ],
+  "reponse": 1,
+  "explication": "Somme des deux premières, multipliée par 3.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-138",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel nombre complète le tableau ? ligne 1 : 3, 2, 13 ; ligne 2 : 4, 1, 17 ; ligne 3 : 5, 3, ?.",
+  "choix": [
+   "34",
+   "16",
+   "64",
+   "30"
+  ],
+  "reponse": 0,
+  "explication": "Somme des carrés des deux premières cases.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-139",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel nombre complète le tableau ? ligne 1 : 5, 3, 16 ; ligne 2 : 7, 2, 45 ; ligne 3 : 9, 4, ?.",
+  "choix": [
+   "13",
+   "25",
+   "97",
+   "65"
+  ],
+  "reponse": 3,
+  "explication": "Différence des carrés.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-140",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel nombre complète le tableau ? ligne 1 : 8, 6, 7 ; ligne 2 : 15, 5, 10 ; ligne 3 : 13, 21, ?.",
+  "choix": [
+   "34",
+   "8",
+   "19",
+   "17"
+  ],
+  "reponse": 3,
+  "explication": "La troisième case est la moyenne des deux autres.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-141",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel nombre complète le tableau ? ligne 1 : 2, 3, 8 ; ligne 2 : 3, 2, 9 ; ligne 3 : 5, 2, ?.",
+  "choix": [
+   "10",
+   "25",
+   "32",
+   "7"
+  ],
+  "reponse": 1,
+  "explication": "La première case est élevée à la puissance de la deuxième.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-142",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel nombre complète le tableau ? ligne 1 : 4, 7, 39 ; ligne 2 : 2, 9, 29 ; ligne 3 : 6, 5, ?.",
+  "choix": [
+   "30",
+   "31",
+   "41",
+   "35"
+  ],
+  "reponse": 2,
+  "explication": "Produit plus somme : 30 + 11.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-143",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel nombre complète le tableau ? ligne 1 : 14, 9, 10 ; ligne 2 : 25, 11, 28 ; ligne 3 : 30, 17, ?.",
+  "choix": [
+   "13",
+   "26",
+   "47",
+   "34"
+  ],
+  "reponse": 1,
+  "explication": "Le double de la différence.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-144",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Dans ce carré magique, lignes, colonnes et diagonales ont la même somme. Que vaut la case manquante ? ligne 1 : 8, 1, 6 ; ligne 2 : 3, 5, 7 ; ligne 3 : 4, 9, ?.",
+  "choix": [
+   "4",
+   "5",
+   "7",
+   "2"
+  ],
+  "reponse": 3,
+  "explication": "La somme commune est 15 et 4 + 9 + 2 = 15.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-145",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Chaque chiffre 1, 2, 3 figure une fois par ligne et par colonne. Quelle est la case manquante ? ligne 1 : 1, 2, 3 ; ligne 2 : 2, 3, 1 ; ligne 3 : 3, 1, ?.",
+  "choix": [
+   "1",
+   "3",
+   "2",
+   "4"
+  ],
+  "reponse": 2,
+  "explication": "La dernière ligne contient déjà 3 et 1.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-146",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel nombre complète la grille ? ligne 1 : 2, 4, 8 ; ligne 2 : 3, 9, 27 ; ligne 3 : 5, 25, ?.",
+  "choix": [
+   "125",
+   "50",
+   "75",
+   "625"
+  ],
+  "reponse": 0,
+  "explication": "Chaque ligne donne un nombre, son carré et son cube.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-147",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel nombre complète la grille ? (raisonnez par colonnes) ligne 1 : 4, 7, 2 ; ligne 2 : 5, 6, 9 ; ligne 3 : 9, 13, ?.",
+  "choix": [
+   "7",
+   "18",
+   "11",
+   "13"
+  ],
+  "reponse": 2,
+  "explication": "Dans chaque colonne, le troisième nombre est la somme des deux premiers.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-148",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel nombre complète la grille ? ligne 1 : 12, 15, 18 ; ligne 2 : 24, 30, 36 ; ligne 3 : 48, 60, ?.",
+  "choix": [
+   "72",
+   "66",
+   "84",
+   "96"
+  ],
+  "reponse": 0,
+  "explication": "Chaque ligne double la précédente.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-149",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "3 est à 9 ce que 5 est à :",
+  "choix": [
+   "15",
+   "10",
+   "25",
+   "20"
+  ],
+  "reponse": 2,
+  "explication": "On élève au carré.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-150",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "8 est à 2 ce que 125 est à :",
+  "choix": [
+   "25",
+   "5",
+   "31",
+   "15"
+  ],
+  "reponse": 1,
+  "explication": "On prend la racine cubique.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-151",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "4 est à 24 ce que 5 est à :",
+  "choix": [
+   "30",
+   "120",
+   "25",
+   "60"
+  ],
+  "reponse": 1,
+  "explication": "On prend la factorielle.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-152",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "(6, 35) va avec (8, 63). Avec la même règle, (10, ?) :",
+  "choix": [
+   "99",
+   "80",
+   "100",
+   "90"
+  ],
+  "reponse": 0,
+  "explication": "Le second nombre est le carré du premier moins 1.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-153",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "246 est à 12 ce que 357 est à :",
+  "choix": [
+   "105",
+   "12",
+   "15",
+   "21"
+  ],
+  "reponse": 2,
+  "explication": "On additionne les chiffres.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-154",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "16 est à 61 ce que 38 est à :",
+  "choix": [
+   "83",
+   "76",
+   "49",
+   "41"
+  ],
+  "reponse": 0,
+  "explication": "On inverse l'ordre des chiffres.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-155",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "7 est à 50 ce que 9 est à :",
+  "choix": [
+   "80",
+   "82",
+   "64",
+   "90"
+  ],
+  "reponse": 1,
+  "explication": "Carré augmenté de 1.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-156",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Gant est à main ce que chaussette est à :",
+  "choix": [
+   "pied",
+   "tête",
+   "cou",
+   "genou"
+  ],
+  "reponse": 0,
+  "explication": "Le vêtement et la partie du corps qu'il couvre.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-157",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Veau est à vache ce que poulain est à :",
+  "choix": [
+   "brebis",
+   "chèvre",
+   "truie",
+   "jument"
+  ],
+  "reponse": 3,
+  "explication": "Le petit et sa mère.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-158",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Pinceau est à peintre ce que truelle est à :",
+  "choix": [
+   "maçon",
+   "menuisier",
+   "tailleur",
+   "boulanger"
+  ],
+  "reponse": 0,
+  "explication": "L'outil et l'artisan qui l'utilise.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-159",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Lion est à rugir ce que cheval est à :",
+  "choix": [
+   "braire",
+   "bêler",
+   "hennir",
+   "aboyer"
+  ],
+  "reponse": 2,
+  "explication": "L'animal et son cri.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-160",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Eau est à soif ce que nourriture est à :",
+  "choix": [
+   "faim",
+   "sommeil",
+   "fatigue",
+   "froid"
+  ],
+  "reponse": 0,
+  "explication": "Ce qui apaise le besoin.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-161",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Nuit est à jour ce que hiver est à :",
+  "choix": [
+   "été",
+   "neige",
+   "froid",
+   "saison"
+  ],
+  "reponse": 0,
+  "explication": "Il s'agit de contraires dans le même domaine.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-162",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Doigt est à main ce que pétale est à :",
+  "choix": [
+   "fleur",
+   "tige",
+   "racine",
+   "jardin"
+  ],
+  "reponse": 0,
+  "explication": "La partie et le tout.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-163",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Poisson est à branchies ce que être humain est à :",
+  "choix": [
+   "reins",
+   "poumons",
+   "foie",
+   "cœur"
+  ],
+  "reponse": 1,
+  "explication": "L'organe de la respiration.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-164",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Boulanger est à pain ce que apiculteur est à :",
+  "choix": [
+   "lait",
+   "laine",
+   "miel",
+   "coton"
+  ],
+  "reponse": 2,
+  "explication": "Le métier et son produit.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-165",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Géographie est à cartes ce que astronomie est à :",
+  "choix": [
+   "roches",
+   "astres",
+   "plantes",
+   "monnaies"
+  ],
+  "reponse": 1,
+  "explication": "La discipline et ce qu'elle étudie ou représente.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-166",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Anémomètre est à vent ce que pluviomètre est à :",
+  "choix": [
+   "humidité",
+   "altitude",
+   "séisme",
+   "pluie"
+  ],
+  "reponse": 3,
+  "explication": "L'instrument et le phénomène mesuré.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-167",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Kilogramme est à masse ce que seconde est à :",
+  "choix": [
+   "distance",
+   "vitesse",
+   "force",
+   "durée"
+  ],
+  "reponse": 3,
+  "explication": "L'unité et la grandeur.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-168",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Ampère est à intensité ce que volt est à :",
+  "choix": [
+   "puissance",
+   "résistance",
+   "tension",
+   "énergie"
+  ],
+  "reponse": 2,
+  "explication": "L'unité électrique et la grandeur.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-169",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Chapitre est à livre ce que acte est à :",
+  "choix": [
+   "poème",
+   "dictionnaire",
+   "pièce de théâtre",
+   "journal"
+  ],
+  "reponse": 2,
+  "explication": "La grande division d'une œuvre.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-170",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Herbivore est à plantes ce que carnivore est à :",
+  "choix": [
+   "viande",
+   "fruits seulement",
+   "insectes seulement",
+   "graines"
+  ],
+  "reponse": 0,
+  "explication": "Le régime et l'aliment.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-171",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Archipel est à îles ce que constellation est à :",
+  "choix": [
+   "planètes",
+   "nuages",
+   "montagnes",
+   "étoiles"
+  ],
+  "reponse": 3,
+  "explication": "L'ensemble et ses éléments.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-172",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Forêt est à arbres ce que bibliothèque est à :",
+  "choix": [
+   "livres",
+   "lecteurs",
+   "étagères vides",
+   "silence"
+  ],
+  "reponse": 0,
+  "explication": "La collection et ce qui la compose.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-173",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Graine est à plante ce que œuf est à :",
+  "choix": [
+   "nid",
+   "plume",
+   "cage",
+   "oiseau"
+  ],
+  "reponse": 3,
+  "explication": "Ce qui naît de quoi.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-174",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Prologue est à épilogue ce que aube est à :",
+  "choix": [
+   "midi",
+   "matinée",
+   "rosée",
+   "crépuscule"
+  ],
+  "reponse": 3,
+  "explication": "Le début opposé à la fin.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-175",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Cardiologue est à cœur ce que néphrologue est à :",
+  "choix": [
+   "poumons",
+   "reins",
+   "nerfs",
+   "os"
+  ],
+  "reponse": 1,
+  "explication": "Le spécialiste et l'organe.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-176",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Ophtalmologue est à yeux ce que dermatologue est à :",
+  "choix": [
+   "dents",
+   "oreilles",
+   "peau",
+   "sang"
+  ],
+  "reponse": 2,
+  "explication": "Le spécialiste et ce qu'il soigne.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-177",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Philatéliste est à timbres ce que numismate est à :",
+  "choix": [
+   "cartes postales",
+   "papillons",
+   "monnaies",
+   "affiches"
+  ],
+  "reponse": 2,
+  "explication": "Le collectionneur et sa collection.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-178",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Démocratie est à peuple ce que monarchie est à :",
+  "choix": [
+   "armée",
+   "roi",
+   "riches",
+   "prêtres"
+  ],
+  "reponse": 1,
+  "explication": "Le détenteur du pouvoir.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-179",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Pilote est à avion ce que capitaine est à :",
+  "choix": [
+   "train",
+   "camion",
+   "fusée",
+   "navire"
+  ],
+  "reponse": 3,
+  "explication": "Celui qui commande et son véhicule.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-180",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Aiguille est à coudre ce que houe est à :",
+  "choix": [
+   "couper du bois",
+   "puiser",
+   "pêcher",
+   "labourer"
+  ],
+  "reponse": 3,
+  "explication": "L'outil et son usage.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-181",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Rivière est à fleuve ce que sentier est à :",
+  "choix": [
+   "pont",
+   "fossé",
+   "forêt",
+   "route"
+  ],
+  "reponse": 3,
+  "explication": "La petite voie et la grande de même nature.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-182",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Symptôme est à maladie ce que fumée est à :",
+  "choix": [
+   "eau",
+   "feu",
+   "vent",
+   "cendrier"
+  ],
+  "reponse": 1,
+  "explication": "L'indice et sa cause.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-183",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Carré est à cube ce que cercle est à :",
+  "choix": [
+   "cylindre",
+   "sphère",
+   "disque",
+   "cône"
+  ],
+  "reponse": 1,
+  "explication": "La figure plane et le solide qui la généralise.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-184",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Trouvez l'intrus : chèvre, mouton, bœuf, hyène.",
+  "choix": [
+   "chèvre",
+   "mouton",
+   "hyène",
+   "bœuf"
+  ],
+  "reponse": 2,
+  "explication": "Les trois autres sont des animaux d'élevage.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-185",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Trouvez l'intrus : mil, sorgho, maïs, arachide.",
+  "choix": [
+   "mil",
+   "sorgho",
+   "arachide",
+   "maïs"
+  ],
+  "reponse": 2,
+  "explication": "Les trois autres sont des céréales.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-186",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Trouvez l'intrus : marteau, tournevis, scie, clou.",
+  "choix": [
+   "clou",
+   "marteau",
+   "tournevis",
+   "scie"
+  ],
+  "reponse": 0,
+  "explication": "Le clou n'est pas un outil.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-187",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Trouvez l'intrus : guitare, kora, violon, balafon.",
+  "choix": [
+   "guitare",
+   "kora",
+   "violon",
+   "balafon"
+  ],
+  "reponse": 3,
+  "explication": "Les trois autres sont des instruments à cordes.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-188",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Trouvez l'intrus : Ghana, Togo, Bénin, Dakar.",
+  "choix": [
+   "Ghana",
+   "Togo",
+   "Bénin",
+   "Dakar"
+  ],
+  "reponse": 3,
+  "explication": "Dakar est une ville, les autres sont des pays.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-189",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Trouvez l'intrus : rouge, bleu, jaune, clair.",
+  "choix": [
+   "rouge",
+   "clair",
+   "bleu",
+   "jaune"
+  ],
+  "reponse": 1,
+  "explication": "Clair n'est pas une couleur.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-190",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Trouvez l'intrus : aigle, chauve-souris, pigeon, perroquet.",
+  "choix": [
+   "aigle",
+   "pigeon",
+   "perroquet",
+   "chauve-souris"
+  ],
+  "reponse": 3,
+  "explication": "La chauve-souris est un mammifère.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-191",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Trouvez l'intrus : mètre, litre, gramme, thermomètre.",
+  "choix": [
+   "mètre",
+   "litre",
+   "gramme",
+   "thermomètre"
+  ],
+  "reponse": 3,
+  "explication": "Le thermomètre est un instrument, les autres des unités.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-192",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Trouvez l'intrus : 2, 11, 17, 21.",
+  "choix": [
+   "2",
+   "21",
+   "11",
+   "17"
+  ],
+  "reponse": 1,
+  "explication": "21 n'est pas premier.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-193",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Trouvez l'intrus : 16, 25, 36, 45.",
+  "choix": [
+   "16",
+   "45",
+   "25",
+   "36"
+  ],
+  "reponse": 1,
+  "explication": "Les trois autres sont des carrés parfaits.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-194",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Trouvez l'intrus : 14, 28, 35, 54.",
+  "choix": [
+   "54",
+   "14",
+   "28",
+   "35"
+  ],
+  "reponse": 0,
+  "explication": "Les trois autres sont des multiples de 7.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-195",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Trouvez l'intrus : 121, 353, 484, 562.",
+  "choix": [
+   "562",
+   "121",
+   "353",
+   "484"
+  ],
+  "reponse": 0,
+  "explication": "Les trois autres se lisent de la même façon dans les deux sens.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-196",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Trouvez l'intrus : triangle, carré, losange, cube.",
+  "choix": [
+   "triangle",
+   "cube",
+   "carré",
+   "losange"
+  ],
+  "reponse": 1,
+  "explication": "Le cube est un solide.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-197",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Trouvez l'intrus : Mercure, Vénus, Mars, Lune.",
+  "choix": [
+   "Mercure",
+   "Vénus",
+   "Lune",
+   "Mars"
+  ],
+  "reponse": 2,
+  "explication": "La Lune est un satellite, les autres des planètes.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-198",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Trouvez l'intrus : joie, tristesse, colère, table.",
+  "choix": [
+   "joie",
+   "table",
+   "tristesse",
+   "colère"
+  ],
+  "reponse": 1,
+  "explication": "Les trois autres sont des émotions.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-199",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Trouvez l'intrus : avril, juin, septembre, août.",
+  "choix": [
+   "avril",
+   "juin",
+   "septembre",
+   "août"
+  ],
+  "reponse": 3,
+  "explication": "Août compte 31 jours, les autres 30.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-200",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Trouvez l'intrus : BCD, JKL, PQR, MOP.",
+  "choix": [
+   "BCD",
+   "JKL",
+   "MOP",
+   "PQR"
+  ],
+  "reponse": 2,
+  "explication": "Les autres groupes sont faits de lettres consécutives.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-201",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Trouvez l'intrus : rapidement, lentement, doucement, moment.",
+  "choix": [
+   "rapidement",
+   "lentement",
+   "doucement",
+   "moment"
+  ],
+  "reponse": 3,
+  "explication": "Moment est un nom, les autres des adverbes.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-202",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Trouvez l'intrus : baleine, dauphin, requin, phoque.",
+  "choix": [
+   "baleine",
+   "requin",
+   "dauphin",
+   "phoque"
+  ],
+  "reponse": 1,
+  "explication": "Le requin est un poisson, les autres des mammifères.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-203",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Trouvez l'intrus : 27, 64, 125, 100.",
+  "choix": [
+   "100",
+   "27",
+   "64",
+   "125"
+  ],
+  "reponse": 0,
+  "explication": "100 n'est pas un cube parfait.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-204",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Trouvez l'intrus : pomme, mangue, orange, pomme de terre.",
+  "choix": [
+   "pomme",
+   "pomme de terre",
+   "mangue",
+   "orange"
+  ],
+  "reponse": 1,
+  "explication": "La pomme de terre est un tubercule, les autres des fruits.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-205",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Trouvez l'intrus : AZ, BY, CX, DV.",
+  "choix": [
+   "AZ",
+   "BY",
+   "DV",
+   "CX"
+  ],
+  "reponse": 2,
+  "explication": "Les autres paires associent des lettres symétriques dans l'alphabet.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-206",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Aucun poisson n'est un mammifère. La carpe est un poisson. Que peut-on conclure ?",
+  "choix": [
+   "La carpe est un mammifère",
+   "La carpe n'est pas un mammifère",
+   "Tout non-mammifère est un poisson",
+   "On ne peut rien conclure"
+  ],
+  "reponse": 1,
+  "explication": "La carpe hérite de la propriété des poissons.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-207",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Tous les chats sont des animaux. Certains animaux dorment le jour. Que peut-on affirmer avec certitude sur les chats ?",
+  "choix": [
+   "Ils dorment tous le jour",
+   "Ils sont des animaux",
+   "Certains dorment le jour",
+   "Aucun ne dort le jour"
+  ],
+  "reponse": 1,
+  "explication": "La seconde phrase ne dit pas quels animaux dorment le jour.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-208",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Si Ali réussit, il fera une fête. Ali n'a pas fait de fête. Que peut-on conclure ?",
+  "choix": [
+   "Ali a réussi",
+   "Ali n'a pas réussi",
+   "Ali fera une fête plus tard",
+   "On ne peut rien conclure"
+  ],
+  "reponse": 1,
+  "explication": "C'est la contraposée de l'implication.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-209",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Si le moteur chauffe, le voyant s'allume. Le voyant est allumé. Que peut-on conclure avec certitude ?",
+  "choix": [
+   "Rien sur l'état du moteur",
+   "Le moteur chauffe",
+   "Le moteur ne chauffe pas",
+   "Le voyant est en panne"
+  ],
+  "reponse": 0,
+  "explication": "Le voyant peut s'allumer pour une autre raison.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-210",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle est la négation de « Tous les élèves sont présents » ?",
+  "choix": [
+   "Tous les élèves sont absents",
+   "Aucun élève n'est présent",
+   "Au moins un élève est absent",
+   "Au moins un élève est présent"
+  ],
+  "reponse": 2,
+  "explication": "La négation de « tous » est « il en existe au moins un qui ne ».",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-211",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle est la négation de « Il existe un guichet ouvert » ?",
+  "choix": [
+   "Tous les guichets sont fermés",
+   "Il existe un guichet fermé",
+   "Tous les guichets sont ouverts",
+   "Un seul guichet est fermé"
+  ],
+  "reponse": 0,
+  "explication": "Nier l'existence revient à affirmer le contraire pour tous.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-212",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle phrase a le même sens que « S'il y a du feu, alors il y a de l'oxygène » ?",
+  "choix": [
+   "S'il y a de l'oxygène, il y a du feu",
+   "S'il n'y a pas de feu, il n'y a pas d'oxygène",
+   "Le feu et l'oxygène sont toujours absents",
+   "S'il n'y a pas d'oxygène, il n'y a pas de feu"
+  ],
+  "reponse": 3,
+  "explication": "Une implication équivaut à sa contraposée.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-213",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle est la négation de « Il pleut et il fait froid » ?",
+  "choix": [
+   "Il ne pleut pas ou il ne fait pas froid",
+   "Il ne pleut pas et il ne fait pas froid",
+   "Il pleut ou il fait froid",
+   "Il pleut mais il ne fait pas froid"
+  ],
+  "reponse": 0,
+  "explication": "La négation d'un « et » est un « ou » des négations.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-214",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Seuls les candidats inscrits peuvent composer. Rama compose. Que peut-on conclure ?",
+  "choix": [
+   "Rama n'est pas inscrit",
+   "Rama est inscrit",
+   "Tous les inscrits composent",
+   "Rama sera admis"
+  ],
+  "reponse": 1,
+  "explication": "Être inscrit est une condition nécessaire.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-215",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Tous les A sont des B. Aucun B n'est un C. Que peut-on conclure ?",
+  "choix": [
+   "Certains A sont des C",
+   "Tous les C sont des A",
+   "Aucun A n'est un C",
+   "Tous les B sont des A"
+  ],
+  "reponse": 2,
+  "explication": "Les A étant des B, ils ne peuvent être des C.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-216",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Trois boîtes : la pièce est dans une seule. La boîte 1 dit « la pièce est ici », la boîte 2 dit « la pièce n'est pas ici », la boîte 3 dit « la pièce n'est pas dans la boîte 1 ». Une seule phrase est vraie. Où est la pièce ?",
+  "choix": [
+   "Dans la boîte 1",
+   "Dans la boîte 3",
+   "Dans la boîte 2",
+   "Impossible à déterminer"
+  ],
+  "reponse": 2,
+  "explication": "Seule la pièce en boîte 2 donne exactement une phrase vraie.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-217",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Ami dit « Bila ment ». Bila dit « Coumba ment ». Coumba dit « Ami et Bila mentent ». Chacun ment toujours ou dit toujours vrai. Qui dit la vérité ?",
+  "choix": [
+   "Ami seulement",
+   "Coumba seulement",
+   "Ami et Coumba",
+   "Bila seulement"
+  ],
+  "reponse": 3,
+  "explication": "Une seule répartition est cohérente : Bila vrai, Ami et Coumba menteurs.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-218",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quatre cartes portent une lettre d'un côté et un nombre de l'autre. Règle : « derrière une voyelle, il y a un nombre pair ». On voit A, K, 4 et 7. Quelles cartes faut-il retourner pour vérifier la règle ?",
+  "choix": [
+   "A et 7",
+   "A et 4",
+   "A seulement",
+   "K et 4"
+  ],
+  "reponse": 0,
+  "explication": "Seules une voyelle ou un nombre impair peuvent contredire la règle.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-219",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Dans un sac, il y a des billes rouges et des billes bleues mélangées. Combien faut-il en tirer au minimum, sans regarder, pour être sûr d'en avoir deux de la même couleur ?",
+  "choix": [
+   "3",
+   "2",
+   "4",
+   "5"
+  ],
+  "reponse": 0,
+  "explication": "Avec trois billes et deux couleurs, une couleur se répète.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-220",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Un tiroir contient 10 chaussettes noires, 8 blanches et 6 grises. Combien faut-il en prendre sans regarder pour être sûr d'avoir deux chaussettes de la même couleur ?",
+  "choix": [
+   "3",
+   "9",
+   "4",
+   "13"
+  ],
+  "reponse": 2,
+  "explication": "Les trois premières peuvent être de couleurs différentes.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-221",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Combien de personnes faut-il réunir au minimum pour être certain que deux d'entre elles sont nées le même mois ?",
+  "choix": [
+   "12",
+   "24",
+   "13",
+   "31"
+  ],
+  "reponse": 2,
+  "explication": "Douze mois, donc la treizième personne en répète un.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-222",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Toutes les boîtes vertes sont pleines. Cette boîte est vide. Que peut-on conclure ?",
+  "choix": [
+   "Elle n'est pas verte",
+   "Elle est verte",
+   "Toutes les boîtes pleines sont vertes",
+   "On ne peut rien dire de sa couleur"
+  ],
+  "reponse": 0,
+  "explication": "Une boîte verte ne pourrait pas être vide.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-223",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Aucun menteur n'est fiable. Certains voisins sont fiables. Que peut-on affirmer ?",
+  "choix": [
+   "Certains voisins ne sont pas des menteurs",
+   "Aucun voisin n'est un menteur",
+   "Certains voisins sont des menteurs",
+   "Tous les voisins sont fiables"
+  ],
+  "reponse": 0,
+  "explication": "Les voisins fiables ne peuvent pas être des menteurs.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-224",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "La fille du frère de mon père est ma :",
+  "choix": [
+   "cousine",
+   "nièce",
+   "tante",
+   "sœur"
+  ],
+  "reponse": 0,
+  "explication": "L'enfant d'un oncle est un cousin ou une cousine.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-225",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Le père de mon père a une fille unique. Qui est-elle pour moi ?",
+  "choix": [
+   "ma mère",
+   "ma cousine",
+   "ma tante",
+   "ma sœur"
+  ],
+  "reponse": 2,
+  "explication": "C'est la sœur de mon père.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-226",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Karim dit : « Je n'ai ni frère ni sœur, mais le père de cet homme est le fils de mon père. » Qui est cet homme ?",
+  "choix": [
+   "son père",
+   "son fils",
+   "lui-même",
+   "son neveu"
+  ],
+  "reponse": 1,
+  "explication": "Le fils de son père est Karim lui-même, qui est donc le père de cet homme.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-227",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Aïcha est la sœur de Boris. Boris est le père de Céline. Qu'est Aïcha pour Céline ?",
+  "choix": [
+   "sa mère",
+   "sa cousine",
+   "sa grand-mère",
+   "sa tante"
+  ],
+  "reponse": 3,
+  "explication": "La sœur du père est une tante.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-228",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Dans une famille, chaque fils a autant de frères que de sœurs, et chaque fille a deux fois plus de frères que de sœurs. Combien y a-t-il d'enfants ?",
+  "choix": [
+   "5",
+   "6",
+   "7",
+   "9"
+  ],
+  "reponse": 2,
+  "explication": "4 garçons et 3 filles vérifient les deux conditions.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-229",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le fils de la sœur de mon père a pour grand-père maternel :",
+  "choix": [
+   "mon grand-père maternel",
+   "mon grand-père paternel",
+   "mon père",
+   "mon oncle"
+  ],
+  "reponse": 1,
+  "explication": "La sœur de mon père est la fille de mon grand-père paternel.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-230",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Une femme présente un homme : « Sa mère est la fille unique de ma mère. » Qui est cet homme pour elle ?",
+  "choix": [
+   "son frère",
+   "son neveu",
+   "son mari",
+   "son fils"
+  ],
+  "reponse": 3,
+  "explication": "La fille unique de sa mère, c'est elle-même.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-231",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Un père et une mère ont cinq filles, et chaque fille a un frère. Quel est le nombre minimal de personnes dans cette famille ?",
+  "choix": [
+   "8",
+   "12",
+   "7",
+   "13"
+  ],
+  "reponse": 0,
+  "explication": "Les cinq filles partagent le même frère : 2 + 5 + 1.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-232",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "L'époux de la sœur de ma mère est mon :",
+  "choix": [
+   "oncle maternel de sang",
+   "cousin",
+   "oncle par alliance",
+   "beau-frère"
+  ],
+  "reponse": 2,
+  "explication": "Il entre dans la famille par mariage.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-233",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Vous regardez vers le sud et faites demi-tour. Vers où regardez-vous ?",
+  "choix": [
+   "L'est",
+   "Le sud",
+   "L'ouest",
+   "Le nord"
+  ],
+  "reponse": 3,
+  "explication": "Un demi-tour inverse la direction.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-234",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Face à l'ouest, vous tournez à droite, puis à droite, puis à gauche. Vers où regardez-vous ?",
+  "choix": [
+   "Le nord",
+   "L'est",
+   "Le sud",
+   "L'ouest"
+  ],
+  "reponse": 0,
+  "explication": "Les directions successives sont nord, est puis nord.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-235",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Face au nord, vous faites trois quarts de tour dans le sens des aiguilles d'une montre. Vers où regardez-vous ?",
+  "choix": [
+   "Le nord",
+   "L'est",
+   "L'ouest",
+   "Le sud"
+  ],
+  "reponse": 2,
+  "explication": "Trois quarts de tour à droite mènent à l'ouest.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-236",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Le soleil se lève à l'est. Le matin, vous le regardez en face. Quelle direction se trouve à votre gauche ?",
+  "choix": [
+   "Le nord",
+   "L'est",
+   "Le sud",
+   "L'ouest"
+  ],
+  "reponse": 0,
+  "explication": "Face à l'est, le nord est à gauche.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-237",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Face à l'est, vous pivotez de 450° vers la droite. Vers où regardez-vous ?",
+  "choix": [
+   "Le nord",
+   "L'est",
+   "Le sud",
+   "L'ouest"
+  ],
+  "reponse": 2,
+  "explication": "450° valent un tour complet plus un quart de tour.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-238",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Fanta marche 6 km vers le sud, puis 8 km vers l'ouest. À quelle distance à vol d'oiseau est-elle du départ ?",
+  "choix": [
+   "10 km",
+   "14 km",
+   "2 km",
+   "12 km"
+  ],
+  "reponse": 0,
+  "explication": "√(36 + 64) = 10.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-239",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Un agent marche 5 km au nord, 12 km à l'est puis 5 km au sud. À quelle distance est-il du départ ?",
+  "choix": [
+   "22 km",
+   "13 km",
+   "12 km",
+   "10 km"
+  ],
+  "reponse": 2,
+  "explication": "Les trajets nord et sud s'annulent.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-240",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Un car roule 9 km vers l'est, 7 km vers le nord, puis 4 km vers l'est et enfin 7 km vers le sud. Où se trouve-t-il par rapport au départ ?",
+  "choix": [
+   "à 27 km à l'est",
+   "à 5 km à l'est",
+   "à 14 km au nord",
+   "à 13 km à l'est"
+  ],
+  "reponse": 3,
+  "explication": "9 + 4 = 13 km vers l'est, le reste s'annule.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-241",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le village A est au nord du village B. Le village C est à l'est de B. Dans quelle direction se trouve C vu de A ?",
+  "choix": [
+   "au nord-est",
+   "au sud-ouest",
+   "au nord-ouest",
+   "au sud-est"
+  ],
+  "reponse": 3,
+  "explication": "C est plus bas que A et à sa droite sur la carte.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-242",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Sur une carte orientée au nord, vous marchez vers le nord-est puis faites demi-tour. Vers où allez-vous ?",
+  "choix": [
+   "le nord-ouest",
+   "le sud-ouest",
+   "le sud-est",
+   "le sud"
+  ],
+  "reponse": 1,
+  "explication": "L'opposé du nord-est est le sud-ouest.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-243",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Le 1er janvier 2027 est un vendredi. Quel jour sera le 25 décembre 2027 ?",
+  "choix": [
+   "mercredi",
+   "samedi",
+   "jeudi",
+   "vendredi"
+  ],
+  "reponse": 1,
+  "explication": "Le 25 décembre est 358 jours plus tard, soit 51 semaines et 1 jour.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-244",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le 1er janvier 2027 est un vendredi. Quel jour sera le 1er janvier 2028 ?",
+  "choix": [
+   "mercredi",
+   "samedi",
+   "jeudi",
+   "vendredi"
+  ],
+  "reponse": 1,
+  "explication": "2027 compte 365 jours, soit 52 semaines et 1 jour.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-245",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Dans un mois, le 3 tombe un mardi. Quel jour sera le 27 du même mois ?",
+  "choix": [
+   "vendredi",
+   "lundi",
+   "mardi",
+   "mercredi"
+  ],
+  "reponse": 0,
+  "explication": "24 jours plus tard, soit 3 semaines et 3 jours.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-246",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Aujourd'hui, nous sommes mercredi. Quel jour était-il il y a 30 jours ?",
+  "choix": [
+   "mardi",
+   "mercredi",
+   "lundi",
+   "jeudi"
+  ],
+  "reponse": 2,
+  "explication": "30 jours font 4 semaines et 2 jours.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-247",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Après-demain sera la veille de samedi. Quel jour sommes-nous ?",
+  "choix": [
+   "lundi",
+   "mardi",
+   "mercredi",
+   "jeudi"
+  ],
+  "reponse": 2,
+  "explication": "Après-demain est vendredi.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-248",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Combien de jours compte le mois de février 2028 ?",
+  "choix": [
+   "28",
+   "30",
+   "31",
+   "29"
+  ],
+  "reponse": 3,
+  "explication": "2028 est bissextile.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-249",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Combien de jours séparent le 12 mars 2027 du 2 mai 2027 ?",
+  "choix": [
+   "50",
+   "52",
+   "61",
+   "51"
+  ],
+  "reponse": 3,
+  "explication": "19 jours restants en mars, 30 en avril et 2 en mai.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-250",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Laquelle de ces années n'est pas bissextile ?",
+  "choix": [
+   "2000",
+   "2024",
+   "2400",
+   "2100"
+  ],
+  "reponse": 3,
+  "explication": "Une année séculaire n'est bissextile que si elle est divisible par 400.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-251",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "À quelle heure pile l'angle entre les deux aiguilles d'une montre est-il de 150° ?",
+  "choix": [
+   "7 h 00",
+   "4 h 00",
+   "6 h 00",
+   "9 h 00"
+  ],
+  "reponse": 0,
+  "explication": "De 12 à 7, le plus petit écart est de 5 intervalles de 30°.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-252",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel angle forment les aiguilles d'une montre à 2 h 20 ?",
+  "choix": [
+   "50°",
+   "60°",
+   "40°",
+   "70°"
+  ],
+  "reponse": 0,
+  "explication": "La petite aiguille est à 70° et la grande à 120°.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-253",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Combien de fois par période de 12 heures les deux aiguilles d'une montre se superposent-elles ?",
+  "choix": [
+   "12",
+   "13",
+   "11",
+   "10"
+  ],
+  "reponse": 2,
+  "explication": "La superposition a lieu environ toutes les 65 minutes.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-254",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Une montre avance de 3 minutes par heure. Réglée à 8 h, quelle heure affiche-t-elle quand il est 18 h ?",
+  "choix": [
+   "18 h 30",
+   "18 h 03",
+   "17 h 30",
+   "18 h 36"
+  ],
+  "reponse": 0,
+  "explication": "10 heures × 3 minutes = 30 minutes d'avance.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-255",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "On voit dans un miroir une horloge à aiguilles qui semble indiquer 3 h 00. Quelle est l'heure réelle ?",
+  "choix": [
+   "9 h 00",
+   "3 h 00",
+   "6 h 00",
+   "12 h 00"
+  ],
+  "reponse": 0,
+  "explication": "Le miroir inverse la gauche et la droite.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-256",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Une horloge sonne 4 coups en 6 secondes, à intervalles réguliers. Combien de temps lui faut-il pour sonner 10 coups ?",
+  "choix": [
+   "18 secondes",
+   "15 secondes",
+   "20 secondes",
+   "24 secondes"
+  ],
+  "reponse": 0,
+  "explication": "3 intervalles durent 6 s, donc 9 intervalles durent 18 s.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-257",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Si chaque lettre recule d'un rang dans l'alphabet, comment s'écrit NIGER ?",
+  "choix": [
+   "OJHFS",
+   "MHFDS",
+   "MHFDQ",
+   "LGECP"
+  ],
+  "reponse": 2,
+  "explication": "N devient M, I devient H, et ainsi de suite.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-258",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Dans un code, SAC s'écrit TZD : la 1re lettre avance d'un rang, la 2e recule d'un rang, la 3e avance d'un rang. Comment s'écrit BUS ?",
+  "choix": [
+   "CVT",
+   "ATR",
+   "CTT",
+   "CTR"
+  ],
+  "reponse": 2,
+  "explication": "B donne C, U donne T, S donne T.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-259",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Dans un code miroir, A devient Z, B devient Y, et ainsi de suite. Comment s'écrit BOL ?",
+  "choix": [
+   "YLO",
+   "YMO",
+   "ZLO",
+   "YLP"
+  ],
+  "reponse": 0,
+  "explication": "B donne Y, O donne L, L donne O.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-260",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Avec A = 1, B = 2, etc., quel mot correspond à la suite 13, 1, 12, 9 ?",
+  "choix": [
+   "MAIL",
+   "MALI",
+   "NAJI",
+   "LAMI"
+  ],
+  "reponse": 1,
+  "explication": "13 = M, 1 = A, 12 = L, 9 = I.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-261",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Si MARE s'écrit ERAM, comment s'écrit LUNE ?",
+  "choix": [
+   "NULE",
+   "ELUN",
+   "ENLU",
+   "ENUL"
+  ],
+  "reponse": 3,
+  "explication": "Le mot est écrit à l'envers.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-262",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Dans un code, PORTE s'écrit OPTRE : les lettres sont échangées deux par deux. Comment s'écrit TABLE ?",
+  "choix": [
+   "ATBLE",
+   "ELBAT",
+   "ATLEB",
+   "ATLBE"
+  ],
+  "reponse": 3,
+  "explication": "On permute les lettres 1 et 2, puis 3 et 4 ; la dernière reste.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-263",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Avec A = 1, B = 2, etc., lequel de ces mots a la plus grande somme de rangs de ses lettres ?",
+  "choix": [
+   "MIL",
+   "DON",
+   "SEL",
+   "BAC"
+  ],
+  "reponse": 2,
+  "explication": "SEL vaut 36, MIL 34, DON 33 et BAC 6.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-264",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Dans un code, le mot OR vaut 270, car on multiplie les rangs des lettres. Que vaut alors le mot BEC ?",
+  "choix": [
+   "10",
+   "25",
+   "30",
+   "60"
+  ],
+  "reponse": 2,
+  "explication": "B × E × C = 2 × 5 × 3.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-265",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Dans un code, DAME s'écrit 4-1-13-5. Comment s'écrit FEU ?",
+  "choix": [
+   "6-5-21",
+   "6-5-20",
+   "5-6-21",
+   "7-5-21"
+  ],
+  "reponse": 0,
+  "explication": "Chaque lettre est remplacée par son rang.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-266",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Dans un code, les voyelles avancent d'une lettre et les consonnes reculent d'une lettre. Comment s'écrit MOTO ?",
+  "choix": [
+   "NPUP",
+   "LPSP",
+   "LNSN",
+   "LPUP"
+  ],
+  "reponse": 1,
+  "explication": "M donne L, O donne P, T donne S.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-267",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Un message dit « 2-1-12 ». Avec A = 1, B = 2, etc., quel mot lit-on ?",
+  "choix": [
+   "BAK",
+   "BAL",
+   "CAL",
+   "BEL"
+  ],
+  "reponse": 1,
+  "explication": "2 = B, 1 = A, 12 = L.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-268",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Dans une langue codée, « ta ko » veut dire « eau froide » et « ko mi » veut dire « lait froid ». Quel mot code signifie « froid » ?",
+  "choix": [
+   "ta",
+   "ko",
+   "mi",
+   "taki"
+  ],
+  "reponse": 1,
+  "explication": "ko est le seul mot commun, comme l'adjectif.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-269",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Si ROUGE est codé 5 et VERT est codé 4, comment est codé ORANGE ?",
+  "choix": [
+   "6",
+   "5",
+   "7",
+   "4"
+  ],
+  "reponse": 0,
+  "explication": "Le code est le nombre de lettres.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-270",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Dans un code, chaque lettre avance d'autant de rangs que sa position dans le mot. Comment s'écrit AAA ?",
+  "choix": [
+   "ABC",
+   "BBB",
+   "CDE",
+   "BCD"
+  ],
+  "reponse": 3,
+  "explication": "La première avance de 1, la deuxième de 2, la troisième de 3.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-271",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Dans une course, Ada arrive avant Bob, Carl arrive avant Ada, et Dina arrive juste après Bob. Qui gagne ?",
+  "choix": [
+   "Ada",
+   "Bob",
+   "Dina",
+   "Carl"
+  ],
+  "reponse": 3,
+  "explication": "L'ordre est Carl, Ada, Bob, Dina.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-272",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Cinq boîtes sont empilées. R est sous S mais au-dessus de T. U est tout en haut. V est tout en bas. Quelle boîte est au milieu ?",
+  "choix": [
+   "R",
+   "S",
+   "T",
+   "U"
+  ],
+  "reponse": 0,
+  "explication": "De bas en haut : V, T, R, S, U.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-273",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Issa est plus âgé que Lina mais plus jeune que Marc. Noé est le plus âgé de tous. Qui est le deuxième plus âgé ?",
+  "choix": [
+   "Marc",
+   "Issa",
+   "Lina",
+   "Noé"
+  ],
+  "reponse": 0,
+  "explication": "L'ordre est Noé, Marc, Issa, Lina.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-274",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Dans une file de 20 personnes, Sali est la 8e à partir du début. Quel est son rang à partir de la fin ?",
+  "choix": [
+   "13e",
+   "12e",
+   "14e",
+   "11e"
+  ],
+  "reponse": 0,
+  "explication": "20 - 8 + 1 = 13.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-275",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Dans un classement de 30 élèves sans ex aequo, 12 élèves sont mieux classés que Yao. Combien sont moins bien classés que Yao ?",
+  "choix": [
+   "18",
+   "16",
+   "17",
+   "12"
+  ],
+  "reponse": 2,
+  "explication": "30 - 12 - 1 = 17.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-276",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Dans une rangée de 25 chaises, Ben occupe la 7e à partir de la gauche et Eva la 9e à partir de la droite. Combien de chaises les séparent ?",
+  "choix": [
+   "10",
+   "8",
+   "9",
+   "16"
+  ],
+  "reponse": 2,
+  "explication": "Eva est à la 17e place depuis la gauche : il reste les places 8 à 16.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-277",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quatre amis sont assis sur un banc. Paul est à gauche de Rita. Sami est à l'extrême droite. Tina est entre Paul et Rita. Qui est à l'extrême gauche ?",
+  "choix": [
+   "Rita",
+   "Paul",
+   "Tina",
+   "Sami"
+  ],
+  "reponse": 1,
+  "explication": "De gauche à droite : Paul, Tina, Rita, Sami.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-278",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Le sac A est plus lourd que le sac B. Le sac C est plus léger que B. Le sac D est plus lourd que A. Quel est le deuxième sac le plus lourd ?",
+  "choix": [
+   "B",
+   "C",
+   "D",
+   "A"
+  ],
+  "reponse": 3,
+  "explication": "Du plus lourd au plus léger : D, A, B, C.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-279",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Six coureurs terminent sans ex aequo. Vous finissez juste devant l'avant-dernier. Quelle est votre place ?",
+  "choix": [
+   "5e",
+   "4e",
+   "3e",
+   "2e"
+  ],
+  "reponse": 1,
+  "explication": "L'avant-dernier est 5e.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-280",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "L'inscription a lieu avant la réunion, la visite après la réunion, et le rapport est rendu entre la réunion et la visite. Quel événement est le dernier ?",
+  "choix": [
+   "la réunion",
+   "la visite",
+   "le rapport",
+   "l'inscription"
+  ],
+  "reponse": 1,
+  "explication": "L'ordre est inscription, réunion, rapport, visite.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-281",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Un stylo et un capuchon coûtent 110 FCFA. Le stylo coûte 100 FCFA de plus que le capuchon. Combien coûte le capuchon ?",
+  "choix": [
+   "10 FCFA",
+   "5 FCFA",
+   "15 FCFA",
+   "1 FCFA"
+  ],
+  "reponse": 1,
+  "explication": "c + (c + 100) = 110 donne c = 5.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-282",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Des nénuphars doublent de surface chaque jour et couvrent tout l'étang au bout de 48 jours. Au bout de combien de jours couvraient-ils la moitié ?",
+  "choix": [
+   "24",
+   "47",
+   "46",
+   "12"
+  ],
+  "reponse": 1,
+  "explication": "La surface double entre le jour 47 et le jour 48.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-283",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "5 machines fabriquent 5 pièces en 5 minutes. Combien de temps faut-il à 100 machines pour fabriquer 100 pièces ?",
+  "choix": [
+   "5 minutes",
+   "100 minutes",
+   "20 minutes",
+   "1 minute"
+  ],
+  "reponse": 0,
+  "explication": "Chaque machine fabrique une pièce en 5 minutes.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-284",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "On coupe une corde en faisant 7 coupes, sans la replier. Combien de morceaux obtient-on ?",
+  "choix": [
+   "7",
+   "6",
+   "14",
+   "8"
+  ],
+  "reponse": 3,
+  "explication": "Chaque coupe ajoute un morceau.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-285",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Un médecin prescrit 3 comprimés, à prendre un toutes les demi-heures. Combien de temps dure le traitement ?",
+  "choix": [
+   "1 h 30 min",
+   "30 minutes",
+   "3 heures",
+   "1 heure"
+  ],
+  "reponse": 3,
+  "explication": "Il n'y a que deux intervalles entre trois prises.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-286",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Avec une balance à deux plateaux, combien de pesées suffisent à coup sûr pour trouver une pièce plus lourde parmi 9 pièces d'apparence identique ?",
+  "choix": [
+   "3",
+   "2",
+   "4",
+   "1"
+  ],
+  "reponse": 1,
+  "explication": "On compare 3 contre 3, puis 1 contre 1.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-287",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Huit joueurs disputent un tournoi à élimination directe. Combien de matchs faut-il pour désigner le vainqueur ?",
+  "choix": [
+   "8",
+   "7",
+   "4",
+   "28"
+  ],
+  "reponse": 1,
+  "explication": "Chaque match élimine un joueur.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-288",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Il faut 4 minutes pour faire cuire un œuf à la coque. Combien faut-il pour en cuire 6 dans la même casserole ?",
+  "choix": [
+   "24 minutes",
+   "10 minutes",
+   "4 minutes",
+   "6 minutes"
+  ],
+  "reponse": 2,
+  "explication": "Les œufs cuisent en même temps.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-289",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "On a un récipient de 5 litres et un de 3 litres, une source d'eau et rien d'autre. Laquelle de ces quantités peut-on mesurer exactement ?",
+  "choix": [
+   "4,5 litres",
+   "4 litres",
+   "2,5 litres",
+   "9 litres"
+  ],
+  "reponse": 1,
+  "explication": "En transvasant, on peut obtenir tout entier de 0 à 8 litres.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-290",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Une feuille est pliée en deux trois fois de suite, puis dépliée. En combien de rectangles les plis la divisent-ils ?",
+  "choix": [
+   "6",
+   "4",
+   "9",
+   "8"
+  ],
+  "reponse": 3,
+  "explication": "Chaque pliage double le nombre de parties.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-291",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Combien de carrés, toutes tailles confondues, compte un quadrillage de 3 cases sur 3 ?",
+  "choix": [
+   "9",
+   "14",
+   "10",
+   "13"
+  ],
+  "reponse": 1,
+  "explication": "9 petits, 4 moyens et 1 grand.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-292",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Combien de triangles voit-on si, dans un triangle, on trace 3 segments partant d'un même sommet jusqu'au côté opposé ?",
+  "choix": [
+   "4",
+   "10",
+   "7",
+   "8"
+  ],
+  "reponse": 1,
+  "explication": "Il y a 5 segments issus du sommet, et chaque paire forme un triangle : C(5,2) = 10.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-293",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Un berger a 17 moutons. Tous sauf 9 s'enfuient. Combien lui en reste-t-il ?",
+  "choix": [
+   "9",
+   "8",
+   "17",
+   "26"
+  ],
+  "reponse": 0,
+  "explication": "« Tous sauf 9 » signifie qu'il en reste 9.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-294",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Un livre est numéroté de la page 1 à la page 120. Combien de chiffres a-t-on imprimés ?",
+  "choix": [
+   "240",
+   "360",
+   "252",
+   "249"
+  ],
+  "reponse": 2,
+  "explication": "9 + 90 × 2 + 21 × 3 = 252.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-295",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel mot est une anagramme de CHIEN ?",
+  "choix": [
+   "CHAINE",
+   "PEINE",
+   "NOCE",
+   "NICHE"
+  ],
+  "reponse": 3,
+  "explication": "Les deux mots utilisent exactement les mêmes lettres.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-296",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel mot est une anagramme de NAGE ?",
+  "choix": [
+   "ANGE",
+   "GARE",
+   "NEIGE",
+   "AIGLE"
+  ],
+  "reponse": 0,
+  "explication": "Les deux mots utilisent exactement les mêmes lettres.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-297",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel mot est une anagramme de MARIE ?",
+  "choix": [
+   "RAMER",
+   "MAIRIE",
+   "ARMÉE",
+   "AIMER"
+  ],
+  "reponse": 3,
+  "explication": "Les deux mots utilisent exactement les mêmes lettres.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-298",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel mot est une anagramme de ARBRE ?",
+  "choix": [
+   "ABRI",
+   "BEURRE",
+   "MARBRE",
+   "BARRE"
+  ],
+  "reponse": 3,
+  "explication": "Les deux mots utilisent exactement les mêmes lettres.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-299",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel mot est une anagramme de PRIERE ?",
+  "choix": [
+   "PIERRE",
+   "PRAIRIE",
+   "PRIME",
+   "PIRATE"
+  ],
+  "reponse": 0,
+  "explication": "Les deux mots utilisent exactement les mêmes lettres.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-300",
+  "matiere": "psy",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel mot est une anagramme de ROUTE ?",
+  "choix": [
+   "TOUR",
+   "ROUILLE",
+   "OUTRE",
+   "TROU"
+  ],
+  "reponse": 2,
+  "explication": "Les deux mots utilisent exactement les mêmes lettres.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-301",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Combien de fois le groupe « MA » apparaît-il dans MAMAMAAMMAMA ?",
+  "choix": [
+   "5",
+   "4",
+   "6",
+   "7"
+  ],
+  "reponse": 0,
+  "explication": "On compte chaque M immédiatement suivi d'un A.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-302",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Dans la série 8 3 8 8 1 8 3 3 8 5 8, combien de 8 sont immédiatement suivis d'un 3 ?",
+  "choix": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "reponse": 1,
+  "explication": "On repère les paires « 8 3 ».",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-303",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Combien de fois la lettre « t » apparaît-elle dans la phrase « le petit chat noir dort sur le tapis » ?",
+  "choix": [
+   "3",
+   "4",
+   "6",
+   "5"
+  ],
+  "reponse": 3,
+  "explication": "Il y a deux t dans petit, puis un dans chat, dort et tapis.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-304",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Combien de nombres de 1 à 50 contiennent au moins une fois le chiffre 3 ?",
+  "choix": [
+   "14",
+   "15",
+   "13",
+   "5"
+  ],
+  "reponse": 0,
+  "explication": "3, 13, 23, 30 à 39 et 43.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-305",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Combien y a-t-il de nombres pairs strictement compris entre 11 et 41 ?",
+  "choix": [
+   "14",
+   "16",
+   "30",
+   "15"
+  ],
+  "reponse": 3,
+  "explication": "De 12 à 40 par pas de 2.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-306",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Parmi ces codes, lequel est identique à BF7-92KQ ?",
+  "choix": [
+   "BF7-29KQ",
+   "BP7-92KQ",
+   "BF7-92QK",
+   "BF7-92KQ"
+  ],
+  "reponse": 3,
+  "explication": "Il faut comparer caractère par caractère.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-307",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Combien de voyelles compte le mot ADMINISTRATION ?",
+  "choix": [
+   "6",
+   "5",
+   "7",
+   "4"
+  ],
+  "reponse": 0,
+  "explication": "A, I, I, A, I, O.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-308",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quelle paire contient deux suites différentes ?",
+  "choix": [
+   "914426 et 914426",
+   "580317 et 580371",
+   "307758 et 307758",
+   "662901 et 662901"
+  ],
+  "reponse": 1,
+  "explication": "Les deux derniers chiffres sont inversés.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-309",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Rangés dans l'ordre alphabétique, lequel de ces noms vient en troisième : Traoré, Sawadogo, Sanou, Ouattara ?",
+  "choix": [
+   "Sawadogo",
+   "Sanou",
+   "Traoré",
+   "Ouattara"
+  ],
+  "reponse": 0,
+  "explication": "Ouattara, Sanou, Sawadogo, Traoré.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "psy-310",
+  "matiere": "psy",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Combien de fois la grande aiguille fait-elle un tour complet entre 7 h 15 et 12 h 15 ?",
+  "choix": [
+   "4",
+   "6",
+   "5",
+   "60"
+  ],
+  "reponse": 2,
+  "explication": "Un tour par heure pendant 5 heures.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ }
+]

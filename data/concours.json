@@ -1,0 +1,117 @@
+[
+ {
+  "id": "bepc",
+  "nom": "Concours directs niveau BEPC",
+  "niveaux": [
+   "BEPC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "sci"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true
+ },
+ {
+  "id": "bac",
+  "nom": "Concours directs niveau BAC",
+  "niveaux": [
+   "BAC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "sci"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true
+ },
+ {
+  "id": "enaref",
+  "nom": "ENAREF (régies financières)",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "fin",
+   "droit"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true
+ },
+ {
+  "id": "enam",
+  "nom": "ENAM (administration et magistrature)",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "droit",
+   "fin"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true
+ },
+ {
+  "id": "ens",
+  "nom": "Enseignement",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "ped"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true
+ },
+ {
+  "id": "sante",
+  "nom": "Santé",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "san",
+   "sci"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true
+ }
+]
