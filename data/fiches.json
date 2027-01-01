@@ -466,5 +466,72 @@
    "Liens de famille : partir de la fin de la phrase et dessiner un petit arbre.",
    "Intrus : chercher le point commun à trois éléments (nature, usage, propriété des nombres)."
   ]
+ },
+ {
+  "matiere": "cg",
+  "titre": "Burkina Faso : les 17 régions et leurs chefs-lieux",
+  "points": [
+   "Bankui : Dédougou ; Djôrô : Gaoua ; Goulmou : Fada N'Gourma.",
+   "Guiriko : Bobo-Dioulasso ; Kadiogo : Ouagadougou ; Kuilsé : Kaya.",
+   "Liptako : Dori ; Nakambé : Tenkodogo ; Nando : Koudougou.",
+   "Nazinon : Manga ; Oubri : Ziniaré ; Yaadga : Ouahigouya.",
+   "Tannounyan : Banfora.",
+   "Les quatre nouvelles régions de 2025 : Sirba (Bogandé), Soum (Djibo), Sourou (Tougan), Tapoa (Diapaga)."
+  ]
+ },
+ {
+  "matiere": "cg",
+  "titre": "Burkina Faso : patrimoine et culture",
+  "points": [
+   "UNESCO : ruines de Loropéni (2009), complexe W-Arly-Pendjari (2017, avec le Bénin et le Niger), métallurgie ancienne du fer (2019), Cour royale de Tiébélé (2024).",
+   "FESPACO : cinéma, à Ouagadougou depuis 1969 ; récompense suprême : l'Étalon d'or de Yennenga.",
+   "SIAO : artisanat, à Ouagadougou ; SNC : à Bobo-Dioulasso ; FESTIMA : masques, à Dédougou.",
+   "Faso Dan Fani : pagne tissé ; dolo : bière de sorgho.",
+   "Francis Kéré, architecte né à Gando : prix Pritzker 2022."
+  ]
+ },
+ {
+  "matiere": "cg",
+  "titre": "Afrique : empires, résistances et indépendances",
+  "points": [
+   "Empire du Mali : Soundiata Keïta (Kirina, vers 1235), Mansa Moussa (pèlerinage de 1324).",
+   "Empire songhaï : Sonni Ali Ber, Askia Mohammed ; défaite de Tondibi en 1591.",
+   "Résistances : Samory Touré, Béhanzin ; victoire éthiopienne d'Adoua en 1896.",
+   "Indépendances : Ghana 1957, Guinée 1958, 1960 « année de l'Afrique », Angola et Mozambique 1975.",
+   "OUA : 25 mai 1963 ; l'Union africaine compte 55 États membres."
+  ]
+ },
+ {
+  "matiere": "cg",
+  "titre": "Monde : grandes dates",
+  "points": [
+   "1453 : prise de Constantinople ; 1492 : Colomb en Amérique.",
+   "1776 : indépendance des États-Unis ; 1789 : Révolution française.",
+   "1914-1918 puis 1939-1945 : les deux guerres mondiales ; 1917 : révolution d'Octobre.",
+   "1945 : ONU ; 1947 : indépendance de l'Inde ; 1949 : OTAN et République populaire de Chine.",
+   "1969 : premier homme sur la Lune ; 1989 : chute du mur de Berlin ; 1991 : fin de l'URSS."
+  ]
+ },
+ {
+  "matiere": "cg",
+  "titre": "Littérature : auteurs et œuvres",
+  "points": [
+   "Burkina : Nazi Boni, « Crépuscule des temps anciens » ; Norbert Zongo, « Le Parachutage ».",
+   "Afrique : Camara Laye, « L'Enfant noir » ; Sembène, « Les Bouts de bois de Dieu » ; Achebe, « Le Monde s'effondre ».",
+   "Négritude : Césaire, Senghor, Damas.",
+   "France : Hugo, « Les Misérables » ; Zola, « Germinal » ; Stendhal, « Le Rouge et le Noir » ; Camus, « L'Étranger ».",
+   "Théâtre : Molière, « L'Avare » ; Corneille, « Le Cid » ; Racine, « Phèdre »."
+  ]
+ },
+ {
+  "matiere": "cg",
+  "titre": "Philosophie : repères",
+  "points": [
+   "Antiquité : Socrate (maïeutique), Platon (allégorie de la caverne), Aristote, Épicure, les stoïciens.",
+   "XVIIe siècle : Descartes (« Je pense, donc je suis »), Pascal, Spinoza, Hobbes.",
+   "Lumières : Rousseau, Montesquieu, Voltaire ; Kant et l'impératif catégorique.",
+   "XIXe et XXe siècles : Hegel, Marx, Nietzsche, Sartre, Beauvoir, Arendt.",
+   "Afrique : Cheikh Anta Diop, Fanon, Paulin Hountondji."
+  ]
  }
 ]

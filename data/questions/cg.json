@@ -1096,5 +1096,6434 @@
   "explication": "Freud, médecin autrichien, est le fondateur de la psychanalyse.",
   "source": "",
   "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-061",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel peuple a fondé les royaumes de Ouagadougou, du Yatenga et de Tenkodogo ?",
+  "choix": [
+   "Les Lobi",
+   "Les Mossé",
+   "Les Touareg",
+   "Les Bissa"
+  ],
+  "reponse": 1,
+  "explication": "Les royaumes moosé comptent parmi les plus anciennes formations politiques du pays.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-062",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel titre porte le souverain traditionnel des Mossé de Ouagadougou ?",
+  "choix": [
+   "L'Askia",
+   "L'Almamy",
+   "L'Asantehene",
+   "Le Moogho Naaba"
+  ],
+  "reponse": 3,
+  "explication": "Le Moogho Naaba réside à Ouagadougou.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-063",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Selon la tradition, quelle princesse est à l'origine de la dynastie moaga ?",
+  "choix": [
+   "Abla Pokou",
+   "Yennenga",
+   "Guimbi Ouattara",
+   "Sarraounia"
+  ],
+  "reponse": 1,
+  "explication": "Yennenga, venue du royaume de Gambaga, est la mère de Ouédraogo, ancêtre des dynasties moosé.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-064",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Comment se nomme le fils de la princesse Yennenga, considéré comme l'ancêtre des dynasties mossé ?",
+  "choix": [
+   "Oubri",
+   "Zoungrana",
+   "Ouédraogo",
+   "Rawa"
+  ],
+  "reponse": 2,
+  "explication": "Ouédraogo signifie étalon, en souvenir de la monture qui conduisit sa mère.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-065",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Dans quel actuel pays se situe Gambaga, berceau d'où partit la princesse Yennenga ?",
+  "choix": [
+   "Le Togo",
+   "Le Niger",
+   "Le Ghana",
+   "Le Mali"
+  ],
+  "reponse": 2,
+  "explication": "Gambaga se trouve dans le nord de l'actuel Ghana.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-066",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel royaume de l'Est du Burkina a pour souverain le Nunbado ?",
+  "choix": [
+   "Le Gulmu",
+   "Le Yatenga",
+   "Le Kénédougou",
+   "Le Liptako"
+  ],
+  "reponse": 0,
+  "explication": "Le Gulmu est le royaume gourmantché dont le centre est Fada N'Gourma.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-067",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel émirat peul fut fondé dans la région de Dori au début du XIXe siècle ?",
+  "choix": [
+   "Le Fouta-Toro",
+   "L'Adamaoua",
+   "Le Macina",
+   "Le Liptako"
+  ],
+  "reponse": 3,
+  "explication": "L'émirat du Liptako est né dans le mouvement des jihads peuls.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-068",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel résistant du Kénédougou est lié à la défense de Sikasso face à l'armée française en 1898 ?",
+  "choix": [
+   "Béhanzin",
+   "Lat Dior",
+   "Rabah",
+   "Babemba Traoré"
+  ],
+  "reponse": 3,
+  "explication": "Babemba Traoré se donna la mort lors de la prise de Sikasso, dans le Kénédougou voisin de l'actuel Burkina.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-069",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "En quelle année les troupes françaises ont-elles occupé Ouagadougou ?",
+  "choix": [
+   "1896",
+   "1885",
+   "1919",
+   "1905"
+  ],
+  "reponse": 0,
+  "explication": "La colonne Voulet et Chanoine entra à Ouagadougou en septembre 1896.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-070",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel officier français conduisait la colonne qui prit Ouagadougou en 1896 ?",
+  "choix": [
+   "Faidherbe",
+   "Archinard",
+   "Gallieni",
+   "Voulet"
+  ],
+  "reponse": 3,
+  "explication": "Le lieutenant Voulet commandait la colonne.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-071",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel Moogho Naaba régnait au moment de l'arrivée de la colonne Voulet en 1896 ?",
+  "choix": [
+   "Naaba Saaga II",
+   "Naaba Baongo",
+   "Naaba Koom II",
+   "Naaba Wobgo"
+  ],
+  "reponse": 3,
+  "explication": "Naaba Wobgo, dit Boukary Koutou, dut quitter sa capitale.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-072",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La grande révolte anticoloniale de 1915-1916 en pays bwa et marka est connue sous le nom de guerre :",
+  "choix": [
+   "des Maji-Maji",
+   "du Bani-Volta",
+   "de la Houe",
+   "du Rif"
+  ],
+  "reponse": 1,
+  "explication": "La guerre du Bani-Volta fut l'une des plus importantes révoltes contre le recrutement militaire.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-073",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Qui fut le premier lieutenant-gouverneur de la colonie de Haute-Volta ?",
+  "choix": [
+   "Félix Éboué",
+   "Louis Faidherbe",
+   "William Ponty",
+   "Édouard Hesling"
+  ],
+  "reponse": 3,
+  "explication": "Hesling dirigea la colonie à partir de 1919.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-074",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Entre 1932 et 1947, le territoire de la Haute-Volta fut partagé entre :",
+  "choix": [
+   "Le Tchad, le Niger et le Cameroun",
+   "Le Ghana, le Togo et le Bénin",
+   "La Côte d'Ivoire, le Soudan français et le Niger",
+   "Le Sénégal, la Guinée et la Mauritanie"
+  ],
+  "reponse": 2,
+  "explication": "La suppression de 1932 répartit le territoire entre trois colonies voisines.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-075",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel leader voltaïque a présidé le Conseil de gouvernement avant sa mort en 1958 ?",
+  "choix": [
+   "Daniel Ouezzin Coulibaly",
+   "Gérard Kango Ouédraogo",
+   "Joseph Conombo",
+   "Nazi Boni"
+  ],
+  "reponse": 0,
+  "explication": "Ouezzin Coulibaly, figure du RDA, mourut en septembre 1958.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-076",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "À quel mouvement politique interafricain, fondé à Bamako en 1946, appartenait Ouezzin Coulibaly ?",
+  "choix": [
+   "Le PAIGC",
+   "Le RDA",
+   "L'ANC",
+   "L'UPC"
+  ],
+  "reponse": 1,
+  "explication": "Le Rassemblement démocratique africain fut créé au congrès de Bamako.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-077",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quelle ville est devenue capitale de la Haute-Volta et l'est restée au Burkina Faso ?",
+  "choix": [
+   "Ouagadougou",
+   "Koudougou",
+   "Banfora",
+   "Bobo-Dioulasso"
+  ],
+  "reponse": 0,
+  "explication": "Ouagadougou est le siège des institutions.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-078",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel parti dominait la vie politique voltaïque sous Maurice Yaméogo ?",
+  "choix": [
+   "L'ODP-MT",
+   "Le CDP",
+   "Le MPP",
+   "L'UDV-RDA"
+  ],
+  "reponse": 3,
+  "explication": "L'Union démocratique voltaïque, section du RDA, fut le parti unique de fait.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-079",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Qui a dirigé le pays à la suite du coup d'État de novembre 1980 ?",
+  "choix": [
+   "Sangoulé Lamizana",
+   "Gabriel Somé Yorian",
+   "Saye Zerbo",
+   "Jean-Baptiste Ouédraogo"
+  ],
+  "reponse": 2,
+  "explication": "Le colonel Saye Zerbo renversa Lamizana et mit en place le CMRPN.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-080",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel médecin militaire a présidé le pays de novembre 1982 à août 1983 ?",
+  "choix": [
+   "Michel Kafando",
+   "Saye Zerbo",
+   "Arba Diallo",
+   "Jean-Baptiste Ouédraogo"
+  ],
+  "reponse": 3,
+  "explication": "Le commandant Jean-Baptiste Ouédraogo dirigea le Conseil de salut du peuple.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-081",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Que signifie le sigle CNR, organe dirigeant la Révolution de 1983 à 1987 ?",
+  "choix": [
+   "Comité nouveau de la République",
+   "Conseil national de la Révolution",
+   "Comité national de réconciliation",
+   "Conseil national de redressement"
+  ],
+  "reponse": 1,
+  "explication": "Le CNR était présidé par le capitaine Thomas Sankara.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-082",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quelles structures populaires de base furent créées en 1983 sous la Révolution ?",
+  "choix": [
+   "Les SOFA",
+   "Les CDR",
+   "Les CVD",
+   "Les VDP"
+  ],
+  "reponse": 1,
+  "explication": "Les Comités de défense de la Révolution encadraient la population.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-083",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel était le surnom donné au chemin de fer construit par la mobilisation populaire vers Kaya sous la Révolution ?",
+  "choix": [
+   "La longue marche",
+   "La marche verte",
+   "La bataille du rail",
+   "Le grand bond"
+  ],
+  "reponse": 2,
+  "explication": "La bataille du rail visait à prolonger la voie vers le nord.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-084",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "En décembre 1985, quel pays a été opposé au Burkina Faso dans la guerre dite de la bande d'Agacher ?",
+  "choix": [
+   "Le Mali",
+   "Le Niger",
+   "Le Ghana",
+   "La Côte d'Ivoire"
+  ],
+  "reponse": 0,
+  "explication": "Le différend frontalier fut ensuite tranché par la Cour internationale de justice.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-085",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "En quelle année la Cour internationale de justice a-t-elle tranché le différend frontalier entre le Burkina Faso et le Mali ?",
+  "choix": [
+   "2005",
+   "1986",
+   "1995",
+   "1975"
+  ],
+  "reponse": 1,
+  "explication": "L'arrêt fut rendu en décembre 1986.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-086",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "En quelle année a été adoptée la Constitution qui a ouvert la IVe République ?",
+  "choix": [
+   "1960",
+   "1991",
+   "1977",
+   "2000"
+  ],
+  "reponse": 1,
+  "explication": "La Constitution a été adoptée par référendum en juin 1991.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-087",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le journaliste Norbert Zongo, assassiné en 1998, dirigeait quel journal ?",
+  "choix": [
+   "Sidwaya",
+   "L'Observateur Paalga",
+   "L'Indépendant",
+   "Le Pays"
+  ],
+  "reponse": 2,
+  "explication": "Norbert Zongo dirigeait l'hebdomadaire L'Indépendant.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-088",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Qui a dirigé la Transition politique en tant que président civil de 2014 à 2015 ?",
+  "choix": [
+   "Yacouba Isaac Zida",
+   "Roch Marc Christian Kaboré",
+   "Michel Kafando",
+   "Cheriff Sy"
+  ],
+  "reponse": 2,
+  "explication": "Michel Kafando fut désigné président de la Transition en novembre 2014.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-089",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel général a dirigé la tentative de coup d'État de septembre 2015 ?",
+  "choix": [
+   "Kouamé Lougué",
+   "Gilbert Diendéré",
+   "Honoré Traoré",
+   "Pingrenoma Zagré"
+  ],
+  "reponse": 1,
+  "explication": "Le putsch échoua face à la résistance populaire et à l'armée.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-090",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Qui a été élu président du Faso en novembre 2015 ?",
+  "choix": [
+   "Zéphirin Diabré",
+   "Blaise Compaoré",
+   "Roch Marc Christian Kaboré",
+   "Michel Kafando"
+  ],
+  "reponse": 2,
+  "explication": "Il fut réélu en 2020.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-091",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "En janvier 2022, quel officier a renversé le président Roch Marc Christian Kaboré ?",
+  "choix": [
+   "Gilbert Diendéré",
+   "Ibrahim Traoré",
+   "Yacouba Isaac Zida",
+   "Paul-Henri Sandaogo Damiba"
+  ],
+  "reponse": 3,
+  "explication": "Le lieutenant-colonel Damiba dirigea le MPSR jusqu'en septembre 2022.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-092",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "En septembre 2022, qui a pris la tête de l'État burkinabè ?",
+  "choix": [
+   "Michel Kafando",
+   "Le capitaine Ibrahim Traoré",
+   "Le général Diendéré",
+   "Le lieutenant-colonel Damiba"
+  ],
+  "reponse": 1,
+  "explication": "Le capitaine Ibrahim Traoré a pris le pouvoir le 30 septembre 2022.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-093",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Que commémore la fête nationale du 11 décembre au Burkina Faso ?",
+  "choix": [
+   "L'indépendance de 1960",
+   "La proclamation de la République en 1958",
+   "Le changement de nom de 1984",
+   "L'insurrection de 2014"
+  ],
+  "reponse": 1,
+  "explication": "Le 11 décembre rappelle la naissance de la République de Haute-Volta.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-094",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Que signifie l'expression « Burkina Faso » ?",
+  "choix": [
+   "Le pays des royaumes unis",
+   "La terre des trois fleuves",
+   "La patrie des hommes intègres",
+   "La maison de la paix"
+  ],
+  "reponse": 2,
+  "explication": "Burkina vient du mooré et Faso du dioula.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-095",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "De quelle langue vient le mot « Faso » ?",
+  "choix": [
+   "Le mooré",
+   "Le fulfuldé",
+   "Le gulmancema",
+   "Le dioula"
+  ],
+  "reponse": 3,
+  "explication": "Faso, la patrie, vient du dioula, et Burkina du mooré.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-096",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "De quelle langue vient le suffixe « bè » du mot « Burkinabè » ?",
+  "choix": [
+   "Le mooré",
+   "Le dagara",
+   "Le fulfuldé",
+   "Le dioula"
+  ],
+  "reponse": 2,
+  "explication": "Le nom du peuple associe des apports du mooré et du fulfuldé.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-097",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel historien burkinabè a dirigé le volume « Méthodologie et préhistoire africaine » de l'Histoire générale de l'Afrique de l'UNESCO ?",
+  "choix": [
+   "Cheikh Anta Diop",
+   "Amadou Mahtar M'Bow",
+   "Théophile Obenga",
+   "Joseph Ki-Zerbo"
+  ],
+  "reponse": 3,
+  "explication": "Joseph Ki-Zerbo est aussi l'auteur d'une Histoire de l'Afrique noire.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-098",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel dirigeant voltaïque est resté chef de l'État le plus longtemps avant 1983 ?",
+  "choix": [
+   "Maurice Yaméogo",
+   "Jean-Baptiste Ouédraogo",
+   "Sangoulé Lamizana",
+   "Saye Zerbo"
+  ],
+  "reponse": 2,
+  "explication": "Lamizana gouverna de 1966 à 1980.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-099",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel est le chef-lieu de la région du Bankui ?",
+  "choix": [
+   "Gaoua",
+   "Dédougou",
+   "Koudougou",
+   "Tougan"
+  ],
+  "reponse": 1,
+  "explication": "Le Bankui a pour chef-lieu Dédougou.",
+  "source": "https://www.sidwaya.info/administration-du-territoire-le-burkina-faso-reorganise-en-47-provinces-et-17-regions/",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-100",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel est le chef-lieu de la région du Djôrô ?",
+  "choix": [
+   "Gaoua",
+   "Diapaga",
+   "Manga",
+   "Banfora"
+  ],
+  "reponse": 0,
+  "explication": "Le Djôrô a pour chef-lieu Gaoua.",
+  "source": "https://www.sidwaya.info/administration-du-territoire-le-burkina-faso-reorganise-en-47-provinces-et-17-regions/",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-101",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel est le chef-lieu de la région du Goulmou ?",
+  "choix": [
+   "Bogandé",
+   "Diapaga",
+   "Fada N'Gourma",
+   "Tenkodogo"
+  ],
+  "reponse": 2,
+  "explication": "Le Goulmou a pour chef-lieu Fada N'Gourma.",
+  "source": "https://www.sidwaya.info/administration-du-territoire-le-burkina-faso-reorganise-en-47-provinces-et-17-regions/",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-102",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel est le chef-lieu de la région du Liptako ?",
+  "choix": [
+   "Dori",
+   "Kaya",
+   "Djibo",
+   "Ouahigouya"
+  ],
+  "reponse": 0,
+  "explication": "Le Liptako a pour chef-lieu Dori.",
+  "source": "https://www.sidwaya.info/administration-du-territoire-le-burkina-faso-reorganise-en-47-provinces-et-17-regions/",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-103",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel est le chef-lieu de la région du Nakambé ?",
+  "choix": [
+   "Manga",
+   "Kaya",
+   "Tenkodogo",
+   "Ziniaré"
+  ],
+  "reponse": 2,
+  "explication": "Le Nakambé a pour chef-lieu Tenkodogo.",
+  "source": "https://www.sidwaya.info/administration-du-territoire-le-burkina-faso-reorganise-en-47-provinces-et-17-regions/",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-104",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel est le chef-lieu de la région du Nando ?",
+  "choix": [
+   "Dédougou",
+   "Yako",
+   "Ziniaré",
+   "Koudougou"
+  ],
+  "reponse": 3,
+  "explication": "Le Nando a pour chef-lieu Koudougou.",
+  "source": "https://www.sidwaya.info/administration-du-territoire-le-burkina-faso-reorganise-en-47-provinces-et-17-regions/",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-105",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel est le chef-lieu de la région du Nazinon ?",
+  "choix": [
+   "Manga",
+   "Pô",
+   "Ziniaré",
+   "Tenkodogo"
+  ],
+  "reponse": 0,
+  "explication": "Le Nazinon a pour chef-lieu Manga.",
+  "source": "https://www.sidwaya.info/administration-du-territoire-le-burkina-faso-reorganise-en-47-provinces-et-17-regions/",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-106",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel est le chef-lieu de la région d'Oubri ?",
+  "choix": [
+   "Manga",
+   "Zorgho",
+   "Ziniaré",
+   "Koupéla"
+  ],
+  "reponse": 2,
+  "explication": "La région d'Oubri a pour chef-lieu Ziniaré.",
+  "source": "https://www.sidwaya.info/administration-du-territoire-le-burkina-faso-reorganise-en-47-provinces-et-17-regions/",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-107",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel est le chef-lieu de la région du Yaadga ?",
+  "choix": [
+   "Ouahigouya",
+   "Tougan",
+   "Djibo",
+   "Kongoussi"
+  ],
+  "reponse": 0,
+  "explication": "Le Yaadga a pour chef-lieu Ouahigouya.",
+  "source": "https://www.sidwaya.info/administration-du-territoire-le-burkina-faso-reorganise-en-47-provinces-et-17-regions/",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-108",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel est le chef-lieu de la région des Tannounyan ?",
+  "choix": [
+   "Gaoua",
+   "Orodara",
+   "Sindou",
+   "Banfora"
+  ],
+  "reponse": 3,
+  "explication": "Les Tannounyan ont pour chef-lieu Banfora.",
+  "source": "https://www.sidwaya.info/administration-du-territoire-le-burkina-faso-reorganise-en-47-provinces-et-17-regions/",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-109",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Djibo est le chef-lieu de quelle région ?",
+  "choix": [
+   "Le Yaadga",
+   "Le Soum",
+   "Le Liptako",
+   "Le Sourou"
+  ],
+  "reponse": 1,
+  "explication": "La région du Soum a été créée en 2025.",
+  "source": "https://www.sidwaya.info/administration-du-territoire-le-burkina-faso-reorganise-en-47-provinces-et-17-regions/",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-110",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Tougan est le chef-lieu de quelle région ?",
+  "choix": [
+   "Le Sourou",
+   "Le Soum",
+   "Le Bankui",
+   "Le Nando"
+  ],
+  "reponse": 0,
+  "explication": "La région du Sourou a été créée en 2025.",
+  "source": "https://www.sidwaya.info/administration-du-territoire-le-burkina-faso-reorganise-en-47-provinces-et-17-regions/",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-111",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Diapaga est le chef-lieu de quelle région ?",
+  "choix": [
+   "Le Nakambé",
+   "La Tapoa",
+   "La Sirba",
+   "Le Goulmou"
+  ],
+  "reponse": 1,
+  "explication": "La région de la Tapoa a été créée en 2025.",
+  "source": "https://www.sidwaya.info/administration-du-territoire-le-burkina-faso-reorganise-en-47-provinces-et-17-regions/",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-112",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel est le chef-lieu de la région de la Sirba ?",
+  "choix": [
+   "Gayéri",
+   "Diapaga",
+   "Bogandé",
+   "Boulsa"
+  ],
+  "reponse": 2,
+  "explication": "La Sirba a pour chef-lieu Bogandé.",
+  "source": "https://www.sidwaya.info/administration-du-territoire-le-burkina-faso-reorganise-en-47-provinces-et-17-regions/",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-113",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La région du Kadiogo a pour chef-lieu :",
+  "choix": [
+   "Kombissiri",
+   "Ouagadougou",
+   "Koudougou",
+   "Ziniaré"
+  ],
+  "reponse": 1,
+  "explication": "Le Kadiogo, ancienne région du Centre, a pour chef-lieu Ouagadougou.",
+  "source": "https://www.sidwaya.info/administration-du-territoire-le-burkina-faso-reorganise-en-47-provinces-et-17-regions/",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-114",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quelle est la deuxième ville du Burkina Faso par sa population ?",
+  "choix": [
+   "Banfora",
+   "Bobo-Dioulasso",
+   "Koudougou",
+   "Ouahigouya"
+  ],
+  "reponse": 1,
+  "explication": "Bobo-Dioulasso est la capitale économique de l'Ouest.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-115",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel est le climat dominant au Burkina Faso ?",
+  "choix": [
+   "Tropical à deux saisons",
+   "Désertique sur tout le territoire",
+   "Équatorial",
+   "Méditerranéen"
+  ],
+  "reponse": 0,
+  "explication": "Une saison sèche alterne avec une saison des pluies.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-116",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Comment appelle-t-on le vent sec et poussiéreux qui souffle en saison sèche au Burkina Faso ?",
+  "choix": [
+   "Le mistral",
+   "L'harmattan",
+   "Le sirocco",
+   "La mousson"
+  ],
+  "reponse": 1,
+  "explication": "L'harmattan vient du Sahara.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-117",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quelle partie du Burkina Faso reçoit le plus de pluie ?",
+  "choix": [
+   "Le centre-nord",
+   "Le nord",
+   "Le nord-est",
+   "Le sud-ouest"
+  ],
+  "reponse": 3,
+  "explication": "La zone sud-soudanienne de l'ouest est la plus arrosée.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-118",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Dans quelle zone climatique se situe l'extrême nord du Burkina Faso ?",
+  "choix": [
+   "La zone méditerranéenne",
+   "La zone guinéenne",
+   "La zone sahélienne",
+   "La zone équatoriale"
+  ],
+  "reponse": 2,
+  "explication": "Le nord est sahélien, avec de faibles pluies.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-119",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quelle est la principale culture de rente traditionnelle de l'Ouest burkinabè ?",
+  "choix": [
+   "Le coton",
+   "Le café",
+   "Le thé",
+   "Le cacao"
+  ],
+  "reponse": 0,
+  "explication": "Le coton fait vivre de nombreux producteurs.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-120",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel métal est devenu le premier produit d'exportation du Burkina Faso au début du XXIe siècle ?",
+  "choix": [
+   "Le cuivre",
+   "L'aluminium",
+   "L'or",
+   "Le fer"
+  ],
+  "reponse": 2,
+  "explication": "L'or a dépassé le coton à la fin des années 2000.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-121",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel minerai est associé au gisement de Tambao, dans le nord du pays ?",
+  "choix": [
+   "L'uranium",
+   "La bauxite",
+   "Le phosphate",
+   "Le manganèse"
+  ],
+  "reponse": 3,
+  "explication": "Tambao est l'un des gisements de manganèse connus de la région.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-122",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel minerai était exploité à la mine de Perkoa ?",
+  "choix": [
+   "Le nickel",
+   "Le cuivre",
+   "Le cobalt",
+   "Le zinc"
+  ],
+  "reponse": 3,
+  "explication": "La mine de Perkoa, dans le Sanguié, produisait du zinc.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-123",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel grand barrage hydroélectrique est situé sur le Nakambé ?",
+  "choix": [
+   "Kompienga",
+   "Ziga",
+   "Samendéni",
+   "Bagré"
+  ],
+  "reponse": 3,
+  "explication": "Bagré sert à l'électricité et à l'irrigation.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-124",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Le barrage de Ziga sert principalement à l'alimentation en eau potable de :",
+  "choix": [
+   "Bobo-Dioulasso",
+   "Ouagadougou",
+   "Ouahigouya",
+   "Dori"
+  ],
+  "reponse": 1,
+  "explication": "Ziga approvisionne la capitale.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-125",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le barrage de Samendéni est construit sur quel cours d'eau ?",
+  "choix": [
+   "Le Mouhoun",
+   "Le Nakambé",
+   "La Sirba",
+   "La Comoé"
+  ],
+  "reponse": 0,
+  "explication": "Samendéni se trouve sur le Mouhoun supérieur, près de Bobo-Dioulasso.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-126",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Dans quelle vallée se trouve le grand périmètre sucrier de la SN SOSUCO, près de Banfora ?",
+  "choix": [
+   "La Comoé",
+   "La Bougouriba",
+   "Le Sourou",
+   "La Sissili"
+  ],
+  "reponse": 0,
+  "explication": "La canne à sucre est irriguée dans les Cascades.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-127",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Les cascades de Karfiguéla se trouvent près de quelle ville ?",
+  "choix": [
+   "Banfora",
+   "Gaoua",
+   "Orodara",
+   "Diébougou"
+  ],
+  "reponse": 0,
+  "explication": "Elles sont un site touristique majeur de l'Ouest.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-128",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Les pics de Sindou sont situés dans quelle partie du pays ?",
+  "choix": [
+   "Le nord",
+   "L'est",
+   "Le centre",
+   "L'ouest"
+  ],
+  "reponse": 3,
+  "explication": "Ces formations de grès se trouvent dans la Léraba.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-129",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quelle localité située près de Koudougou est réputée pour sa mare aux crocodiles sacrés ?",
+  "choix": [
+   "Boulsa",
+   "Sabou",
+   "Titao",
+   "Seytenga"
+  ],
+  "reponse": 1,
+  "explication": "La mare de Sabou est réputée pour ses crocodiles.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-130",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La mare aux hippopotames, réserve de biosphère de l'UNESCO, se trouve près de :",
+  "choix": [
+   "Bobo-Dioulasso",
+   "Dori",
+   "Fada N'Gourma",
+   "Ouahigouya"
+  ],
+  "reponse": 0,
+  "explication": "La mare aux hippopotames de Bala est située au nord de Bobo-Dioulasso.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-131",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La mare d'Oursi est située dans quelle partie du pays ?",
+  "choix": [
+   "L'est forestier",
+   "Le centre-sud",
+   "Le sud-ouest",
+   "Le Sahel au nord"
+  ],
+  "reponse": 3,
+  "explication": "La mare d'Oursi est une zone humide sahélienne de l'Oudalan.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-132",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Le parc du W doit son nom :",
+  "choix": [
+   "À la forme des méandres du fleuve Niger",
+   "À l'initiale d'un explorateur",
+   "À une montagne en forme de double V",
+   "À un mot gourmantché signifiant eau"
+  ],
+  "reponse": 0,
+  "explication": "Le fleuve y dessine la lettre W.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-133",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quels pays partagent avec le Burkina Faso le complexe W-Arly-Pendjari inscrit à l'UNESCO ?",
+  "choix": [
+   "Le Niger et le Bénin",
+   "La Côte d'Ivoire et le Mali",
+   "Le Togo et le Ghana",
+   "Le Mali et le Niger"
+  ],
+  "reponse": 0,
+  "explication": "L'extension de 2017 en fait un bien transfrontalier.",
+  "source": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Burkina_Faso",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-134",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "En quelle année la Cour royale de Tiébélé a-t-elle été inscrite au patrimoine mondial ?",
+  "choix": [
+   "2017",
+   "2024",
+   "2009",
+   "2019"
+  ],
+  "reponse": 1,
+  "explication": "Elle est le quatrième site burkinabè inscrit.",
+  "source": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Burkina_Faso",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-135",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Les sites burkinabè inscrits à l'UNESCO en 2019 témoignent :",
+  "choix": [
+   "De la métallurgie ancienne du fer",
+   "De l'architecture coloniale",
+   "Du commerce transatlantique",
+   "De l'art rupestre saharien"
+  ],
+  "reponse": 0,
+  "explication": "Ces sites montrent des fourneaux et des mines anciens.",
+  "source": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Burkina_Faso",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-136",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La Cour royale de Tiébélé est célèbre pour l'architecture décorée du peuple :",
+  "choix": [
+   "Peul",
+   "Lobi",
+   "Samo",
+   "Kasséna"
+  ],
+  "reponse": 3,
+  "explication": "Les femmes kasséna peignent les façades.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-137",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Les habitations fortifiées appelées « soukala » sont caractéristiques du peuple :",
+  "choix": [
+   "Mossé",
+   "Lobi",
+   "Touareg",
+   "Peul"
+  ],
+  "reponse": 1,
+  "explication": "L'habitat lobi du Sud-Ouest est connu pour ses murs massifs.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-138",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Le balafon est un instrument :",
+  "choix": [
+   "À cordes pincées",
+   "À percussion fait de lames de bois",
+   "À anche en métal",
+   "À vent en corne"
+  ],
+  "reponse": 1,
+  "explication": "Il est très joué dans l'ouest du Burkina.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-139",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "La monnaie en usage au Burkina Faso est :",
+  "choix": [
+   "Le franc guinéen",
+   "Le franc CFA",
+   "Le cedi",
+   "Le naira"
+  ],
+  "reponse": 1,
+  "explication": "Le franc CFA de l'UEMOA est émis par la BCEAO.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-140",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quelles sont les couleurs du drapeau du Burkina Faso ?",
+  "choix": [
+   "Rouge et vert avec une étoile jaune",
+   "Bleu, blanc et rouge",
+   "Orange, blanc et vert",
+   "Vert, jaune et rouge en bandes verticales"
+  ],
+  "reponse": 0,
+  "explication": "Le drapeau adopté en 1984 a deux bandes horizontales et une étoile à cinq branches.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-141",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quelle voie ferrée relie Ouagadougou à un port maritime ?",
+  "choix": [
+   "La ligne vers Téma",
+   "La ligne vers Abidjan",
+   "La ligne vers Cotonou",
+   "La ligne vers Lomé"
+  ],
+  "reponse": 1,
+  "explication": "Le chemin de fer Abidjan-Niger dessert Bobo-Dioulasso et Ouagadougou.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-142",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel sigle désigne la société qui exploite le chemin de fer entre la Côte d'Ivoire et le Burkina Faso ?",
+  "choix": [
+   "SITARAIL",
+   "SOTRACO",
+   "SONABHY",
+   "SONABEL"
+  ],
+  "reponse": 0,
+  "explication": "SITARAIL exploite la ligne depuis 1995.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-143",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quelle société nationale est chargée de l'électricité au Burkina Faso ?",
+  "choix": [
+   "L'ONATEL",
+   "L'ONEA",
+   "La SONABHY",
+   "La SONABEL"
+  ],
+  "reponse": 3,
+  "explication": "La SONABEL produit et distribue l'électricité.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-144",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel organisme public gère l'eau potable et l'assainissement en milieu urbain ?",
+  "choix": [
+   "Le CNRST",
+   "La SONAGESS",
+   "L'ONEA",
+   "La SONABHY"
+  ],
+  "reponse": 2,
+  "explication": "L'ONEA est l'Office national de l'eau et de l'assainissement.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-145",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle société publique est chargée de l'importation des hydrocarbures au Burkina Faso ?",
+  "choix": [
+   "La SONABHY",
+   "La SONAPOST",
+   "La SONABEL",
+   "La SOFITEX"
+  ],
+  "reponse": 0,
+  "explication": "La SONABHY stocke et distribue les produits pétroliers.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-146",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel est le plus long fleuve d'Afrique ?",
+  "choix": [
+   "Le Nil",
+   "Le Congo",
+   "Le Zambèze",
+   "Le Niger"
+  ],
+  "reponse": 0,
+  "explication": "Le Nil traverse notamment le Soudan et l'Égypte avant de se jeter dans la Méditerranée.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-147",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel fleuve africain a le débit le plus important ?",
+  "choix": [
+   "Le Sénégal",
+   "Le Nil",
+   "Le Congo",
+   "Le Niger"
+  ],
+  "reponse": 2,
+  "explication": "Le Congo est le deuxième fleuve du monde par son débit.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-148",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Dans quel pays le fleuve Niger prend-il sa source ?",
+  "choix": [
+   "La Guinée",
+   "Le Mali",
+   "Le Nigeria",
+   "Le Niger"
+  ],
+  "reponse": 0,
+  "explication": "Le Niger naît dans le massif guinéen.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-149",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Dans quel océan se jette le fleuve Niger, par un vaste delta ?",
+  "choix": [
+   "L'océan Indien",
+   "L'océan Atlantique",
+   "L'océan Arctique",
+   "L'océan Pacifique"
+  ],
+  "reponse": 1,
+  "explication": "Son delta est au Nigeria, dans le golfe de Guinée.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-150",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel est le plus grand désert chaud d'Afrique ?",
+  "choix": [
+   "Le Sahara",
+   "Le désert de Nubie",
+   "Le Namib",
+   "Le Kalahari"
+  ],
+  "reponse": 0,
+  "explication": "Le Sahara couvre une grande partie du nord du continent.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-151",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel détroit sépare l'Afrique de l'Europe ?",
+  "choix": [
+   "Le détroit du Bosphore",
+   "Le détroit de Bab-el-Mandeb",
+   "Le détroit de Gibraltar",
+   "Le détroit d'Ormuz"
+  ],
+  "reponse": 2,
+  "explication": "Il relie la Méditerranée à l'Atlantique.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-152",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel détroit sépare Djibouti de la péninsule Arabique ?",
+  "choix": [
+   "Ormuz",
+   "Gibraltar",
+   "Bab-el-Mandeb",
+   "Malacca"
+  ],
+  "reponse": 2,
+  "explication": "Il relie la mer Rouge au golfe d'Aden.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-153",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel canal relie la mer Méditerranée à la mer Rouge ?",
+  "choix": [
+   "Le canal de Suez",
+   "Le canal de Corinthe",
+   "Le canal de Kiel",
+   "Le canal de Panama"
+  ],
+  "reponse": 0,
+  "explication": "Le canal de Suez a été ouvert en 1869.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-154",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "En quelle année l'Égypte de Nasser a-t-elle nationalisé le canal de Suez ?",
+  "choix": [
+   "1952",
+   "1956",
+   "1967",
+   "1973"
+  ],
+  "reponse": 1,
+  "explication": "La nationalisation provoqua la crise de Suez.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-155",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quelle est la plus grande île d'Afrique ?",
+  "choix": [
+   "La Réunion",
+   "Maurice",
+   "Madagascar",
+   "Zanzibar"
+  ],
+  "reponse": 2,
+  "explication": "Madagascar est située dans l'océan Indien.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-156",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel est le plus vaste pays d'Afrique par sa superficie ?",
+  "choix": [
+   "Le Soudan",
+   "La République démocratique du Congo",
+   "L'Algérie",
+   "La Libye"
+  ],
+  "reponse": 2,
+  "explication": "Depuis la partition du Soudan en 2011, l'Algérie est en tête.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-157",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "En quelle année le Soudan du Sud est-il devenu indépendant ?",
+  "choix": [
+   "2002",
+   "2011",
+   "2005",
+   "2015"
+  ],
+  "reponse": 1,
+  "explication": "Il est devenu le 193e membre de l'ONU.",
+  "source": "https://news.un.org/en/node/381552",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-158",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Combien d'États membres compte l'Union africaine ?",
+  "choix": [
+   "50",
+   "60",
+   "48",
+   "55"
+  ],
+  "reponse": 3,
+  "explication": "L'Union africaine réunit 55 États.",
+  "source": "https://en.wikipedia.org/wiki/Member_State_of_the_African_Union",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-159",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Les chutes Victoria se trouvent sur quel fleuve ?",
+  "choix": [
+   "Le Limpopo",
+   "L'Orange",
+   "Le Nil",
+   "Le Zambèze"
+  ],
+  "reponse": 3,
+  "explication": "Elles marquent la frontière entre la Zambie et le Zimbabwe.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-160",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel pays est entièrement enclavé à l'intérieur de l'Afrique du Sud ?",
+  "choix": [
+   "Le Malawi",
+   "Le Lesotho",
+   "La Namibie",
+   "Le Botswana"
+  ],
+  "reponse": 1,
+  "explication": "Le Lesotho est un royaume entouré par un seul État.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-161",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel était l'ancien nom du royaume d'Eswatini ?",
+  "choix": [
+   "Le Nyassaland",
+   "Le Swaziland",
+   "Le Bechuanaland",
+   "Le Basutoland"
+  ],
+  "reponse": 1,
+  "explication": "Le changement de nom date de 2018.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-162",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel pays actuel correspond à l'ancien Dahomey ?",
+  "choix": [
+   "Le Bénin",
+   "Le Gabon",
+   "Le Togo",
+   "Le Ghana"
+  ],
+  "reponse": 0,
+  "explication": "Le Dahomey a pris le nom de Bénin en 1975.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-163",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel nom portait le Ghana avant son indépendance ?",
+  "choix": [
+   "La Gold Coast",
+   "L'Oubangui-Chari",
+   "La Rhodésie",
+   "Le Tanganyika"
+  ],
+  "reponse": 0,
+  "explication": "La Gold Coast est devenue le Ghana en 1957.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-164",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Qui fut le principal artisan de l'indépendance du Ghana ?",
+  "choix": [
+   "Sékou Touré",
+   "Jomo Kenyatta",
+   "Kwame Nkrumah",
+   "Julius Nyerere"
+  ],
+  "reponse": 2,
+  "explication": "Nkrumah fut aussi un grand défenseur du panafricanisme.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-165",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel pays d'Afrique francophone a voté « non » au référendum de 1958 et obtenu aussitôt son indépendance ?",
+  "choix": [
+   "Le Niger",
+   "Le Gabon",
+   "La Guinée",
+   "Le Sénégal"
+  ],
+  "reponse": 2,
+  "explication": "La Guinée de Sékou Touré devint indépendante le 2 octobre 1958.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-166",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quelle année est souvent appelée « l'année de l'Afrique » en raison du grand nombre d'indépendances ?",
+  "choix": [
+   "1975",
+   "1990",
+   "1945",
+   "1960"
+  ],
+  "reponse": 3,
+  "explication": "Dix-sept pays africains accédèrent à l'indépendance.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-167",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Qui fut le premier président du Sénégal indépendant ?",
+  "choix": [
+   "Léopold Sédar Senghor",
+   "Blaise Diagne",
+   "Mamadou Dia",
+   "Abdou Diouf"
+  ],
+  "reponse": 0,
+  "explication": "Senghor gouverna de 1960 à 1980.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-168",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Qui fut le premier président de la Côte d'Ivoire ?",
+  "choix": [
+   "Laurent Gbagbo",
+   "Henri Konan Bédié",
+   "Félix Houphouët-Boigny",
+   "Auguste Denise"
+  ],
+  "reponse": 2,
+  "explication": "Houphouët-Boigny dirigea le pays jusqu'en 1993.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-169",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Qui fut le premier président du Mali indépendant ?",
+  "choix": [
+   "Alpha Oumar Konaré",
+   "Moussa Traoré",
+   "Amadou Toumani Touré",
+   "Modibo Keïta"
+  ],
+  "reponse": 3,
+  "explication": "Modibo Keïta dirigea le pays jusqu'au coup d'État de 1968.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-170",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Qui fut le premier Premier ministre du Congo indépendant en 1960 ?",
+  "choix": [
+   "Moïse Tshombe",
+   "Mobutu Sese Seko",
+   "Joseph Kasa-Vubu",
+   "Patrice Lumumba"
+  ],
+  "reponse": 3,
+  "explication": "Lumumba fut assassiné en janvier 1961.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-171",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Qui fut le premier président de la Tanzanie, connu pour la politique de l'Ujamaa ?",
+  "choix": [
+   "Milton Obote",
+   "Kenneth Kaunda",
+   "Julius Nyerere",
+   "Jomo Kenyatta"
+  ],
+  "reponse": 2,
+  "explication": "L'Ujamaa était un socialisme fondé sur la communauté villageoise.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-172",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel dirigeant a mené le Kenya à l'indépendance en 1963 ?",
+  "choix": [
+   "Oginga Odinga",
+   "Jomo Kenyatta",
+   "Tom Mboya",
+   "Daniel arap Moi"
+  ],
+  "reponse": 1,
+  "explication": "Kenyatta devint Premier ministre puis président.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-173",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quelles anciennes colonies portugaises ont accédé à l'indépendance en 1975, après la révolution des Œillets ?",
+  "choix": [
+   "L'Angola et le Mozambique",
+   "Le Rwanda et le Burundi",
+   "Le Kenya et l'Ouganda",
+   "La Namibie et le Botswana"
+  ],
+  "reponse": 0,
+  "explication": "La chute de la dictature à Lisbonne accéléra ces indépendances.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-174",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel leader de la Guinée-Bissau et du Cap-Vert fut assassiné en 1973 ?",
+  "choix": [
+   "Samora Machel",
+   "Agostinho Neto",
+   "Eduardo Mondlane",
+   "Amilcar Cabral"
+  ],
+  "reponse": 3,
+  "explication": "Cabral avait fondé le PAIGC.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-175",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Combien d'années Nelson Mandela a-t-il passées en prison, environ ?",
+  "choix": [
+   "10",
+   "35",
+   "27",
+   "18"
+  ],
+  "reponse": 2,
+  "explication": "Emprisonné à partir de 1962, il fut libéré en 1990.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-176",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Comment appelait-on le système de ségrégation raciale en Afrique du Sud ?",
+  "choix": [
+   "L'indigénat",
+   "Le mandat",
+   "L'apartheid",
+   "L'assimilation"
+  ],
+  "reponse": 2,
+  "explication": "L'apartheid fut aboli au début des années 1990.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-177",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "En quelle année Nelson Mandela est-il devenu président de l'Afrique du Sud ?",
+  "choix": [
+   "1999",
+   "1985",
+   "1994",
+   "1990"
+  ],
+  "reponse": 2,
+  "explication": "Ce fut à la suite des premières élections multiraciales.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-178",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel empire ouest-africain avait pour souverain célèbre Mansa Moussa ?",
+  "choix": [
+   "L'empire du Mali",
+   "L'empire du Ghana",
+   "L'empire songhaï",
+   "L'empire du Kanem-Bornou"
+  ],
+  "reponse": 0,
+  "explication": "Mansa Moussa est connu pour son pèlerinage à La Mecque en 1324.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-179",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel souverain songhaï a fondé la dynastie des Askia ?",
+  "choix": [
+   "Sonni Ali Ber",
+   "Soumangourou Kanté",
+   "Askia Mohammed",
+   "Askia Daoud"
+  ],
+  "reponse": 2,
+  "explication": "Askia Mohammed prit le pouvoir en 1493.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-180",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel conquérant songhaï a pris Tombouctou en 1468 ?",
+  "choix": [
+   "Sonni Ali Ber",
+   "Askia Mohammed",
+   "Mansa Moussa",
+   "Samory Touré"
+  ],
+  "reponse": 0,
+  "explication": "Sonni Ali fit du Songhaï une grande puissance.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-181",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle bataille de 1591 a précipité la chute de l'empire songhaï face aux troupes marocaines ?",
+  "choix": [
+   "Tondibi",
+   "Isandlwana",
+   "Kirina",
+   "Adoua"
+  ],
+  "reponse": 0,
+  "explication": "Les armes à feu marocaines furent décisives.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-182",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La bataille de Kirina, vers 1235, a opposé Soundiata Keïta à :",
+  "choix": [
+   "El Hadj Omar",
+   "Soumaoro Kanté",
+   "Sonni Ali",
+   "Samory Touré"
+  ],
+  "reponse": 1,
+  "explication": "La victoire de Soundiata ouvrit la voie à l'empire du Mali.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-183",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La charte attribuée à l'époque de Soundiata Keïta est connue sous le nom de charte du :",
+  "choix": [
+   "Mandé",
+   "Kanem",
+   "Songhaï",
+   "Macina"
+  ],
+  "reponse": 0,
+  "explication": "La charte du Mandé est inscrite au patrimoine immatériel de l'UNESCO.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-184",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel souverain du Dahomey a résisté à la conquête française dans les années 1890 ?",
+  "choix": [
+   "Béhanzin",
+   "Osei Tutu",
+   "Makoko",
+   "Glélé"
+  ],
+  "reponse": 0,
+  "explication": "Béhanzin fut exilé après sa défaite.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-185",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel résistant, fondateur de l'empire du Wassoulou, fut capturé par les Français en 1898 ?",
+  "choix": [
+   "Samory Touré",
+   "El Hadj Omar Tall",
+   "Lat Dior",
+   "Mamadou Lamine"
+  ],
+  "reponse": 0,
+  "explication": "Samory fut déporté au Gabon, où il mourut en 1900.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-186",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "En 1896, à quelle bataille l'Éthiopie de Ménélik II a-t-elle vaincu l'Italie ?",
+  "choix": [
+   "Tondibi",
+   "Omdurman",
+   "Adoua",
+   "Isandlwana"
+  ],
+  "reponse": 2,
+  "explication": "Cette victoire préserva l'indépendance éthiopienne.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-187",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel royaume est célèbre pour ses bronzes, dans le sud de l'actuel Nigeria ?",
+  "choix": [
+   "Le royaume d'Axoum",
+   "Le royaume du Kongo",
+   "Le royaume du Bénin",
+   "Le Monomotapa"
+  ],
+  "reponse": 2,
+  "explication": "Les bronzes furent pillés par les Britanniques en 1897.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-188",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "L'ancien royaume d'Axoum se situait principalement sur le territoire actuel de :",
+  "choix": [
+   "Le Mali et la Mauritanie",
+   "Le Zimbabwe et le Mozambique",
+   "L'Angola et le Congo",
+   "L'Éthiopie et l'Érythrée"
+  ],
+  "reponse": 3,
+  "explication": "Axoum adopta le christianisme au IVe siècle.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-189",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Les ruines du Grand Zimbabwe sont célèbres pour :",
+  "choix": [
+   "Leurs temples taillés dans le roc",
+   "Leurs mosquées en banco",
+   "Leurs constructions monumentales en pierre",
+   "Leurs pyramides à degrés"
+  ],
+  "reponse": 2,
+  "explication": "Elles ont donné son nom au Zimbabwe.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-190",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Les grandes pyramides de Gizeh se trouvent dans quel pays ?",
+  "choix": [
+   "L'Égypte",
+   "La Tunisie",
+   "Le Soudan",
+   "La Libye"
+  ],
+  "reponse": 0,
+  "explication": "Elles datent de l'Ancien Empire.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-191",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quelle ville malienne était célèbre pour ses manuscrits et son université de Sankoré ?",
+  "choix": [
+   "Sikasso",
+   "Ségou",
+   "Kayes",
+   "Tombouctou"
+  ],
+  "reponse": 3,
+  "explication": "Tombouctou fut un grand centre intellectuel.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-192",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quelle est la capitale de l'Éthiopie ?",
+  "choix": [
+   "Nairobi",
+   "Addis-Abeba",
+   "Khartoum",
+   "Asmara"
+  ],
+  "reponse": 1,
+  "explication": "La ville abrite aussi le siège de l'Union africaine.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-193",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quelle est la capitale du Kenya ?",
+  "choix": [
+   "Dodoma",
+   "Kampala",
+   "Mombasa",
+   "Nairobi"
+  ],
+  "reponse": 3,
+  "explication": "Mombasa en est le principal port.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-194",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quelle est la capitale politique de la Côte d'Ivoire ?",
+  "choix": [
+   "San-Pédro",
+   "Yamoussoukro",
+   "Abidjan",
+   "Bouaké"
+  ],
+  "reponse": 1,
+  "explication": "Abidjan reste la capitale économique.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-195",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quelle est la capitale du Nigeria ?",
+  "choix": [
+   "Abuja",
+   "Kano",
+   "Ibadan",
+   "Lagos"
+  ],
+  "reponse": 0,
+  "explication": "Abuja a remplacé Lagos en 1991.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-196",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quelle est la capitale du Cameroun ?",
+  "choix": [
+   "Yaoundé",
+   "Douala",
+   "Garoua",
+   "Bafoussam"
+  ],
+  "reponse": 0,
+  "explication": "Douala est la capitale économique.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-197",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle est la capitale du Malawi ?",
+  "choix": [
+   "Harare",
+   "Lusaka",
+   "Lilongwe",
+   "Blantyre"
+  ],
+  "reponse": 2,
+  "explication": "Lilongwe a remplacé Zomba dans les années 1970.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-198",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle est la capitale du Botswana ?",
+  "choix": [
+   "Gaborone",
+   "Windhoek",
+   "Francistown",
+   "Maseru"
+  ],
+  "reponse": 0,
+  "explication": "Gaborone est la plus grande ville du pays.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-199",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle est la capitale de la Namibie ?",
+  "choix": [
+   "Windhoek",
+   "Walvis Bay",
+   "Gaborone",
+   "Luanda"
+  ],
+  "reponse": 0,
+  "explication": "La Namibie est indépendante depuis 1990.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-200",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel pays africain a pour principale langue officielle l'espagnol ?",
+  "choix": [
+   "La Guinée-Bissau",
+   "La Guinée équatoriale",
+   "Le Cap-Vert",
+   "Sao Tomé-et-Principe"
+  ],
+  "reponse": 1,
+  "explication": "C'est une ancienne colonie espagnole.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-201",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quelle langue bantoue est largement parlée en Afrique de l'Est ?",
+  "choix": [
+   "Le haoussa",
+   "Le swahili",
+   "Le lingala",
+   "Le wolof"
+  ],
+  "reponse": 1,
+  "explication": "Le swahili est aussi une langue de travail de l'Union africaine.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-202",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel pays est le premier producteur mondial de cacao ?",
+  "choix": [
+   "Le Cameroun",
+   "Le Ghana",
+   "La Côte d'Ivoire",
+   "Le Nigeria"
+  ],
+  "reponse": 2,
+  "explication": "La Côte d'Ivoire devance nettement le Ghana.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-203",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Dans quelle ville se trouve le siège du Parlement panafricain ?",
+  "choix": [
+   "Arusha",
+   "Midrand",
+   "Addis-Abeba",
+   "Banjul"
+  ],
+  "reponse": 1,
+  "explication": "Midrand est située en Afrique du Sud.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-204",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Dans quelle ville siège la Cour africaine des droits de l'homme et des peuples ?",
+  "choix": [
+   "Arusha",
+   "Midrand",
+   "Banjul",
+   "Le Caire"
+  ],
+  "reponse": 0,
+  "explication": "La Cour siège en Tanzanie.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-205",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La Commission africaine des droits de l'homme et des peuples a son siège à :",
+  "choix": [
+   "Pretoria",
+   "Arusha",
+   "Dakar",
+   "Banjul"
+  ],
+  "reponse": 3,
+  "explication": "Son secrétariat est en Gambie.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-206",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La Charte africaine des droits de l'homme et des peuples, adoptée en 1981, est aussi appelée charte de :",
+  "choix": [
+   "Banjul",
+   "Abuja",
+   "Maputo",
+   "Lomé"
+  ],
+  "reponse": 0,
+  "explication": "Son projet fut finalisé à Banjul avant l'adoption à Nairobi.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-207",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel pays assure le siège du secrétariat de la ZLECAf, la zone de libre-échange continentale africaine ?",
+  "choix": [
+   "Le Ghana",
+   "Le Rwanda",
+   "L'Égypte",
+   "Le Kenya"
+  ],
+  "reponse": 0,
+  "explication": "Le secrétariat est installé à Accra.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-208",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Qui a été élu en février 2025 président de la Commission de l'Union africaine ?",
+  "choix": [
+   "Moussa Faki Mahamat",
+   "Raila Odinga",
+   "Jean Ping",
+   "Mahamoud Ali Youssouf"
+  ],
+  "reponse": 3,
+  "explication": "Le diplomate djiboutien a succédé au Tchadien Moussa Faki Mahamat.",
+  "source": "https://fr.allafrica.com/stories/202502170261.html",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-209",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Qui a pris ses fonctions en septembre 2025 à la présidence de la Banque africaine de développement ?",
+  "choix": [
+   "Sidi Ould Tah",
+   "Donald Kaberuka",
+   "Akinwumi Adesina",
+   "Amadou Hott"
+  ],
+  "reponse": 0,
+  "explication": "Le Mauritanien Sidi Ould Tah a succédé à Akinwumi Adesina.",
+  "source": "https://fr.allafrica.com/stories/202509030505.html",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-210",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Dans quelle ville se trouve le siège statutaire de la Banque africaine de développement ?",
+  "choix": [
+   "Tunis",
+   "Nairobi",
+   "Abidjan",
+   "Dakar"
+  ],
+  "reponse": 2,
+  "explication": "La BAD siège à Abidjan.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-211",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel est le plus petit État du monde par sa superficie ?",
+  "choix": [
+   "Monaco",
+   "Saint-Marin",
+   "Le Liechtenstein",
+   "Le Vatican"
+  ],
+  "reponse": 3,
+  "explication": "Le Vatican couvre moins d'un demi-kilomètre carré.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-212",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel est le plus vaste pays du monde ?",
+  "choix": [
+   "La Chine",
+   "La Russie",
+   "Le Canada",
+   "Les États-Unis"
+  ],
+  "reponse": 1,
+  "explication": "La Russie s'étend sur l'Europe et l'Asie.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-213",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel est le plus haut sommet du monde au-dessus du niveau de la mer ?",
+  "choix": [
+   "L'Aconcagua",
+   "L'Everest",
+   "Le mont Blanc",
+   "Le K2"
+  ],
+  "reponse": 1,
+  "explication": "Il se situe dans l'Himalaya.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-214",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quelle chaîne de montagnes longe l'ouest de l'Amérique du Sud ?",
+  "choix": [
+   "Les Appalaches",
+   "La cordillère des Andes",
+   "Les montagnes Rocheuses",
+   "L'Oural"
+  ],
+  "reponse": 1,
+  "explication": "Les Andes sont la plus longue chaîne continentale.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-215",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quelle ligne imaginaire sépare l'hémisphère Nord de l'hémisphère Sud ?",
+  "choix": [
+   "L'équateur",
+   "Le méridien de Greenwich",
+   "Le tropique du Cancer",
+   "Le cercle polaire"
+  ],
+  "reponse": 0,
+  "explication": "L'équateur est le parallèle de latitude zéro.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-216",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Le méridien d'origine passe par quelle localité ?",
+  "choix": [
+   "Bruxelles",
+   "Greenwich",
+   "Genève",
+   "Cambridge"
+  ],
+  "reponse": 1,
+  "explication": "Greenwich est un quartier de Londres.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-217",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel canal relie l'océan Atlantique à l'océan Pacifique ?",
+  "choix": [
+   "Le canal de Suez",
+   "Le canal de Panama",
+   "Le canal du Midi",
+   "Le canal de Kiel"
+  ],
+  "reponse": 1,
+  "explication": "Il a été ouvert en 1914.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-218",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle fosse océanique est réputée la plus profonde du monde ?",
+  "choix": [
+   "La fosse des Tonga",
+   "La fosse des Mariannes",
+   "La fosse de Java",
+   "La fosse de Porto Rico"
+  ],
+  "reponse": 1,
+  "explication": "Elle se trouve dans le Pacifique.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-219",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quelle est la capitale de l'Australie ?",
+  "choix": [
+   "Canberra",
+   "Sydney",
+   "Melbourne",
+   "Perth"
+  ],
+  "reponse": 0,
+  "explication": "Canberra a été choisie comme compromis entre Sydney et Melbourne.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-220",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quelle est la capitale du Canada ?",
+  "choix": [
+   "Ottawa",
+   "Montréal",
+   "Toronto",
+   "Vancouver"
+  ],
+  "reponse": 0,
+  "explication": "Ottawa est située en Ontario.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-221",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quelle est la capitale du Brésil ?",
+  "choix": [
+   "Rio de Janeiro",
+   "Brasilia",
+   "Sao Paulo",
+   "Salvador"
+  ],
+  "reponse": 1,
+  "explication": "Brasilia a été inaugurée en 1960.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-222",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle est la capitale de la Turquie ?",
+  "choix": [
+   "Izmir",
+   "Istanbul",
+   "Ankara",
+   "Antalya"
+  ],
+  "reponse": 2,
+  "explication": "Istanbul est la plus grande ville.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-223",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quelle est la capitale du Japon ?",
+  "choix": [
+   "Tokyo",
+   "Kyoto",
+   "Hiroshima",
+   "Osaka"
+  ],
+  "reponse": 0,
+  "explication": "Kyoto fut l'ancienne capitale impériale.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-224",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle révolution technique, partie d'Angleterre au XVIIIe siècle, est liée à la machine à vapeur ?",
+  "choix": [
+   "La révolution copernicienne",
+   "La révolution verte",
+   "La révolution industrielle",
+   "La révolution numérique"
+  ],
+  "reponse": 2,
+  "explication": "Elle transforma la production et les transports.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-225",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "En quelle année Christophe Colomb a-t-il atteint l'Amérique ?",
+  "choix": [
+   "1453",
+   "1519",
+   "1492",
+   "1498"
+  ],
+  "reponse": 2,
+  "explication": "Son expédition était financée par les souverains espagnols.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-226",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel navigateur a ouvert la route maritime des Indes en contournant l'Afrique en 1498 ?",
+  "choix": [
+   "Vasco de Gama",
+   "Colomb",
+   "Magellan",
+   "Bartolomeu Dias"
+  ],
+  "reponse": 0,
+  "explication": "Bartolomeu Dias avait atteint le cap de Bonne-Espérance dix ans plus tôt.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-227",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La prise de Constantinople par les Ottomans a eu lieu en :",
+  "choix": [
+   "1071",
+   "1453",
+   "1517",
+   "1492"
+  ],
+  "reponse": 1,
+  "explication": "Elle marque la fin de l'Empire byzantin.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-228",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "En quelle année a débuté la Révolution française ?",
+  "choix": [
+   "1776",
+   "1789",
+   "1815",
+   "1848"
+  ],
+  "reponse": 1,
+  "explication": "La prise de la Bastille eut lieu le 14 juillet 1789.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-229",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La Déclaration d'indépendance des États-Unis a été adoptée en :",
+  "choix": [
+   "1812",
+   "1789",
+   "1776",
+   "1763"
+  ],
+  "reponse": 2,
+  "explication": "Elle fut adoptée le 4 juillet.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-230",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "En quelle bataille Napoléon fut-il définitivement vaincu en 1815 ?",
+  "choix": [
+   "Austerlitz",
+   "Waterloo",
+   "Iéna",
+   "Leipzig"
+  ],
+  "reponse": 1,
+  "explication": "Il fut ensuite exilé à Sainte-Hélène.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-231",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel traité a mis fin à la guerre de Trente Ans en 1648 ?",
+  "choix": [
+   "Le traité de Vienne",
+   "Les traités de Westphalie",
+   "Le traité de Versailles",
+   "Le traité d'Utrecht"
+  ],
+  "reponse": 1,
+  "explication": "Ils sont souvent associés au principe de souveraineté des États.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-232",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "La Première Guerre mondiale s'est déroulée de :",
+  "choix": [
+   "1915 à 1920",
+   "1912 à 1916",
+   "1914 à 1918",
+   "1939 à 1945"
+  ],
+  "reponse": 2,
+  "explication": "L'armistice fut signé le 11 novembre 1918.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-233",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel événement de juin 1914 à Sarajevo a précipité la Première Guerre mondiale ?",
+  "choix": [
+   "L'invasion de la Pologne",
+   "L'assassinat de l'archiduc François-Ferdinand",
+   "Le naufrage du Lusitania",
+   "La révolution russe"
+  ],
+  "reponse": 1,
+  "explication": "L'héritier d'Autriche-Hongrie fut tué le 28 juin.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-234",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel traité de 1919 a réglé le sort de l'Allemagne après la Première Guerre mondiale ?",
+  "choix": [
+   "Le traité de Tordesillas",
+   "Le traité de Rome",
+   "Le traité de Versailles",
+   "Le traité de Maastricht"
+  ],
+  "reponse": 2,
+  "explication": "Il imposa des réparations à l'Allemagne.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-235",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quelle organisation internationale, créée après 1918, a précédé l'ONU ?",
+  "choix": [
+   "La Société des Nations",
+   "Le Commonwealth",
+   "L'OTAN",
+   "Le Conseil de l'Europe"
+  ],
+  "reponse": 0,
+  "explication": "La SDN avait son siège à Genève.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-236",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La révolution russe d'Octobre a eu lieu en :",
+  "choix": [
+   "1921",
+   "1905",
+   "1924",
+   "1917"
+  ],
+  "reponse": 3,
+  "explication": "Les bolcheviks dirigés par Lénine prirent le pouvoir.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-237",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La crise économique mondiale des années 1930 a débuté par le krach de :",
+  "choix": [
+   "Wall Street en 1987",
+   "La Bourse de Londres en 1914",
+   "La Bourse de Tokyo en 1990",
+   "Wall Street en 1929"
+  ],
+  "reponse": 3,
+  "explication": "Le krach eut lieu en octobre 1929.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-238",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel dirigeant nazi a gouverné l'Allemagne de 1933 à 1945 ?",
+  "choix": [
+   "Joseph Staline",
+   "Francisco Franco",
+   "Adolf Hitler",
+   "Benito Mussolini"
+  ],
+  "reponse": 2,
+  "explication": "Son régime provoqua la Seconde Guerre mondiale et la Shoah.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-239",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quelle ville japonaise a subi le premier bombardement atomique, le 6 août 1945 ?",
+  "choix": [
+   "Tokyo",
+   "Kyoto",
+   "Hiroshima",
+   "Nagasaki"
+  ],
+  "reponse": 2,
+  "explication": "Nagasaki fut frappée trois jours plus tard.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-240",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le débarquement allié en Normandie a eu lieu le :",
+  "choix": [
+   "18 juin 1940",
+   "6 juin 1944",
+   "8 mai 1945",
+   "11 novembre 1942"
+  ],
+  "reponse": 1,
+  "explication": "Il ouvrit un nouveau front en Europe de l'Ouest.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-241",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Comment appelle-t-on l'affrontement idéologique entre les États-Unis et l'URSS après 1945 ?",
+  "choix": [
+   "La guerre des étoiles",
+   "La drôle de guerre",
+   "La guerre éclair",
+   "La guerre froide"
+  ],
+  "reponse": 3,
+  "explication": "Il s'acheva avec la disparition de l'URSS.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-242",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "En quelle année l'URSS a-t-elle été dissoute ?",
+  "choix": [
+   "1989",
+   "1993",
+   "1985",
+   "1991"
+  ],
+  "reponse": 3,
+  "explication": "Elle laissa place à quinze États indépendants.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-243",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le plan Marshall visait à :",
+  "choix": [
+   "Désarmer l'URSS",
+   "Décoloniser l'Asie",
+   "Reconstruire l'Europe après 1945",
+   "Créer le pacte de Varsovie"
+  ],
+  "reponse": 2,
+  "explication": "Il s'agissait d'une aide économique américaine.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-244",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "En 1962, quelle crise a placé le monde au bord d'une guerre nucléaire ?",
+  "choix": [
+   "La guerre de Corée",
+   "La crise des missiles de Cuba",
+   "La crise de Suez",
+   "Le blocus de Berlin"
+  ],
+  "reponse": 1,
+  "explication": "Elle opposa Kennedy et Khrouchtchev.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-245",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Qui a proclamé la République populaire de Chine en 1949 ?",
+  "choix": [
+   "Deng Xiaoping",
+   "Tchang Kaï-chek",
+   "Mao Zedong",
+   "Sun Yat-sen"
+  ],
+  "reponse": 2,
+  "explication": "Les nationalistes se replièrent à Taïwan.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-246",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "En quelle année l'Inde est-elle devenue indépendante ?",
+  "choix": [
+   "1950",
+   "1962",
+   "1945",
+   "1947"
+  ],
+  "reponse": 3,
+  "explication": "Le pays fut alors partagé avec le Pakistan.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-247",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel dirigeant indien est connu pour sa méthode de résistance non violente ?",
+  "choix": [
+   "Nehru",
+   "Bose",
+   "Jinnah",
+   "Gandhi"
+  ],
+  "reponse": 3,
+  "explication": "Gandhi mena notamment la marche du sel en 1930.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-248",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel pasteur américain a prononcé le discours « I have a dream » en 1963 ?",
+  "choix": [
+   "Malcolm X",
+   "Jesse Jackson",
+   "Martin Luther King",
+   "Marcus Garvey"
+  ],
+  "reponse": 2,
+  "explication": "Le discours fut prononcé à Washington.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-249",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Qui fut le premier homme à marcher sur la Lune, en 1969 ?",
+  "choix": [
+   "Youri Gagarine",
+   "Neil Armstrong",
+   "John Glenn",
+   "Buzz Aldrin"
+  ],
+  "reponse": 1,
+  "explication": "La mission était Apollo 11.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-250",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Qui fut le premier homme envoyé dans l'espace, en 1961 ?",
+  "choix": [
+   "Guerman Titov",
+   "Alan Shepard",
+   "Youri Gagarine",
+   "Neil Armstrong"
+  ],
+  "reponse": 2,
+  "explication": "Le Soviétique fit un tour de la Terre.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-251",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quelle planète est la plus proche du Soleil ?",
+  "choix": [
+   "Mars",
+   "Mercure",
+   "Vénus",
+   "La Terre"
+  ],
+  "reponse": 1,
+  "explication": "Mercure est aussi la plus petite planète du système solaire.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-252",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quelle est la plus grande planète du système solaire ?",
+  "choix": [
+   "Jupiter",
+   "Saturne",
+   "Uranus",
+   "Neptune"
+  ],
+  "reponse": 0,
+  "explication": "Jupiter est une géante gazeuse.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-253",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel accord international de 2015 porte sur la limitation du réchauffement climatique ?",
+  "choix": [
+   "La convention de Ramsar",
+   "Le protocole de Kyoto",
+   "L'accord de Paris",
+   "Le protocole de Montréal"
+  ],
+  "reponse": 2,
+  "explication": "Il vise à rester bien en dessous de 2 °C.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-254",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le protocole de Montréal, signé en 1987, vise à protéger :",
+  "choix": [
+   "Les zones humides",
+   "La couche d'ozone",
+   "Les forêts tropicales",
+   "Les espèces menacées"
+  ],
+  "reponse": 1,
+  "explication": "Il limite les substances qui détruisent l'ozone.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-255",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel gaz à effet de serre est le principal produit par la combustion des énergies fossiles ?",
+  "choix": [
+   "L'azote",
+   "L'argon",
+   "Le dioxyde de carbone",
+   "L'oxygène"
+  ],
+  "reponse": 2,
+  "explication": "Le CO2 est le premier gaz visé par les politiques climatiques.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-256",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel pays est le plus peuplé du monde depuis 2023 selon les estimations de l'ONU ?",
+  "choix": [
+   "L'Indonésie",
+   "Les États-Unis",
+   "L'Inde",
+   "La Chine"
+  ],
+  "reponse": 2,
+  "explication": "L'Inde a dépassé la Chine en 2023.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-257",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quelle monnaie est utilisée au Japon ?",
+  "choix": [
+   "Le ringgit",
+   "Le yuan",
+   "Le won",
+   "Le yen"
+  ],
+  "reponse": 3,
+  "explication": "Le yuan est la monnaie de la Chine.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-258",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel pays a adopté l'euro le 1er janvier 2026, devenant le 21e membre de la zone euro ?",
+  "choix": [
+   "La Hongrie",
+   "La Pologne",
+   "La Bulgarie",
+   "La Roumanie"
+  ],
+  "reponse": 2,
+  "explication": "La zone euro compte désormais 21 pays.",
+  "source": "https://www.banque-france.fr/fr/actualites/la-bulgarie-rejoint-la-zone-euro",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-259",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Où se trouve la statue du Christ rédempteur ?",
+  "choix": [
+   "À Lisbonne",
+   "À Mexico",
+   "À Buenos Aires",
+   "À Rio de Janeiro"
+  ],
+  "reponse": 3,
+  "explication": "Elle domine la ville depuis le Corcovado.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-260",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le Machu Picchu est un site de la civilisation :",
+  "choix": [
+   "Inca",
+   "Maya",
+   "Aztèque",
+   "Olmèque"
+  ],
+  "reponse": 0,
+  "explication": "Il se trouve au Pérou.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-261",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle civilisation de Mésopotamie est associée à l'une des premières écritures, le cunéiforme ?",
+  "choix": [
+   "Les Phéniciens",
+   "Les Sumériens",
+   "Les Celtes",
+   "Les Étrusques"
+  ],
+  "reponse": 1,
+  "explication": "Les Sumériens écrivaient sur des tablettes d'argile.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-262",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel peuple de l'Antiquité a diffusé un alphabet à l'origine de l'alphabet grec ?",
+  "choix": [
+   "Les Hittites",
+   "Les Phéniciens",
+   "Les Égyptiens",
+   "Les Perses"
+  ],
+  "reponse": 1,
+  "explication": "Les Grecs y ajoutèrent des voyelles.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-263",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Que signifie le sigle ONU ?",
+  "choix": [
+   "Organisation des nations utiles",
+   "Organisation des Nations unies",
+   "Office national des urgences",
+   "Organe de négociation universel"
+  ],
+  "reponse": 1,
+  "explication": "L'ONU succède à la Société des Nations.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-264",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Dans quelle ville se trouve le siège principal de l'ONU ?",
+  "choix": [
+   "Vienne",
+   "Genève",
+   "New York",
+   "Washington"
+  ],
+  "reponse": 2,
+  "explication": "Le siège est à Manhattan.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-265",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Combien d'États membres compte l'ONU ?",
+  "choix": [
+   "193",
+   "200",
+   "178",
+   "185"
+  ],
+  "reponse": 0,
+  "explication": "Le Soudan du Sud est devenu le 193e membre en 2011.",
+  "source": "https://news.un.org/en/node/381552",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-266",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Pour quelle durée les membres non permanents du Conseil de sécurité sont-ils élus ?",
+  "choix": [
+   "Un an",
+   "Deux ans",
+   "Cinq ans",
+   "Quatre ans"
+  ],
+  "reponse": 1,
+  "explication": "Cinq sièges sont renouvelés chaque année.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-267",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel organe de l'ONU réunit tous les États membres, avec une voix chacun ?",
+  "choix": [
+   "La Cour internationale de justice",
+   "Le Secrétariat",
+   "Le Conseil de sécurité",
+   "L'Assemblée générale"
+  ],
+  "reponse": 3,
+  "explication": "Chaque État y dispose d'une voix.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-268",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Où siège la Cour internationale de justice ?",
+  "choix": [
+   "À La Haye",
+   "À Strasbourg",
+   "À New York",
+   "À Genève"
+  ],
+  "reponse": 0,
+  "explication": "C'est l'organe judiciaire principal de l'ONU.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-269",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle juridiction, créée par le Statut de Rome, juge des individus pour génocide et crimes contre l'humanité ?",
+  "choix": [
+   "La Cour internationale de justice",
+   "La Cour de justice de l'UEMOA",
+   "La Cour pénale internationale",
+   "La Cour permanente d'arbitrage"
+  ],
+  "reponse": 2,
+  "explication": "La CPI siège à La Haye.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-270",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quelle agence des Nations unies est chargée de la santé mondiale ?",
+  "choix": [
+   "La FAO",
+   "L'OIT",
+   "L'OMC",
+   "L'OMS"
+  ],
+  "reponse": 3,
+  "explication": "L'Organisation mondiale de la santé siège à Genève.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-271",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quelle organisation des Nations unies est chargée de l'enfance ?",
+  "choix": [
+   "L'ONUDI",
+   "Le HCR",
+   "L'UNICEF",
+   "Le PNUD"
+  ],
+  "reponse": 2,
+  "explication": "L'UNICEF défend les droits des enfants.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-272",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quelle agence des Nations unies s'occupe des réfugiés ?",
+  "choix": [
+   "Le HCR",
+   "L'UNFPA",
+   "Le PNUD",
+   "Le PAM"
+  ],
+  "reponse": 0,
+  "explication": "Le Haut-Commissariat pour les réfugiés siège à Genève.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-273",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Dans quelle ville se trouve le siège de l'UNESCO ?",
+  "choix": [
+   "Rome",
+   "Genève",
+   "Londres",
+   "Paris"
+  ],
+  "reponse": 3,
+  "explication": "L'UNESCO est chargée de l'éducation, de la science et de la culture.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-274",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Que désigne le sigle PAM ?",
+  "choix": [
+   "Le Programme d'action municipale",
+   "Le Plan d'aide au Mali",
+   "Le Programme alimentaire mondial",
+   "Le Pacte africain monétaire"
+  ],
+  "reponse": 2,
+  "explication": "Son siège est à Rome.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-275",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quelle organisation internationale fixe les normes du travail ?",
+  "choix": [
+   "L'OMPI",
+   "L'OMC",
+   "L'OIT",
+   "L'OCDE"
+  ],
+  "reponse": 2,
+  "explication": "L'Organisation internationale du Travail a été créée en 1919.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-276",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "En quelle année l'Organisation mondiale du commerce a-t-elle commencé à fonctionner ?",
+  "choix": [
+   "1975",
+   "1995",
+   "2001",
+   "1947"
+  ],
+  "reponse": 1,
+  "explication": "Elle a succédé au cadre du GATT.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-277",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Qui dirige l'OMC, reconduite pour un second mandat à partir de septembre 2025 ?",
+  "choix": [
+   "Rebeca Grynspan",
+   "Kristalina Georgieva",
+   "Amina Mohammed",
+   "Ngozi Okonjo-Iweala"
+  ],
+  "reponse": 3,
+  "explication": "La Nigériane a été reconduite par le Conseil général en novembre 2024.",
+  "source": "https://afrique.le360.ma/economie/la-nigeriane-ngozi-okonjo-iweala-reconduite-a-la-tete-de-lomc_5N4C54UTONFJDHIYPN2XU7KZIE/",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-278",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Qui a été élu en novembre 2025 directeur général de l'UNESCO ?",
+  "choix": [
+   "Irina Bokova",
+   "Audrey Azoulay",
+   "Khaled El-Enany",
+   "Firmin Édouard Matoko"
+  ],
+  "reponse": 2,
+  "explication": "L'Égyptien Khaled El-Enany a succédé à Audrey Azoulay.",
+  "source": "https://fr.allafrica.com/stories/202511060459.html",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-279",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quelles institutions sont nées de la conférence de Bretton Woods en 1944 ?",
+  "choix": [
+   "La BAD et la BCEAO",
+   "L'ONU et l'OTAN",
+   "L'OMS et l'UNICEF",
+   "Le FMI et la BIRD"
+  ],
+  "reponse": 3,
+  "explication": "La BIRD est à l'origine du groupe de la Banque mondiale.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-280",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Dans quelle ville se trouve le siège du FMI ?",
+  "choix": [
+   "New York",
+   "Bruxelles",
+   "Genève",
+   "Washington"
+  ],
+  "reponse": 3,
+  "explication": "Le FMI veille à la stabilité du système monétaire.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-281",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Combien de pays compte l'UEMOA ?",
+  "choix": [
+   "Six",
+   "Douze",
+   "Quinze",
+   "Huit"
+  ],
+  "reponse": 3,
+  "explication": "Bénin, Burkina Faso, Côte d'Ivoire, Guinée-Bissau, Mali, Niger, Sénégal et Togo.",
+  "source": "https://en.wikipedia.org/wiki/West_African_Economic_and_Monetary_Union",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-282",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel est le seul membre non francophone de l'UEMOA ?",
+  "choix": [
+   "La Guinée-Bissau",
+   "Le Cap-Vert",
+   "Le Ghana",
+   "La Gambie"
+  ],
+  "reponse": 0,
+  "explication": "Elle a rejoint l'Union en 1997.",
+  "source": "https://en.wikipedia.org/wiki/West_African_Economic_and_Monetary_Union",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-283",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel traité a créé en 1975 la Communauté économique des États de l'Afrique de l'Ouest ?",
+  "choix": [
+   "Le traité d'Abidjan",
+   "Le traité de Dakar",
+   "Le traité de Yamoussoukro",
+   "Le traité de Lagos"
+  ],
+  "reponse": 3,
+  "explication": "La CEDEAO a été fondée à Lagos.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-284",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le CILSS, dont le secrétariat exécutif est à Ouagadougou, lutte principalement contre :",
+  "choix": [
+   "La piraterie maritime",
+   "La sécheresse dans le Sahel",
+   "La contrefaçon des monnaies",
+   "Le trafic d'armes nucléaires"
+  ],
+  "reponse": 1,
+  "explication": "Le Comité inter-États a été créé en 1973.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-285",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle organisation d'harmonisation du droit des affaires en Afrique est désignée par le sigle OHADA ?",
+  "choix": [
+   "L'Organisation pour l'harmonisation en Afrique du droit des affaires",
+   "L'Organisation des hommes d'affaires d'Afrique",
+   "L'Office des hautes autorités douanières africaines",
+   "L'Organisation humanitaire africaine de développement agricole"
+  ],
+  "reponse": 0,
+  "explication": "Son traité a été signé à Port-Louis en 1993.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-286",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le CAMES, dont le siège est à Ouagadougou, intervient dans le domaine :",
+  "choix": [
+   "De l'enseignement supérieur et de la recherche",
+   "De la sécurité aérienne",
+   "Du commerce du coton",
+   "De la météorologie"
+  ],
+  "reponse": 0,
+  "explication": "Le Conseil africain et malgache pour l'enseignement supérieur organise notamment des concours d'agrégation.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-287",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "L'ASECNA est compétente dans le domaine :",
+  "choix": [
+   "De l'assurance maladie",
+   "De la sécurité de la navigation aérienne",
+   "Du droit des affaires",
+   "De la recherche agricole"
+  ],
+  "reponse": 1,
+  "explication": "Son siège est à Dakar.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-288",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Dans quelle ville siège la Commission européenne ?",
+  "choix": [
+   "Bruxelles",
+   "Francfort",
+   "Strasbourg",
+   "Luxembourg"
+  ],
+  "reponse": 0,
+  "explication": "La Commission siège à Bruxelles.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-289",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel traité, signé en 1992, a institué l'Union européenne ?",
+  "choix": [
+   "Le traité de Rome",
+   "Le traité de Maastricht",
+   "Le traité de Lisbonne",
+   "Le traité de Nice"
+  ],
+  "reponse": 1,
+  "explication": "Il est entré en vigueur en 1993.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-290",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel pays a quitté l'Union européenne en 2020 ?",
+  "choix": [
+   "La Grèce",
+   "Le Royaume-Uni",
+   "La Suisse",
+   "La Norvège"
+  ],
+  "reponse": 1,
+  "explication": "Ce départ est appelé Brexit.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-291",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Combien de membres compte l'OTAN depuis l'adhésion de la Suède en mars 2024 ?",
+  "choix": [
+   "32",
+   "30",
+   "28",
+   "35"
+  ],
+  "reponse": 0,
+  "explication": "La Suède est devenue le 32e membre.",
+  "source": "https://www.nato.int/cps/fr/natohq/topics_52044.htm",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-292",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Que désigne le sigle OTAN ?",
+  "choix": [
+   "L'Office des transports aériens nationaux",
+   "L'Organisation des territoires d'Afrique du Nord",
+   "L'Organisation du tourisme et de l'artisanat",
+   "L'Organisation du traité de l'Atlantique Nord"
+  ],
+  "reponse": 3,
+  "explication": "C'est une alliance militaire créée en 1949.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-293",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quelle organisation regroupe principalement des pays exportateurs de pétrole ?",
+  "choix": [
+   "L'OCDE",
+   "L'OPEP",
+   "L'OCI",
+   "L'OPAC"
+  ],
+  "reponse": 1,
+  "explication": "Son secrétariat est à Vienne.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-294",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Dans quelle ville siège le secrétariat de l'OPEP ?",
+  "choix": [
+   "Bagdad",
+   "Vienne",
+   "Riyad",
+   "Genève"
+  ],
+  "reponse": 1,
+  "explication": "L'organisation a été créée à Bagdad en 1960.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-295",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Où se trouve le siège de l'Agence internationale de l'énergie atomique ?",
+  "choix": [
+   "À La Haye",
+   "À Vienne",
+   "À Montréal",
+   "À Paris"
+  ],
+  "reponse": 1,
+  "explication": "L'AIEA promeut les usages pacifiques de l'atome.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-296",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle organisation, dont le siège est à Lyon, facilite la coopération policière internationale ?",
+  "choix": [
+   "Interpol",
+   "Europol",
+   "L'ONUDC",
+   "L'OMD"
+  ],
+  "reponse": 0,
+  "explication": "Interpol réunit les polices de nombreux pays.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-297",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quelle organisation humanitaire, fondée à Genève au XIXe siècle, est associée à Henry Dunant ?",
+  "choix": [
+   "Amnesty International",
+   "Oxfam",
+   "Médecins sans frontières",
+   "La Croix-Rouge"
+  ],
+  "reponse": 3,
+  "explication": "Dunant fut marqué par la bataille de Solférino.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-298",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Que désigne le sigle ONG ?",
+  "choix": [
+   "Office national de gestion",
+   "Organisation non gouvernementale",
+   "Organe national de gouvernance",
+   "Organisation des nations groupées"
+  ],
+  "reponse": 1,
+  "explication": "Les ONG sont indépendantes des États.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-299",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Dans quelle ville se trouve le siège de l'Organisation internationale de la Francophonie ?",
+  "choix": [
+   "Bruxelles",
+   "Dakar",
+   "Montréal",
+   "Paris"
+  ],
+  "reponse": 3,
+  "explication": "L'OIF réunit des États ayant le français en partage.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-300",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel est le siège du Programme des Nations unies pour l'environnement ?",
+  "choix": [
+   "Bonn",
+   "Genève",
+   "Montréal",
+   "Nairobi"
+  ],
+  "reponse": 3,
+  "explication": "Le PNUE siège au Kenya.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-301",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Que mesure l'indice de développement humain publié par le PNUD ?",
+  "choix": [
+   "Le volume des exportations",
+   "Le seul produit intérieur brut",
+   "La puissance militaire",
+   "La santé, l'éducation et le niveau de vie"
+  ],
+  "reponse": 3,
+  "explication": "Il combine trois dimensions.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-302",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Qui a écrit « Les Misérables » ?",
+  "choix": [
+   "Victor Hugo",
+   "Gustave Flaubert",
+   "Honoré de Balzac",
+   "Émile Zola"
+  ],
+  "reponse": 0,
+  "explication": "Le roman paraît en 1862.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-303",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Qui est l'auteur de « Germinal » ?",
+  "choix": [
+   "Émile Zola",
+   "Victor Hugo",
+   "Guy de Maupassant",
+   "Stendhal"
+  ],
+  "reponse": 0,
+  "explication": "Le roman décrit une grève de mineurs.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-304",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Qui a écrit « Le Rouge et le Noir » ?",
+  "choix": [
+   "Flaubert",
+   "Chateaubriand",
+   "Stendhal",
+   "Balzac"
+  ],
+  "reponse": 2,
+  "explication": "Son héros est Julien Sorel.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-305",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Qui est l'auteur de « Madame Bovary » ?",
+  "choix": [
+   "Zola",
+   "Gustave Flaubert",
+   "George Sand",
+   "Alexandre Dumas"
+  ],
+  "reponse": 1,
+  "explication": "Le roman valut un procès à son auteur.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-306",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Qui a écrit « Les Trois Mousquetaires » ?",
+  "choix": [
+   "Charles Perrault",
+   "Alexandre Dumas",
+   "Victor Hugo",
+   "Jules Verne"
+  ],
+  "reponse": 1,
+  "explication": "D'Artagnan en est le héros.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-307",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Qui est l'auteur de « Vingt mille lieues sous les mers » ?",
+  "choix": [
+   "Alexandre Dumas",
+   "Jules Verne",
+   "Daniel Defoe",
+   "H. G. Wells"
+  ],
+  "reponse": 1,
+  "explication": "Le capitaine Nemo commande le Nautilus.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-308",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Qui a écrit les fables « Le Corbeau et le Renard » et « La Cigale et la Fourmi » au XVIIe siècle ?",
+  "choix": [
+   "Molière",
+   "Charles Perrault",
+   "Boileau",
+   "Jean de La Fontaine"
+  ],
+  "reponse": 3,
+  "explication": "La Fontaine s'est notamment inspiré d'Ésope.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-309",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Qui est l'auteur de la pièce « L'Avare » ?",
+  "choix": [
+   "Beaumarchais",
+   "Corneille",
+   "Molière",
+   "Racine"
+  ],
+  "reponse": 2,
+  "explication": "Harpagon en est le personnage principal.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-310",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Qui a écrit la tragédie « Phèdre » ?",
+  "choix": [
+   "Jean Racine",
+   "Molière",
+   "Pierre Corneille",
+   "Voltaire"
+  ],
+  "reponse": 0,
+  "explication": "La pièce date de 1677.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-311",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Qui a écrit « Le Cid » ?",
+  "choix": [
+   "Jean Racine",
+   "Molière",
+   "Pierre Corneille",
+   "Marivaux"
+  ],
+  "reponse": 2,
+  "explication": "La pièce met en scène Rodrigue et Chimène.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-312",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel écrivain a écrit le conte philosophique « Candide » ?",
+  "choix": [
+   "Rousseau",
+   "Diderot",
+   "Voltaire",
+   "Montesquieu"
+  ],
+  "reponse": 2,
+  "explication": "Candide critique l'optimisme.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-313",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Qui fut le principal maître d'œuvre de l'Encyclopédie avec d'Alembert ?",
+  "choix": [
+   "Condorcet",
+   "Voltaire",
+   "Diderot",
+   "Buffon"
+  ],
+  "reponse": 2,
+  "explication": "L'Encyclopédie est un monument des Lumières.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-314",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Qui a écrit « Les Fleurs du mal » ?",
+  "choix": [
+   "Arthur Rimbaud",
+   "Paul Verlaine",
+   "Stéphane Mallarmé",
+   "Charles Baudelaire"
+  ],
+  "reponse": 3,
+  "explication": "Le recueil paraît en 1857.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-315",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Qui a écrit « L'Étranger » ?",
+  "choix": [
+   "Albert Camus",
+   "Jean-Paul Sartre",
+   "André Gide",
+   "André Malraux"
+  ],
+  "reponse": 0,
+  "explication": "Meursault en est le narrateur.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-316",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel poète français est l'auteur du « Bateau ivre » ?",
+  "choix": [
+   "Guillaume Apollinaire",
+   "Arthur Rimbaud",
+   "Alphonse de Lamartine",
+   "Alfred de Vigny"
+  ],
+  "reponse": 1,
+  "explication": "Rimbaud l'écrivit très jeune.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-317",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Qui a écrit « Roméo et Juliette » ?",
+  "choix": [
+   "Lord Byron",
+   "Charles Dickens",
+   "William Shakespeare",
+   "Oscar Wilde"
+  ],
+  "reponse": 2,
+  "explication": "C'est une tragédie située à Vérone.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-318",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Qui est l'auteur de « Don Quichotte » ?",
+  "choix": [
+   "Miguel de Cervantès",
+   "Boccace",
+   "Lope de Vega",
+   "Dante"
+  ],
+  "reponse": 0,
+  "explication": "Le héros est accompagné de Sancho Pança.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-319",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Qui a écrit « La Divine Comédie » ?",
+  "choix": [
+   "Pétrarque",
+   "Virgile",
+   "Machiavel",
+   "Dante Alighieri"
+  ],
+  "reponse": 3,
+  "explication": "Elle est divisée en Enfer, Purgatoire et Paradis.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-320",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "À quel poète grec attribue-t-on l'Iliade et l'Odyssée ?",
+  "choix": [
+   "Sophocle",
+   "Homère",
+   "Hésiode",
+   "Pindare"
+  ],
+  "reponse": 1,
+  "explication": "L'Odyssée raconte le retour d'Ulysse.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-321",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Qui est l'auteur du roman « Le Monde s'effondre » ?",
+  "choix": [
+   "Chinua Achebe",
+   "Ngugi wa Thiong'o",
+   "Ben Okri",
+   "Wole Soyinka"
+  ],
+  "reponse": 0,
+  "explication": "Le titre original est « Things Fall Apart ».",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-322",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Qui a écrit « Sous l'orage » ?",
+  "choix": [
+   "Massa Makan Diabaté",
+   "Amadou Hampâté Bâ",
+   "Aminata Sow Fall",
+   "Seydou Badian"
+  ],
+  "reponse": 3,
+  "explication": "Le roman oppose traditions et modernité autour d'un mariage.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-323",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Qui est l'auteur des « Bouts de bois de Dieu » ?",
+  "choix": [
+   "Bernard Dadié",
+   "Ousmane Sembène",
+   "Mongo Beti",
+   "Birago Diop"
+  ],
+  "reponse": 1,
+  "explication": "Le roman s'inspire de la grève des cheminots de 1947-1948.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-324",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Qui a recueilli « Les Contes d'Amadou Koumba » ?",
+  "choix": [
+   "Bernard Dadié",
+   "Camara Laye",
+   "Birago Diop",
+   "David Diop"
+  ],
+  "reponse": 2,
+  "explication": "Le recueil paraît en 1947.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-325",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Qui a écrit « Le Vieux Nègre et la Médaille » ?",
+  "choix": [
+   "Mongo Beti",
+   "Ferdinand Oyono",
+   "Francis Bebey",
+   "Henri Lopes"
+  ],
+  "reponse": 1,
+  "explication": "Le roman critique l'hypocrisie coloniale.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-326",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Qui est l'auteur de « Ville cruelle », publié sous le pseudonyme d'Eza Boto ?",
+  "choix": [
+   "Mongo Beti",
+   "Calixthe Beyala",
+   "Sony Labou Tansi",
+   "Ferdinand Oyono"
+  ],
+  "reponse": 0,
+  "explication": "Eza Boto fut son premier nom de plume.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-327",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel auteur malien a écrit « L'Étrange Destin de Wangrin » ?",
+  "choix": [
+   "Yambo Ouologuem",
+   "Moussa Konaté",
+   "Amadou Hampâté Bâ",
+   "Seydou Badian"
+  ],
+  "reponse": 2,
+  "explication": "Le livre raconte la vie d'un interprète rusé.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-328",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Qui a écrit « La Grève des Bàttu » ?",
+  "choix": [
+   "Aminata Sow Fall",
+   "Mariama Bâ",
+   "Fatou Diome",
+   "Ken Bugul"
+  ],
+  "reponse": 0,
+  "explication": "Le roman met en scène des mendiants qui refusent de mendier.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-329",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Qui a écrit « Le Ventre de l'Atlantique » ?",
+  "choix": [
+   "Fatou Diome",
+   "Véronique Tadjo",
+   "Aminata Sow Fall",
+   "Léonora Miano"
+  ],
+  "reponse": 0,
+  "explication": "Le roman aborde l'émigration.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-330",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Qui a écrit le recueil « Chants d'ombre » ?",
+  "choix": [
+   "Tchicaya U Tam'si",
+   "Léon-Gontran Damas",
+   "Léopold Sédar Senghor",
+   "Aimé Césaire"
+  ],
+  "reponse": 2,
+  "explication": "Le recueil date de 1945.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-331",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Qui est l'auteur de « Allah n'est pas obligé » ?",
+  "choix": [
+   "Boubacar Boris Diop",
+   "Emmanuel Dongala",
+   "Ahmadou Kourouma",
+   "Tierno Monénembo"
+  ],
+  "reponse": 2,
+  "explication": "Le narrateur est un enfant soldat.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-332",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel romancier burkinabè est l'auteur du « Parachutage » ?",
+  "choix": [
+   "Patrick Ilboudo",
+   "Nazi Boni",
+   "Norbert Zongo",
+   "Monique Ilboudo"
+  ],
+  "reponse": 2,
+  "explication": "Norbert Zongo fut aussi journaliste.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-333",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel mouvement littéraire a réuni Césaire, Senghor et Damas ?",
+  "choix": [
+   "Le romantisme",
+   "Le surréalisme",
+   "Le naturalisme",
+   "La négritude"
+  ],
+  "reponse": 3,
+  "explication": "Il affirmait la dignité des cultures noires.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-334",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Comment appelle-t-on un poème de quatorze vers, réparti en deux quatrains et deux tercets ?",
+  "choix": [
+   "Un rondeau",
+   "Une ballade",
+   "Un sonnet",
+   "Une ode"
+  ],
+  "reponse": 2,
+  "explication": "C'est la forme classique du sonnet.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-335",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Comment appelle-t-on le récit de la vie d'une personne écrit par elle-même ?",
+  "choix": [
+   "Une biographie",
+   "Une autobiographie",
+   "Une nouvelle",
+   "Une chronique"
+  ],
+  "reponse": 1,
+  "explication": "L'auteur y est aussi le narrateur.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-336",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Dans l'Afrique de l'Ouest, qui est traditionnellement le dépositaire de la mémoire orale ?",
+  "choix": [
+   "Le scribe",
+   "Le forgeron seul",
+   "Le commerçant",
+   "Le griot"
+  ],
+  "reponse": 3,
+  "explication": "Le griot transmet généalogies et récits.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-337",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel philosophe grec fut le maître d'Aristote ?",
+  "choix": [
+   "Socrate",
+   "Épicure",
+   "Zénon",
+   "Platon"
+  ],
+  "reponse": 3,
+  "explication": "Aristote étudia à l'Académie de Platon.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-338",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "L'allégorie de la caverne se trouve dans quel ouvrage de Platon ?",
+  "choix": [
+   "Le Gorgias",
+   "Le Phédon",
+   "Le Banquet",
+   "La République"
+  ],
+  "reponse": 3,
+  "explication": "Elle illustre le passage de l'opinion au savoir.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-339",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel philosophe disait, selon la tradition, « Je sais que je ne sais rien » ?",
+  "choix": [
+   "Pythagore",
+   "Socrate",
+   "Aristote",
+   "Héraclite"
+  ],
+  "reponse": 1,
+  "explication": "La formule résume l'attitude que Platon lui prête.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-340",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Qui a écrit « Critique de la raison pure » ?",
+  "choix": [
+   "Leibniz",
+   "Hegel",
+   "Emmanuel Kant",
+   "Fichte"
+  ],
+  "reponse": 2,
+  "explication": "L'ouvrage paraît en 1781.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-341",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La notion d'« impératif catégorique » est au cœur de la morale de :",
+  "choix": [
+   "Bentham",
+   "Kant",
+   "Mill",
+   "Épicure"
+  ],
+  "reponse": 1,
+  "explication": "Il commande sans condition.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-342",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel philosophe est associé à la formule « L'homme est un loup pour l'homme », reprise dans sa pensée de l'état de nature ?",
+  "choix": [
+   "Spinoza",
+   "Rousseau",
+   "Thomas Hobbes",
+   "John Locke"
+  ],
+  "reponse": 2,
+  "explication": "Hobbes reprend une formule latine plus ancienne.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-343",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Qui a écrit le « Léviathan » ?",
+  "choix": [
+   "Machiavel",
+   "Bodin",
+   "Locke",
+   "Hobbes"
+  ],
+  "reponse": 3,
+  "explication": "L'ouvrage paraît en 1651.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-344",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Qui est l'auteur du « Prince » ?",
+  "choix": [
+   "Montaigne",
+   "Thomas More",
+   "Machiavel",
+   "Érasme"
+  ],
+  "reponse": 2,
+  "explication": "Le traité porte sur la conquête et la conservation du pouvoir.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-345",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel philosophe a écrit « Les Essais » et posé la question « Que sais-je ? » ?",
+  "choix": [
+   "Montaigne",
+   "Pascal",
+   "Descartes",
+   "Rabelais"
+  ],
+  "reponse": 0,
+  "explication": "La formule exprime son scepticisme.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-346",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "À qui doit-on la formule « Le cœur a ses raisons que la raison ne connaît point » ?",
+  "choix": [
+   "La Rochefoucauld",
+   "Descartes",
+   "Montaigne",
+   "Pascal"
+  ],
+  "reponse": 3,
+  "explication": "Elle figure dans les Pensées.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-347",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel ouvrage de Descartes, publié en 1637, présente des règles pour bien conduire sa raison ?",
+  "choix": [
+   "La Monadologie",
+   "Le Novum Organum",
+   "L'Éthique",
+   "Le Discours de la méthode"
+  ],
+  "reponse": 3,
+  "explication": "Le doute méthodique en est un élément.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-348",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel courant soutient que toute connaissance vient de l'expérience ?",
+  "choix": [
+   "L'idéalisme",
+   "Le dogmatisme",
+   "L'empirisme",
+   "Le rationalisme"
+  ],
+  "reponse": 2,
+  "explication": "Locke et Hume en sont des représentants.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-349",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel courant philosophique met en doute la possibilité d'atteindre une vérité certaine ?",
+  "choix": [
+   "Le positivisme",
+   "Le stoïcisme",
+   "Le matérialisme",
+   "Le scepticisme"
+  ],
+  "reponse": 3,
+  "explication": "Pyrrhon en est une figure ancienne.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-350",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le positivisme a été fondé par :",
+  "choix": [
+   "Saint-Simon",
+   "Auguste Comte",
+   "Claude Bernard",
+   "Émile Durkheim"
+  ],
+  "reponse": 1,
+  "explication": "Comte est l'auteur de la loi des trois états.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-351",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La distinction entre ce qui dépend de nous et ce qui n'en dépend pas est centrale dans :",
+  "choix": [
+   "Le positivisme",
+   "Le cynisme",
+   "L'hédonisme",
+   "Le stoïcisme"
+  ],
+  "reponse": 3,
+  "explication": "Épictète l'expose dans son Manuel.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-352",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel philosophe antique fait du plaisir, compris comme absence de trouble, le but de la vie heureuse ?",
+  "choix": [
+   "Épicure",
+   "Épictète",
+   "Zénon de Citium",
+   "Platon"
+  ],
+  "reponse": 0,
+  "explication": "Son idéal est l'ataraxie.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-353",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Qui est l'auteur de « L'Éthique », démontrée à la manière des géomètres ?",
+  "choix": [
+   "Malebranche",
+   "Descartes",
+   "Spinoza",
+   "Leibniz"
+  ],
+  "reponse": 2,
+  "explication": "L'ouvrage paraît après sa mort, en 1677.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-354",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel philosophe allemand a écrit « Ainsi parlait Zarathoustra » ?",
+  "choix": [
+   "Schopenhauer",
+   "Nietzsche",
+   "Heidegger",
+   "Feuerbach"
+  ],
+  "reponse": 1,
+  "explication": "On y trouve l'idée du surhomme.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-355",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Qui a co-écrit avec Friedrich Engels le « Manifeste du parti communiste » ?",
+  "choix": [
+   "Bakounine",
+   "Lénine",
+   "Proudhon",
+   "Karl Marx"
+  ],
+  "reponse": 3,
+  "explication": "Le texte paraît en 1848.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-356",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La dialectique du maître et de l'esclave est exposée par :",
+  "choix": [
+   "Kant",
+   "Marx",
+   "Aristote",
+   "Hegel"
+  ],
+  "reponse": 3,
+  "explication": "Elle figure dans la Phénoménologie de l'esprit.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-357",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Qui a écrit « Le Deuxième Sexe » ?",
+  "choix": [
+   "Hannah Arendt",
+   "Simone de Beauvoir",
+   "George Sand",
+   "Simone Weil"
+  ],
+  "reponse": 1,
+  "explication": "L'ouvrage paraît en 1949.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-358",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle philosophe a forgé l'expression « la banalité du mal » ?",
+  "choix": [
+   "Simone de Beauvoir",
+   "Rosa Luxemburg",
+   "Simone Weil",
+   "Hannah Arendt"
+  ],
+  "reponse": 3,
+  "explication": "Elle l'emploie à propos du procès Eichmann.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-359",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quelle branche de la philosophie réfléchit sur le bien et le mal dans la conduite ?",
+  "choix": [
+   "La métaphysique",
+   "La logique",
+   "La morale ou éthique",
+   "L'esthétique"
+  ],
+  "reponse": 2,
+  "explication": "Elle interroge les valeurs et les devoirs.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-360",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quelle branche de la philosophie s'intéresse au beau et à l'art ?",
+  "choix": [
+   "L'épistémologie",
+   "L'esthétique",
+   "L'ontologie",
+   "L'éthique"
+  ],
+  "reponse": 1,
+  "explication": "Le terme s'est répandu au XVIIIe siècle.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-361",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "L'étude critique des sciences et de leurs méthodes s'appelle :",
+  "choix": [
+   "La métaphysique",
+   "L'herméneutique",
+   "L'épistémologie",
+   "La rhétorique"
+  ],
+  "reponse": 2,
+  "explication": "Bachelard en est une figure française.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-362",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel philosophe béninois a critiqué « l'ethnophilosophie » ?",
+  "choix": [
+   "Marcien Towa",
+   "Paulin Hountondji",
+   "Alexis Kagame",
+   "Cheikh Anta Diop"
+  ],
+  "reponse": 1,
+  "explication": "Son ouvrage « Sur la philosophie africaine » date des années 1970.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-363",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Qui a écrit « Nations nègres et culture » ?",
+  "choix": [
+   "Cheikh Anta Diop",
+   "Senghor",
+   "Joseph Ki-Zerbo",
+   "Frantz Fanon"
+  ],
+  "reponse": 0,
+  "explication": "L'ouvrage paraît en 1954.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-364",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Qui est l'auteur des « Damnés de la terre » ?",
+  "choix": [
+   "Frantz Fanon",
+   "Aimé Césaire",
+   "Kwame Nkrumah",
+   "Albert Memmi"
+  ],
+  "reponse": 0,
+  "explication": "Fanon était psychiatre, né en Martinique.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-365",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Dans un syllogisme, combien de prémisses précèdent la conclusion ?",
+  "choix": [
+   "Quatre",
+   "Une",
+   "Deux",
+   "Trois"
+  ],
+  "reponse": 2,
+  "explication": "Une majeure et une mineure mènent à la conclusion.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-366",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Selon Rousseau, l'homme est naturellement :",
+  "choix": [
+   "Bon, et la société le corrompt",
+   "Un loup pour ses semblables",
+   "Sans aucune liberté",
+   "Méchant, et la société le corrige"
+  ],
+  "reponse": 0,
+  "explication": "C'est un thème central de ses discours et de l'Émile.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-367",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Qui a peint « La Joconde » ?",
+  "choix": [
+   "Léonard de Vinci",
+   "Michel-Ange",
+   "Raphaël",
+   "Botticelli"
+  ],
+  "reponse": 0,
+  "explication": "Le tableau est exposé au Louvre.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-368",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Qui a peint le plafond de la chapelle Sixtine ?",
+  "choix": [
+   "Raphaël",
+   "Titien",
+   "Léonard de Vinci",
+   "Michel-Ange"
+  ],
+  "reponse": 3,
+  "explication": "Les fresques furent réalisées au début du XVIe siècle.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-369",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Qui a peint « Guernica » ?",
+  "choix": [
+   "Salvador Dali",
+   "Joan Miro",
+   "Pablo Picasso",
+   "Henri Matisse"
+  ],
+  "reponse": 2,
+  "explication": "L'œuvre dénonce le bombardement de 1937.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-370",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Qui a composé la Neuvième Symphonie qui contient l'« Ode à la joie » ?",
+  "choix": [
+   "Mozart",
+   "Vivaldi",
+   "Bach",
+   "Beethoven"
+  ],
+  "reponse": 3,
+  "explication": "Beethoven était alors devenu sourd.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-371",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Qui est le compositeur des « Quatre Saisons » ?",
+  "choix": [
+   "Verdi",
+   "Haendel",
+   "Antonio Vivaldi",
+   "Chopin"
+  ],
+  "reponse": 2,
+  "explication": "Il s'agit de quatre concertos pour violon.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-372",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Combien de joueurs une équipe de football aligne-t-elle sur le terrain ?",
+  "choix": [
+   "Douze",
+   "Dix",
+   "Neuf",
+   "Onze"
+  ],
+  "reponse": 3,
+  "explication": "Le gardien de but en fait partie.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-373",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Tous les combien d'années les Jeux olympiques d'été sont-ils organisés en temps normal ?",
+  "choix": [
+   "Deux ans",
+   "Quatre ans",
+   "Trois ans",
+   "Cinq ans"
+  ],
+  "reponse": 1,
+  "explication": "Cette période est appelée olympiade.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-374",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Qui a relancé les Jeux olympiques à l'époque moderne ?",
+  "choix": [
+   "Jules Rimet",
+   "Henri Dunant",
+   "Avery Brundage",
+   "Pierre de Coubertin"
+  ],
+  "reponse": 3,
+  "explication": "Les premiers Jeux modernes eurent lieu à Athènes en 1896.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-375",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel pays a remporté la Coupe d'Afrique des nations de football masculine en 2013, face au Burkina Faso en finale ?",
+  "choix": [
+   "La Côte d'Ivoire",
+   "La Zambie",
+   "Le Ghana",
+   "Le Nigeria"
+  ],
+  "reponse": 3,
+  "explication": "Le Nigeria s'imposa un but à zéro.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-376",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Comment surnomme-t-on l'équipe nationale de football du Burkina Faso ?",
+  "choix": [
+   "Les Éléphants",
+   "Les Lions",
+   "Les Aigles",
+   "Les Étalons"
+  ],
+  "reponse": 3,
+  "explication": "L'étalon rappelle la légende de Yennenga.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-377",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "En quelle année a eu lieu la première édition du FESPACO ?",
+  "choix": [
+   "1983",
+   "1960",
+   "1975",
+   "1969"
+  ],
+  "reponse": 3,
+  "explication": "Le festival a débuté à Ouagadougou comme semaine du cinéma africain.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-378",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Que désigne le sigle SIAO ?",
+  "choix": [
+   "Salon international de l'artisanat de Ouagadougou",
+   "Semaine internationale des arts oraux",
+   "Salon ivoirien de l'agriculture et de l'outillage",
+   "Société industrielle d'Afrique de l'Ouest"
+  ],
+  "reponse": 0,
+  "explication": "Le salon réunit des artisans de nombreux pays.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-379",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Dans quelle ville du Burkina se tient le festival des masques appelé FESTIMA ?",
+  "choix": [
+   "Gaoua",
+   "Boromo",
+   "Réo",
+   "Dédougou"
+  ],
+  "reponse": 3,
+  "explication": "Le FESTIMA valorise les traditions des masques.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-380",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Qui a réalisé le film « Yaaba » ?",
+  "choix": [
+   "Idrissa Ouédraogo",
+   "Souleymane Cissé",
+   "Gaston Kaboré",
+   "Ousmane Sembène"
+  ],
+  "reponse": 0,
+  "explication": "Le cinéaste burkinabè a aussi réalisé « Tilaï ».",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-381",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel cinéaste burkinabè a réalisé « Wend Kuuni » ?",
+  "choix": [
+   "Fanta Régina Nacro",
+   "Gaston Kaboré",
+   "Idrissa Ouédraogo",
+   "Dani Kouyaté"
+  ],
+  "reponse": 1,
+  "explication": "Le film date du début des années 1980.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-382",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel architecte originaire de Gando a reçu le prix Pritzker en 2022 ?",
+  "choix": [
+   "Diébédo Francis Kéré",
+   "David Adjaye",
+   "Pierre Goudiaby Atepa",
+   "Hassan Fathy"
+  ],
+  "reponse": 0,
+  "explication": "Il est le premier Africain à recevoir cette distinction.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-383",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Combien de couleurs compte-t-on traditionnellement dans l'arc-en-ciel ?",
+  "choix": [
+   "Sept",
+   "Cinq",
+   "Huit",
+   "Six"
+  ],
+  "reponse": 0,
+  "explication": "Du rouge au violet.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-384",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel instrument ouest-africain à cordes, fait d'une grande calebasse, est très associé aux griots mandingues ?",
+  "choix": [
+   "La kora",
+   "La flûte peule",
+   "Le tam-tam d'aisselle",
+   "Le djembé"
+  ],
+  "reponse": 0,
+  "explication": "La kora compte généralement 21 cordes.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-385",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Le djembé est :",
+  "choix": [
+   "Un xylophone",
+   "Une harpe",
+   "Une flûte",
+   "Un tambour"
+  ],
+  "reponse": 3,
+  "explication": "Il se joue avec les mains.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-386",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel prix récompense chaque année des travaux en mathématiques, décerné par le roi de Norvège, et créé au début des années 2000 ?",
+  "choix": [
+   "La médaille Fields",
+   "Le prix Abel",
+   "Le prix Pritzker",
+   "Le prix Turing"
+  ],
+  "reponse": 1,
+  "explication": "La médaille Fields, elle, est remise tous les quatre ans.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-387",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel prix est souvent considéré comme la plus haute distinction en mathématiques, réservé aux moins de quarante ans ?",
+  "choix": [
+   "Le prix Goncourt",
+   "Le prix Nobel",
+   "Le prix Pulitzer",
+   "La médaille Fields"
+  ],
+  "reponse": 3,
+  "explication": "Il n'existe pas de prix Nobel de mathématiques.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-388",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Qui a inventé l'imprimerie à caractères mobiles en Europe au XVe siècle ?",
+  "choix": [
+   "Galilée",
+   "Marconi",
+   "Gutenberg",
+   "Copernic"
+  ],
+  "reponse": 2,
+  "explication": "Cette invention a favorisé la diffusion du savoir.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-389",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Qui a découvert la pénicilline ?",
+  "choix": [
+   "Marie Curie",
+   "Louis Pasteur",
+   "Alexander Fleming",
+   "Robert Koch"
+  ],
+  "reponse": 2,
+  "explication": "La découverte date de 1928.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-390",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel savant français a mis au point le vaccin contre la rage ?",
+  "choix": [
+   "Edward Jenner",
+   "Pierre Curie",
+   "Louis Pasteur",
+   "Claude Bernard"
+  ],
+  "reponse": 2,
+  "explication": "La première vaccination humaine date de 1885.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-391",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle scientifique a reçu deux prix Nobel, en physique puis en chimie ?",
+  "choix": [
+   "Irène Joliot-Curie",
+   "Rosalind Franklin",
+   "Marie Curie",
+   "Lise Meitner"
+  ],
+  "reponse": 2,
+  "explication": "Elle les obtint en 1903 et 1911.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-392",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Qui a formulé la théorie de la relativité ?",
+  "choix": [
+   "Isaac Newton",
+   "Niels Bohr",
+   "Max Planck",
+   "Albert Einstein"
+  ],
+  "reponse": 3,
+  "explication": "La relativité restreinte date de 1905.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-393",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Qui a exposé la théorie de l'évolution par la sélection naturelle dans « L'Origine des espèces » ?",
+  "choix": [
+   "Lamarck",
+   "Mendel",
+   "Buffon",
+   "Charles Darwin"
+  ],
+  "reponse": 3,
+  "explication": "L'ouvrage paraît en 1859.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-394",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel astronome est connu pour avoir défendu l'héliocentrisme et fut condamné en 1633 ?",
+  "choix": [
+   "Galilée",
+   "Tycho Brahe",
+   "Kepler",
+   "Ptolémée"
+  ],
+  "reponse": 0,
+  "explication": "Il dut abjurer devant l'Inquisition.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-395",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "À quelle date célèbre-t-on la Journée internationale des droits des femmes ?",
+  "choix": [
+   "Le 10 décembre",
+   "Le 16 juin",
+   "Le 1er mai",
+   "Le 8 mars"
+  ],
+  "reponse": 3,
+  "explication": "Les Nations unies la célèbrent officiellement.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-396",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "À quelle date célèbre-t-on la fête du Travail ?",
+  "choix": [
+   "Le 5 juin",
+   "Le 1er mai",
+   "Le 11 décembre",
+   "Le 8 mars"
+  ],
+  "reponse": 1,
+  "explication": "Elle rend hommage aux travailleurs.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-397",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La Journée de l'enfant africain, célébrée le 16 juin, commémore les événements de :",
+  "choix": [
+   "Thiaroye en 1944",
+   "Sharpeville en 1960",
+   "Kigali en 1994",
+   "Soweto en 1976"
+  ],
+  "reponse": 3,
+  "explication": "Des élèves sud-africains furent réprimés en 1976.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-398",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La Journée mondiale de l'Afrique est célébrée le :",
+  "choix": [
+   "25 mai",
+   "16 juin",
+   "31 juillet",
+   "11 avril"
+  ],
+  "reponse": 0,
+  "explication": "Elle rappelle la création de l'OUA le 25 mai 1963.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-399",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La Journée mondiale de l'environnement est célébrée le :",
+  "choix": [
+   "16 octobre",
+   "1er décembre",
+   "5 juin",
+   "22 mars"
+  ],
+  "reponse": 2,
+  "explication": "Elle a été instituée par l'ONU.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-400",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel fruit à coque, récolté au Burkina Faso, donne un beurre utilisé en cuisine et en cosmétique ?",
+  "choix": [
+   "La noix de karité",
+   "La noix de cajou",
+   "La noix de kola",
+   "La noix de coco"
+  ],
+  "reponse": 0,
+  "explication": "Le beurre de karité est une filière portée surtout par les femmes.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-401",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Avec quelle céréale, très cultivée au Burkina Faso, prépare-t-on traditionnellement la bière locale appelée dolo ?",
+  "choix": [
+   "Le sorgho",
+   "L'orge",
+   "L'avoine",
+   "Le blé"
+  ],
+  "reponse": 0,
+  "explication": "Le dolo est surtout brassé à partir du sorgho rouge.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-402",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Comment appelle-t-on le pagne tissé en bandes, emblème de l'artisanat burkinabè ?",
+  "choix": [
+   "Le kente",
+   "Le Faso Dan Fani",
+   "Le wax",
+   "Le bazin"
+  ],
+  "reponse": 1,
+  "explication": "Le Faso Dan Fani a été fortement promu sous la Révolution.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-403",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel fleuve traverse Bamako et Niamey ?",
+  "choix": [
+   "Le Niger",
+   "Le Congo",
+   "La Volta",
+   "Le Sénégal"
+  ],
+  "reponse": 0,
+  "explication": "Les deux capitales sont bâties sur ses rives.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-404",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel lac, partagé notamment par le Tchad, le Niger, le Nigeria et le Cameroun, a fortement rétréci depuis les années 1960 ?",
+  "choix": [
+   "Le lac Victoria",
+   "Le lac Tanganyika",
+   "Le lac Volta",
+   "Le lac Tchad"
+  ],
+  "reponse": 3,
+  "explication": "La sécheresse et les prélèvements d'eau ont contribué à son recul.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-405",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Le lac Volta, grand lac artificiel, se trouve dans quel pays ?",
+  "choix": [
+   "Le Burkina Faso",
+   "Le Ghana",
+   "La Côte d'Ivoire",
+   "Le Togo"
+  ],
+  "reponse": 1,
+  "explication": "Il est retenu par le barrage d'Akosombo.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-406",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel océan borde la côte est de l'Afrique ?",
+  "choix": [
+   "L'océan Atlantique",
+   "L'océan Arctique",
+   "L'océan Pacifique",
+   "L'océan Indien"
+  ],
+  "reponse": 3,
+  "explication": "L'Atlantique borde la côte ouest.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-407",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quelle île au large de Dakar est un lieu de mémoire de la traite négrière ?",
+  "choix": [
+   "Bioko",
+   "Djerba",
+   "Gorée",
+   "Zanzibar"
+  ],
+  "reponse": 2,
+  "explication": "Gorée est inscrite au patrimoine mondial.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-408",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Dans quelle ville béninoise se trouve le monument de la « Porte du non-retour » ?",
+  "choix": [
+   "Ouidah",
+   "Porto-Novo",
+   "Abomey",
+   "Parakou"
+  ],
+  "reponse": 0,
+  "explication": "Il rappelle la déportation des captifs vers les Amériques.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-409",
+  "matiere": "cg",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel terme désigne le commerce d'esclaves entre l'Europe, l'Afrique et les Amériques ?",
+  "choix": [
+   "La route de la soie",
+   "Le commerce triangulaire",
+   "La traite orientale",
+   "Le commerce transsaharien"
+  ],
+  "reponse": 1,
+  "explication": "Les navires effectuaient un circuit entre trois continents.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "cg-410",
+  "matiere": "cg",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Dans quel pays se trouve le mont Kilimandjaro ?",
+  "choix": [
+   "Le Kenya",
+   "L'Ouganda",
+   "L'Éthiopie",
+   "La Tanzanie"
+  ],
+  "reponse": 3,
+  "explication": "Il domine le nord-est de la Tanzanie.",
+  "source": "",
+  "verifie_le": "2027-01-01"
  }
 ]
