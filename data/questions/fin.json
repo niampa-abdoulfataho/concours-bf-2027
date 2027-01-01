@@ -11,7 +11,7 @@
    "le naira",
    "le cedi",
    "le franc CFA (XOF)",
-   "le dalasi"
+   "le dalasi gambien (GMD)"
   ],
   "reponse": 2,
   "explication": "Le franc CFA d'Afrique de l'Ouest porte le code XOF.",
@@ -120,7 +120,7 @@
   "question": "La loi de finances de l'année a principalement pour rôle de :",
   "choix": [
    "fixer le programme scolaire",
-   "juger les comptables publics",
+   "juger chaque année les comptes des comptables publics",
    "organiser les élections",
    "prévoir et autoriser les recettes et les dépenses de l'État"
   ],
@@ -138,8 +138,8 @@
   "question": "Le principe d'annualité budgétaire signifie que :",
   "choix": [
    "le budget est voté tous les cinq ans",
-   "les dépenses n'ont pas de limite de temps",
-   "les impôts sont payés une fois dans la vie",
+   "les dépenses votées n'ont aucune limite dans le temps",
+   "les impôts ne sont payés qu'une seule fois dans la vie",
    "l'autorisation budgétaire est donnée pour un an"
   ],
   "reponse": 3,
@@ -158,7 +158,7 @@
    "de compenser les recettes et les dépenses ou d'affecter une recette à une dépense précise",
    "de publier la loi de finances",
    "de voter le budget chaque année",
-   "de percevoir des impôts indirects"
+   "de percevoir des impôts indirects sur la consommation des ménages et sur les importations de marchandises"
   ],
   "reponse": 0,
   "explication": "L'ensemble des recettes couvre l'ensemble des dépenses, qui sont inscrites pour leur montant brut.",
@@ -176,7 +176,7 @@
    "chaque ministre vote son propre budget",
    "tous les impôts aient le même taux",
    "les recettes et les dépenses soient retracées dans un document d'ensemble",
-   "l'État n'ait qu'un seul compte bancaire privé"
+   "l'État ne possède qu'un seul compte bancaire ouvert auprès d'une banque privée étrangère"
   ],
   "reponse": 2,
   "explication": "L'unité facilite le contrôle en présentant l'ensemble du budget.",
@@ -192,7 +192,7 @@
   "question": "Quel principe sépare les fonctions de celui qui ordonne la dépense et de celui qui la paie ?",
   "choix": [
    "La non-affectation",
-   "La spécialité des crédits",
+   "La spécialité des crédits votés par le Parlement",
    "La séparation des ordonnateurs et des comptables",
    "L'unité de caisse"
   ],
@@ -229,7 +229,7 @@
   "choix": [
    "voter les crédits",
    "vérifier la réalité de la dette et arrêter son montant",
-   "remettre l'argent au créancier",
+   "remettre effectivement au créancier la somme d'argent qui est due",
    "supprimer une entreprise"
   ],
   "reponse": 1,
@@ -359,7 +359,7 @@
   ],
   "question": "La CNSS gère principalement la protection sociale :",
   "choix": [
-   "des seuls commerçants étrangers",
+   "des seuls commerçants étrangers de passage dans le pays",
    "des élèves du primaire",
    "des animaux d'élevage",
    "des travailleurs relevant du Code du travail"
@@ -436,7 +436,7 @@
   "choix": [
    "le nombre d'habitants",
    "la valeur des biens et services produits dans un pays sur une période",
-   "la quantité de billets en circulation",
+   "la quantité totale de billets et de pièces en circulation dans le pays à une date",
    "la dette extérieure uniquement"
   ],
   "reponse": 1,
@@ -552,6 +552,2759 @@
   ],
   "reponse": 0,
   "explication": "Les recettes fiscales proviennent des impôts et taxes.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-031",
+  "matiere": "fin",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Les finances publiques étudient principalement :",
+  "choix": [
+   "les recettes, les dépenses et la dette des personnes publiques",
+   "les comptes personnels des ménages et leurs dépenses de consommation courante",
+   "les contrats de mariage",
+   "la météo"
+  ],
+  "reponse": 0,
+  "explication": "Elles portent sur l'argent des personnes publiques.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-032",
+  "matiere": "fin",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Laquelle de ces ressources est une recette non fiscale de l'État ?",
+  "choix": [
+   "Les dividendes tirés de ses participations",
+   "La taxe sur la valeur ajoutée perçue sur les ventes",
+   "Les droits d'accises",
+   "L'impôt sur le revenu"
+  ],
+  "reponse": 0,
+  "explication": "Les revenus du patrimoine public ne sont pas des impôts.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-033",
+  "matiere": "fin",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "L'impôt se définit comme un prélèvement :",
+  "choix": [
+   "toujours lié à un service précis et individuel rendu à celui qui le paie, à sa demande",
+   "perçu par les banques privées",
+   "obligatoire, sans contrepartie directe, destiné à couvrir les charges publiques",
+   "volontaire et remboursable"
+  ],
+  "reponse": 2,
+  "explication": "L'absence de contrepartie directe le distingue de la redevance.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-034",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La redevance se distingue de l'impôt parce qu'elle :",
+  "choix": [
+   "est toujours calculée en proportion du revenu annuel de celui qui la paie",
+   "n'est jamais payée",
+   "est votée par une banque",
+   "est perçue en contrepartie d'un service rendu à l'usager"
+  ],
+  "reponse": 3,
+  "explication": "Elle rémunère l'usage d'un service ou d'un ouvrage.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-035",
+  "matiere": "fin",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Un impôt direct est en principe :",
+  "choix": [
+   "supporté et versé par la même personne, comme l'impôt sur le revenu",
+   "perçu seulement à la frontière",
+   "toujours répercuté sur le consommateur final par le commerçant qui le reverse",
+   "inclus dans le prix d'un billet"
+  ],
+  "reponse": 0,
+  "explication": "L'impôt indirect frappe la dépense.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-036",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Un impôt est dit progressif lorsque :",
+  "choix": [
+   "son taux augmente quand la base imposable augmente",
+   "son taux diminue à mesure que le revenu du contribuable baisse",
+   "son montant est fixe pour tous",
+   "son taux est unique"
+  ],
+  "reponse": 0,
+  "explication": "La progressivité vise une redistribution.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-037",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Un impôt est dit proportionnel lorsque :",
+  "choix": [
+   "il ne porte sur aucune base",
+   "le taux croît par tranches à mesure que la base augmente",
+   "un même taux s'applique quelle que soit la base",
+   "chacun paie la même somme"
+  ],
+  "reponse": 2,
+  "explication": "Le montant varie alors en proportion de la base.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-038",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "L'assiette d'un impôt désigne :",
+  "choix": [
+   "l'agent qui le perçoit",
+   "la sanction appliquée au contribuable en cas de retard",
+   "la base sur laquelle il est calculé",
+   "la date de paiement"
+  ],
+  "reponse": 2,
+  "explication": "Viennent ensuite la liquidation et le recouvrement.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-039",
+  "matiere": "fin",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Le contribuable est :",
+  "choix": [
+   "l'inspecteur des impôts",
+   "le député qui vote l'impôt à l'Assemblée",
+   "le comptable public",
+   "la personne tenue de payer l'impôt"
+  ],
+  "reponse": 3,
+  "explication": "On distingue parfois le redevable légal et le contribuable réel.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-040",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La fraude fiscale consiste à :",
+  "choix": [
+   "payer l'impôt en avance",
+   "demander un renseignement",
+   "violer la loi pour éluder l'impôt",
+   "choisir un régime autorisé par la loi"
+  ],
+  "reponse": 2,
+  "explication": "L'optimisation légale s'en distingue.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-041",
+  "matiere": "fin",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Une exonération fiscale est :",
+  "choix": [
+   "un emprunt",
+   "une pénalité infligée pour retard de paiement",
+   "une hausse de taux",
+   "une dispense légale de payer tout ou partie d'un impôt"
+  ],
+  "reponse": 3,
+  "explication": "Elle doit être prévue par un texte.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-042",
+  "matiere": "fin",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Selon la loi organique n°073-2015/CNT, laquelle de ces lois n'est pas une loi de finances ?",
+  "choix": [
+   "La loi de finances de l'année",
+   "La loi de finances rectificative",
+   "La loi d'orientation de l'éducation",
+   "La loi de règlement"
+  ],
+  "reponse": 2,
+  "explication": "L'article 6 cite la loi de l'année, les rectificatives et le règlement.",
+  "source": "https://www.asce-lc.bf/wp-content/uploads/2023/11/LOI-ORGANIQUE-N%C2%B0073-2015-relative-aux-loix-de-finances-LOLF.pdf",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-043",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle loi de finances arrête les comptes définitifs d'un exercice écoulé ?",
+  "choix": [
+   "La loi de finances initiale",
+   "La loi de règlement",
+   "La loi de finances rectificative",
+   "La loi de programmation militaire"
+  ],
+  "reponse": 1,
+  "explication": "Elle constate les résultats de l'exécution.",
+  "source": "https://www.asce-lc.bf/wp-content/uploads/2023/11/LOI-ORGANIQUE-N%C2%B0073-2015-relative-aux-loix-de-finances-LOLF.pdf",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-044",
+  "matiere": "fin",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quelle loi de finances modifie en cours d'année les prévisions initiales ?",
+  "choix": [
+   "La loi de règlement",
+   "La loi de finances rectificative",
+   "Le décret portant nomination",
+   "L'arrêté communal"
+  ],
+  "reponse": 1,
+  "explication": "On l'appelle aussi collectif budgétaire.",
+  "source": "https://www.asce-lc.bf/wp-content/uploads/2023/11/LOI-ORGANIQUE-N%C2%B0073-2015-relative-aux-loix-de-finances-LOLF.pdf",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-045",
+  "matiere": "fin",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Au sens de la LOLF burkinabè de 2015, un programme regroupe les crédits destinés à :",
+  "choix": [
+   "payer uniquement les intérêts et le capital des dettes",
+   "mettre en œuvre une action ou un ensemble cohérent d'actions",
+   "financer une seule personne",
+   "couvrir les seules recettes"
+  ],
+  "reponse": 1,
+  "explication": "Définition donnée à l'article 14.",
+  "source": "https://www.asce-lc.bf/wp-content/uploads/2023/11/LOI-ORGANIQUE-N%C2%B0073-2015-relative-aux-loix-de-finances-LOLF.pdf",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-046",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Au sens de la loi organique n°073-2015/CNT, une dotation regroupe :",
+  "choix": [
+   "des crédits globalisés destinés à couvrir des dépenses spécifiques",
+   "des recettes fiscales affectées à une commune précise",
+   "des emprunts extérieurs",
+   "des amendes"
+  ],
+  "reponse": 0,
+  "explication": "Définition donnée à l'article 16.",
+  "source": "https://www.asce-lc.bf/wp-content/uploads/2023/11/LOI-ORGANIQUE-N%C2%B0073-2015-relative-aux-loix-de-finances-LOLF.pdf",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-047",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Les autorisations d'engagement constituent :",
+  "choix": [
+   "un emprunt obligatoire",
+   "la limite supérieure des dépenses pouvant être engagées",
+   "une prévision de recettes",
+   "la limite des seuls paiements de l'année, sans aucun engagement"
+  ],
+  "reponse": 1,
+  "explication": "Article 20 de la LOLF.",
+  "source": "https://www.asce-lc.bf/wp-content/uploads/2023/11/LOI-ORGANIQUE-N%C2%B0073-2015-relative-aux-loix-de-finances-LOLF.pdf",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-048",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Les crédits de paiement constituent la limite supérieure des dépenses :",
+  "choix": [
+   "payées pendant l'année par les communes des pays voisins",
+   "pouvant être ordonnancées ou payées pendant l'année",
+   "inscrites en recettes",
+   "pouvant être engagées sur dix ans sans limite"
+  ],
+  "reponse": 1,
+  "explication": "Article 21 de la LOLF.",
+  "source": "https://www.asce-lc.bf/wp-content/uploads/2023/11/LOI-ORGANIQUE-N%C2%B0073-2015-relative-aux-loix-de-finances-LOLF.pdf",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-049",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Qui est ordonnateur principal unique des recettes du budget général au Burkina Faso, selon la LOLF ?",
+  "choix": [
+   "Le Premier ministre",
+   "Le président de la Cour des comptes",
+   "Le trésorier-payeur",
+   "Le ministre chargé des finances"
+  ],
+  "reponse": 3,
+  "explication": "Article 68 de la loi organique.",
+  "source": "https://www.asce-lc.bf/wp-content/uploads/2023/11/LOI-ORGANIQUE-N%C2%B0073-2015-relative-aux-loix-de-finances-LOLF.pdf",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-050",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Selon la LOLF, les ministres et présidents d'institutions constitutionnelles sont, pour leurs crédits :",
+  "choix": [
+   "contrôleurs d'État",
+   "comptables publics",
+   "ordonnateurs principaux",
+   "juges des comptes"
+  ],
+  "reponse": 2,
+  "explication": "Article 70 de la loi organique.",
+  "source": "https://www.asce-lc.bf/wp-content/uploads/2023/11/LOI-ORGANIQUE-N%C2%B0073-2015-relative-aux-loix-de-finances-LOLF.pdf",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-051",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Selon la LOLF, les documents de programmation budgétaire sont soumis au débat d'orientation budgétaire au plus tard :",
+  "choix": [
+   "à la fin du mois de décembre",
+   "à la fin du mois de janvier",
+   "à la fin du mois de juin",
+   "à la fin du mois de mars"
+  ],
+  "reponse": 2,
+  "explication": "Article 59 de la loi organique.",
+  "source": "https://www.asce-lc.bf/wp-content/uploads/2023/11/LOI-ORGANIQUE-N%C2%B0073-2015-relative-aux-loix-de-finances-LOLF.pdf",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-052",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Selon la LOLF, les comptes spéciaux du Trésor sont ouverts par :",
+  "choix": [
+   "une circulaire",
+   "une décision d'un comptable",
+   "un arrêté communal",
+   "une loi de finances"
+  ],
+  "reponse": 3,
+  "explication": "Articles 37 et 38 de la loi organique.",
+  "source": "https://www.asce-lc.bf/wp-content/uploads/2023/11/LOI-ORGANIQUE-N%C2%B0073-2015-relative-aux-loix-de-finances-LOLF.pdf",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-053",
+  "matiere": "fin",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Dans la LOLF burkinabè, l'exercice budgétaire correspond à :",
+  "choix": [
+   "deux années",
+   "un trimestre",
+   "l'année civile",
+   "l'année scolaire"
+  ],
+  "reponse": 2,
+  "explication": "Il va du 1er janvier au 31 décembre.",
+  "source": "https://www.asce-lc.bf/wp-content/uploads/2023/11/LOI-ORGANIQUE-N%C2%B0073-2015-relative-aux-loix-de-finances-LOLF.pdf",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-054",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle mission la LOLF confie-t-elle à la Cour des comptes à l'égard des comptables publics ?",
+  "choix": [
+   "Voter leurs crédits",
+   "Les nommer",
+   "Verser leurs salaires",
+   "Juger leurs comptes"
+  ],
+  "reponse": 3,
+  "explication": "L'article 97 lui donne aussi un rôle d'assistance au Parlement.",
+  "source": "https://www.asce-lc.bf/wp-content/uploads/2023/11/LOI-ORGANIQUE-N%C2%B0073-2015-relative-aux-loix-de-finances-LOLF.pdf",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-055",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Selon la LOLF, quel organe certifie les comptes de l'État ?",
+  "choix": [
+   "La BCEAO",
+   "Le conseil municipal",
+   "La Direction générale des douanes",
+   "La Cour des comptes"
+  ],
+  "reponse": 3,
+  "explication": "La certification est prévue à l'article 100.",
+  "source": "https://www.asce-lc.bf/wp-content/uploads/2023/11/LOI-ORGANIQUE-N%C2%B0073-2015-relative-aux-loix-de-finances-LOLF.pdf",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-056",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Un comptable public est principalement chargé :",
+  "choix": [
+   "de fixer le taux directeur",
+   "de juger les litiges commerciaux entre les entreprises et leurs fournisseurs",
+   "du recouvrement des recettes, du paiement des dépenses et de la garde des fonds",
+   "de voter le budget"
+  ],
+  "reponse": 2,
+  "explication": "Il tient aussi la comptabilité.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-057",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "L'ordonnateur est l'autorité qui :",
+  "choix": [
+   "juge les comptes",
+   "bat monnaie",
+   "détient la caisse de l'État et paie les créanciers",
+   "engage, liquide et ordonnance les dépenses"
+  ],
+  "reponse": 3,
+  "explication": "Le paiement relève du comptable.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-058",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La responsabilité personnelle et pécuniaire est traditionnellement attachée à la fonction de :",
+  "choix": [
+   "comptable public",
+   "greffier en chef",
+   "conseiller pédagogique",
+   "député"
+  ],
+  "reponse": 0,
+  "explication": "Le comptable répond des irrégularités dans la tenue de sa caisse et ses opérations.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-059",
+  "matiere": "fin",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Le principe d'unité de caisse signifie que les deniers publics :",
+  "choix": [
+   "sont répartis librement entre des caisses privées",
+   "appartiennent aux comptables",
+   "sont gérés de façon centralisée par le Trésor",
+   "ne sont jamais comptés"
+  ],
+  "reponse": 2,
+  "explication": "Il facilite la gestion de la trésorerie.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-060",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le principe de spécialité budgétaire veut que les crédits soient :",
+  "choix": [
+   "dépensés sans limite",
+   "ouverts pour une destination déterminée",
+   "votés pour dix ans",
+   "utilisables librement pour n'importe quoi"
+  ],
+  "reponse": 1,
+  "explication": "Les crédits sont spécialisés par programme ou dotation.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-061",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le principe de sincérité budgétaire exige que les prévisions :",
+  "choix": [
+   "soient toujours excédentaires",
+   "soient établies honnêtement au vu des informations disponibles",
+   "soient gardées secrètes jusqu'à la fin de l'exercice",
+   "ignorent les recettes"
+  ],
+  "reponse": 1,
+  "explication": "Il interdit de surestimer ou sous-estimer volontairement.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-062",
+  "matiere": "fin",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Un excédent budgétaire apparaît lorsque :",
+  "choix": [
+   "la dette augmente toujours",
+   "le budget n'est pas voté",
+   "les dépenses dépassent les recettes",
+   "les recettes dépassent les dépenses"
+  ],
+  "reponse": 3,
+  "explication": "Le solde est alors positif.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-063",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La dette publique est :",
+  "choix": [
+   "la masse monétaire",
+   "l'ensemble des emprunts non remboursés des administrations publiques",
+   "le total des exportations",
+   "la somme de tous les salaires versés aux agents publics au cours de l'année"
+  ],
+  "reponse": 1,
+  "explication": "Elle résulte notamment des déficits accumulés.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-064",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le service de la dette comprend :",
+  "choix": [
+   "le remboursement du capital et le paiement des intérêts",
+   "les recettes fiscales",
+   "les dons reçus",
+   "les seuls nouveaux emprunts contractés dans l'année"
+  ],
+  "reponse": 0,
+  "explication": "C'est la charge annuelle liée aux emprunts.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-065",
+  "matiere": "fin",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Les bons et obligations du Trésor sont :",
+  "choix": [
+   "des titres d'emprunt émis par l'État",
+   "des actions émises par des entreprises privées",
+   "des billets de banque",
+   "des impôts"
+  ],
+  "reponse": 0,
+  "explication": "Ils permettent à l'État de se financer sur le marché.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-066",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Une action se distingue d'une obligation parce que l'action :",
+  "choix": [
+   "est un titre de créance qui rapporte un intérêt fixe",
+   "est toujours émise par l'État",
+   "est un titre de propriété d'une part du capital",
+   "ne donne aucun droit"
+  ],
+  "reponse": 2,
+  "explication": "L'obligataire est un créancier, l'actionnaire un associé.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-067",
+  "matiere": "fin",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Lequel de ces organes figure parmi les organes de l'UEMOA prévus par son traité ?",
+  "choix": [
+   "Le Conseil de sécurité",
+   "La Commission",
+   "La Chambre des lords",
+   "L'Assemblée générale de l'ONU"
+  ],
+  "reponse": 1,
+  "explication": "L'article 16 cite notamment la Commission, la Cour de justice et la Cour des comptes.",
+  "source": "https://www.banque-france.fr/system/files/2023-08/Banque%20de%20France%20%E2%80%93%20uemoa.pdf",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-068",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel organe de l'UEMOA réunit les plus hautes autorités politiques des États ?",
+  "choix": [
+   "Le Comité interparlementaire des députés",
+   "La Commission",
+   "La Conférence des chefs d'État et de gouvernement",
+   "La Cour des comptes"
+  ],
+  "reponse": 2,
+  "explication": "Elle est l'autorité suprême de l'Union.",
+  "source": "https://www.banque-france.fr/system/files/2023-08/Banque%20de%20France%20%E2%80%93%20uemoa.pdf",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-069",
+  "matiere": "fin",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Selon les statuts de la BCEAO, quel est l'objectif principal de sa politique monétaire ?",
+  "choix": [
+   "L'équilibre du budget de chaque commune",
+   "La stabilité des prix",
+   "Le plein emploi des fonctionnaires",
+   "La hausse du cours des actions"
+  ],
+  "reponse": 1,
+  "explication": "L'article 8 en fait l'objectif premier.",
+  "source": "https://www.banque-france.fr/system/files/2025-03/StatutsBCEAO2010.pdf",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-070",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel organe de la BCEAO définit la politique monétaire et ses instruments ?",
+  "choix": [
+   "La Commission de l'UEMOA",
+   "Le Comité de politique monétaire",
+   "Le Comité interparlementaire",
+   "La Cour de justice"
+  ],
+  "reponse": 1,
+  "explication": "Article 66 des statuts.",
+  "source": "https://www.banque-france.fr/system/files/2025-03/StatutsBCEAO2010.pdf",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-071",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle est la durée du mandat du Gouverneur de la BCEAO selon les statuts de 2010 ?",
+  "choix": [
+   "Trois ans non renouvelables",
+   "Deux ans renouvelables",
+   "Dix ans non renouvelables",
+   "Six ans renouvelables"
+  ],
+  "reponse": 3,
+  "explication": "L'article 56 prévoit un mandat de six ans renouvelable.",
+  "source": "https://www.banque-france.fr/system/files/2025-03/StatutsBCEAO2010.pdf",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-072",
+  "matiere": "fin",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Qui détient le privilège exclusif d'émettre les billets et pièces dans l'UMOA ?",
+  "choix": [
+   "Les Trésors nationaux",
+   "Les banques commerciales",
+   "La BOAD",
+   "La BCEAO"
+  ],
+  "reponse": 3,
+  "explication": "L'article 12 des statuts le lui réserve.",
+  "source": "https://www.banque-france.fr/system/files/2025-03/StatutsBCEAO2010.pdf",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-073",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "À quelle fréquence minimale se réunit le Comité de politique monétaire de la BCEAO ?",
+  "choix": [
+   "Une fois par trimestre",
+   "Une fois tous les deux ans",
+   "Tous les jours",
+   "Une fois par an"
+  ],
+  "reponse": 0,
+  "explication": "Il est présidé par le Gouverneur.",
+  "source": "https://www.banque-france.fr/system/files/2025-03/StatutsBCEAO2010.pdf",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-074",
+  "matiere": "fin",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Au Burkina Faso, quel est le taux de l'impôt sur les sociétés prévu par le Code général des impôts (édition 2023) ?",
+  "choix": [
+   "18 %",
+   "40 %",
+   "27,5 %",
+   "10 %"
+  ],
+  "reponse": 2,
+  "explication": "L'article 87 fixe ce taux.",
+  "source": "https://dgi.bf/wp-content/uploads/2023/10/CODE-GENERAL-DES-IMPOTS-2023-A-JOUR-AVEC-LA-LOI-DE-FINANCE-2023.pdf",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-075",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Selon le CGI burkinabè (édition 2023), le minimum forfaitaire de l'impôt sur les sociétés est calculé au taux de :",
+  "choix": [
+   "0,5 % du chiffre d'affaires hors taxes",
+   "10 % du capital social de la société",
+   "5 % du bénéfice net de l'exercice",
+   "18 % des salaires"
+  ],
+  "reponse": 0,
+  "explication": "Il est prévu avec des planchers selon le régime.",
+  "source": "https://dgi.bf/wp-content/uploads/2023/10/CODE-GENERAL-DES-IMPOTS-2023-A-JOUR-AVEC-LA-LOI-DE-FINANCE-2023.pdf",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-076",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Selon le CGI burkinabè (édition 2023), à partir de quel chiffre d'affaires annuel hors taxes relève-t-on du régime du bénéfice réel normal ?",
+  "choix": [
+   "15 000 000 F CFA",
+   "50 000 000 F CFA",
+   "500 000 000 F CFA",
+   "5 000 000 F CFA"
+  ],
+  "reponse": 1,
+  "explication": "Article 527 du CGI.",
+  "source": "https://dgi.bf/wp-content/uploads/2023/10/CODE-GENERAL-DES-IMPOTS-2023-A-JOUR-AVEC-LA-LOI-DE-FINANCE-2023.pdf",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-077",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Selon le CGI burkinabè (édition 2023), la contribution des micro-entreprises concerne un chiffre d'affaires annuel hors taxes inférieur à :",
+  "choix": [
+   "15 000 000 F CFA",
+   "100 000 000 F CFA",
+   "50 000 000 F CFA",
+   "1 000 000 000 F CFA"
+  ],
+  "reponse": 0,
+  "explication": "Article 533 du CGI.",
+  "source": "https://dgi.bf/wp-content/uploads/2023/10/CODE-GENERAL-DES-IMPOTS-2023-A-JOUR-AVEC-LA-LOI-DE-FINANCE-2023.pdf",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-078",
+  "matiere": "fin",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Au Burkina Faso, quel taux réduit de TVA s'applique à l'hébergement et à la restauration fournis par les établissements agréés ?",
+  "choix": [
+   "0 %",
+   "15 %",
+   "10 %",
+   "5 %"
+  ],
+  "reponse": 2,
+  "explication": "Les établissements non agréés appliquent 18 %.",
+  "source": "https://lookuptax.com/docs/country/burkina-faso-vat-guidelines-indirect-tax",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-079",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Depuis quelle date le SYSCOHADA révisé s'applique-t-il aux comptes personnels des entités ?",
+  "choix": [
+   "1er janvier 2018",
+   "1er janvier 2001",
+   "1er janvier 2023",
+   "1er janvier 2010"
+  ],
+  "reponse": 0,
+  "explication": "Les comptes consolidés ont suivi en 2019.",
+  "source": "https://www.ohada.com/uploads/actualite/3504/Support-de-formation-des-formateurs-sur-le-SYSCOHADA.pdf",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-080",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Lequel de ces documents fait partie des états financiers annuels du SYSCOHADA révisé ?",
+  "choix": [
+   "Le tableau des flux de trésorerie",
+   "Le registre d'état civil des salariés",
+   "La liste électorale",
+   "Le casier judiciaire"
+  ],
+  "reponse": 0,
+  "explication": "Avec le bilan, le compte de résultat et les notes annexes.",
+  "source": "https://www.ohada.com/uploads/actualite/3504/Support-de-formation-des-formateurs-sur-le-SYSCOHADA.pdf",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-081",
+  "matiere": "fin",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Dans le plan comptable OHADA, la classe 1 regroupe les comptes de :",
+  "choix": [
+   "ressources durables",
+   "comptes de trésorerie",
+   "produits",
+   "stocks"
+  ],
+  "reponse": 0,
+  "explication": "Capitaux propres et dettes financières y figurent.",
+  "source": "https://minfi.gov.cm/wp-content/uploads/2010/09/cadr_sys_compta.pdf",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-082",
+  "matiere": "fin",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Dans le plan comptable OHADA, la classe 2 regroupe les comptes :",
+  "choix": [
+   "d'actif immobilisé",
+   "de charges",
+   "de trésorerie",
+   "de tiers"
+  ],
+  "reponse": 0,
+  "explication": "Terrains, bâtiments et matériel y sont inscrits.",
+  "source": "https://minfi.gov.cm/wp-content/uploads/2010/09/cadr_sys_compta.pdf",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-083",
+  "matiere": "fin",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Dans le plan comptable OHADA, les comptes de stocks appartiennent à la classe :",
+  "choix": [
+   "1",
+   "5",
+   "3",
+   "7"
+  ],
+  "reponse": 2,
+  "explication": "La classe 3 est celle des stocks.",
+  "source": "https://minfi.gov.cm/wp-content/uploads/2010/09/cadr_sys_compta.pdf",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-084",
+  "matiere": "fin",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Dans le plan comptable OHADA, les fournisseurs et les clients sont des comptes de la classe :",
+  "choix": [
+   "2",
+   "6",
+   "4",
+   "8"
+  ],
+  "reponse": 2,
+  "explication": "La classe 4 est celle des tiers.",
+  "source": "https://minfi.gov.cm/wp-content/uploads/2010/09/cadr_sys_compta.pdf",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-085",
+  "matiere": "fin",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Dans le plan comptable OHADA, la caisse et la banque relèvent de la classe :",
+  "choix": [
+   "7",
+   "1",
+   "5",
+   "3"
+  ],
+  "reponse": 2,
+  "explication": "La classe 5 est celle de la trésorerie.",
+  "source": "https://minfi.gov.cm/wp-content/uploads/2010/09/cadr_sys_compta.pdf",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-086",
+  "matiere": "fin",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Dans le plan comptable OHADA, la classe 6 enregistre :",
+  "choix": [
+   "les capitaux",
+   "les immobilisations",
+   "les charges des activités ordinaires",
+   "les produits des activités ordinaires"
+  ],
+  "reponse": 2,
+  "explication": "Achats, services et salaires sont des charges.",
+  "source": "https://minfi.gov.cm/wp-content/uploads/2010/09/cadr_sys_compta.pdf",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-087",
+  "matiere": "fin",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Dans le plan comptable OHADA, la classe 7 enregistre :",
+  "choix": [
+   "les produits des activités ordinaires",
+   "les dettes envers les fournisseurs de l'entreprise",
+   "les charges",
+   "les stocks"
+  ],
+  "reponse": 0,
+  "explication": "Les ventes en sont l'exemple principal.",
+  "source": "https://minfi.gov.cm/wp-content/uploads/2010/09/cadr_sys_compta.pdf",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-088",
+  "matiere": "fin",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La comptabilité en partie double impose que toute opération :",
+  "choix": [
+   "soit saisie par deux personnes",
+   "ne touche qu'un compte",
+   "soit enregistrée au débit et au crédit pour des montants égaux",
+   "soit écrite deux fois de suite au débit du même compte, sans jamais créditer"
+  ],
+  "reponse": 2,
+  "explication": "Le total des débits égale le total des crédits.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-089",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Dans un compte d'actif, une augmentation s'enregistre :",
+  "choix": [
+   "au crédit",
+   "au passif",
+   "hors du compte",
+   "au débit"
+  ],
+  "reponse": 3,
+  "explication": "Les diminutions de l'actif vont au crédit.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-090",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Dans un compte de passif, une augmentation s'enregistre :",
+  "choix": [
+   "au débit",
+   "au crédit",
+   "à l'actif",
+   "en charges"
+  ],
+  "reponse": 1,
+  "explication": "Les diminutions du passif vont au débit.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-091",
+  "matiere": "fin",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Le bilan présente, à une date donnée :",
+  "choix": [
+   "le patrimoine de l'entreprise, actif et passif",
+   "les seules ventes réalisées au cours du mois",
+   "la liste des salariés",
+   "les prévisions météo"
+  ],
+  "reponse": 0,
+  "explication": "C'est une photographie de la situation patrimoniale.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-092",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "L'amortissement comptable constate :",
+  "choix": [
+   "la perte de valeur d'une immobilisation liée à son usage ou au temps",
+   "un don reçu",
+   "une augmentation du capital social de l'entreprise décidée par les associés",
+   "une dette fiscale"
+  ],
+  "reponse": 0,
+  "explication": "Il répartit le coût sur la durée d'utilisation.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-093",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Une machine de 5 000 000 F CFA est amortie linéairement sur 5 ans, sans valeur résiduelle. L'annuité est de :",
+  "choix": [
+   "5 000 000 F CFA",
+   "1 000 000 F CFA",
+   "500 000 F CFA",
+   "2 000 000 F CFA"
+  ],
+  "reponse": 1,
+  "explication": "5 000 000 divisé par 5.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-094",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le résultat net est un bénéfice lorsque :",
+  "choix": [
+   "les produits sont supérieurs aux charges",
+   "les charges sont supérieures aux produits",
+   "le capital diminue",
+   "l'actif est nul"
+  ],
+  "reponse": 0,
+  "explication": "Résultat = produits moins charges.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-095",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le chiffre d'affaires désigne :",
+  "choix": [
+   "la valeur des bâtiments",
+   "le bénéfice après impôt",
+   "le total des dettes que l'entreprise doit aux banques",
+   "le montant des ventes de biens et services de l'entreprise"
+  ],
+  "reponse": 3,
+  "explication": "Il ne se confond pas avec le bénéfice.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-096",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le seuil de rentabilité est le niveau d'activité pour lequel :",
+  "choix": [
+   "le bénéfice réalisé atteint son niveau maximal",
+   "les ventes sont nulles",
+   "l'entreprise ne réalise ni bénéfice ni perte",
+   "l'impôt est doublé"
+  ],
+  "reponse": 2,
+  "explication": "La marge sur coût variable couvre les charges fixes.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-097",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Avec des charges fixes de 600 000 F CFA et un taux de marge sur coût variable de 30 %, le seuil de rentabilité est de :",
+  "choix": [
+   "3 000 000 F CFA",
+   "2 000 000 F CFA",
+   "1 200 000 F CFA",
+   "180 000 F CFA"
+  ],
+  "reponse": 1,
+  "explication": "600 000 divisé par 0,30.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-098",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Lequel de ces coûts est généralement fixe à court terme ?",
+  "choix": [
+   "Les emballages par unité vendue",
+   "Le loyer des locaux",
+   "Les commissions sur chaque vente",
+   "Les matières premières consommées"
+  ],
+  "reponse": 1,
+  "explication": "Il ne dépend pas du volume produit.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-099",
+  "matiere": "fin",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Un capital de 500 000 F CFA placé à intérêt simple de 8 % par an pendant 6 mois rapporte :",
+  "choix": [
+   "40 000 F CFA",
+   "4 000 F CFA",
+   "240 000 F CFA",
+   "20 000 F CFA"
+  ],
+  "reponse": 3,
+  "explication": "500 000 × 0,08 × 6/12.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-100",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "100 000 F CFA placés à intérêts composés de 10 % par an deviennent au bout de 2 ans :",
+  "choix": [
+   "121 000 F CFA",
+   "200 000 F CFA",
+   "110 000 F CFA",
+   "120 000 F CFA"
+  ],
+  "reponse": 0,
+  "explication": "100 000 × 1,1 × 1,1.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-101",
+  "matiere": "fin",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Après une remise de 15 % sur un prix de 40 000 F CFA, le prix à payer est :",
+  "choix": [
+   "25 000 F CFA",
+   "34 000 F CFA",
+   "39 400 F CFA",
+   "46 000 F CFA"
+  ],
+  "reponse": 1,
+  "explication": "40 000 × 0,85.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-102",
+  "matiere": "fin",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Un prix passe de 20 000 à 23 000 F CFA. La hausse est de :",
+  "choix": [
+   "30 %",
+   "3 %",
+   "13 %",
+   "15 %"
+  ],
+  "reponse": 3,
+  "explication": "3 000 rapporté à 20 000.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-103",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le prix d'un article est augmenté de 10 % puis diminué de 10 %. Au total, il a :",
+  "choix": [
+   "baissé de 1 %",
+   "retrouvé son niveau initial",
+   "baissé de 10 %",
+   "augmenté de 1 %"
+  ],
+  "reponse": 0,
+  "explication": "1,10 × 0,90 = 0,99.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-104",
+  "matiere": "fin",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La monnaie remplit notamment la fonction :",
+  "choix": [
+   "de fixer la pluie",
+   "d'intermédiaire des échanges",
+   "de produire des biens",
+   "de remplacer les lois votées par le Parlement"
+  ],
+  "reponse": 1,
+  "explication": "Elle est aussi unité de compte et réserve de valeur.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-105",
+  "matiere": "fin",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La déflation désigne :",
+  "choix": [
+   "un excédent budgétaire",
+   "une hausse continue de la production agricole",
+   "une hausse des prix",
+   "une baisse générale et durable des prix"
+  ],
+  "reponse": 3,
+  "explication": "C'est le contraire de l'inflation.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-106",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Lorsqu'une banque centrale relève son taux directeur, elle cherche en général à :",
+  "choix": [
+   "accélérer l'inflation",
+   "freiner le crédit et l'inflation",
+   "supprimer l'impôt",
+   "augmenter les dépenses publiques"
+  ],
+  "reponse": 1,
+  "explication": "Un crédit plus cher ralentit la demande.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-107",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La politique budgétaire utilise principalement :",
+  "choix": [
+   "le droit pénal",
+   "les statuts des sociétés privées",
+   "les dépenses publiques et les impôts",
+   "le taux directeur uniquement"
+  ],
+  "reponse": 2,
+  "explication": "La politique monétaire relève de la banque centrale.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-108",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Selon la loi de l'offre et de la demande, à offre inchangée, une hausse de la demande tend à :",
+  "choix": [
+   "rendre le prix nul",
+   "faire monter le prix",
+   "faire baisser le prix",
+   "supprimer le marché"
+  ],
+  "reponse": 1,
+  "explication": "C'est le mécanisme de base du marché concurrentiel.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-109",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La balance commerciale retrace :",
+  "choix": [
+   "les naissances et les décès",
+   "les recettes fiscales et les dépenses",
+   "l'actif et le passif d'une entreprise",
+   "les exportations et les importations de biens"
+  ],
+  "reponse": 3,
+  "explication": "Elle est excédentaire si les exportations dépassent les importations.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-110",
+  "matiere": "fin",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Une exportation est :",
+  "choix": [
+   "l'achat d'un bien ou service produit à l'étranger",
+   "un prêt à un salarié",
+   "la vente d'un bien ou service à l'étranger",
+   "un impôt intérieur"
+  ],
+  "reponse": 2,
+  "explication": "L'importation est l'opération inverse.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-111",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le revenu par habitant s'obtient approximativement en divisant :",
+  "choix": [
+   "les impôts par la superficie",
+   "le revenu national par la population",
+   "la dette par le nombre d'entreprises",
+   "la population par la monnaie"
+  ],
+  "reponse": 1,
+  "explication": "C'est un indicateur moyen qui ne dit rien de la répartition.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-112",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La croissance économique se mesure habituellement par la variation :",
+  "choix": [
+   "du nombre de lois",
+   "du taux de TVA",
+   "de la population seule",
+   "du PIB en volume"
+  ],
+  "reponse": 3,
+  "explication": "Le volume élimine l'effet des prix.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-113",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Une banque de dépôts a pour activité principale de :",
+  "choix": [
+   "juger les comptes publics",
+   "battre la monnaie des États membres de l'Union",
+   "voter l'impôt",
+   "recevoir des dépôts et accorder des crédits"
+  ],
+  "reponse": 3,
+  "explication": "L'émission relève de la banque centrale.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-114",
+  "matiere": "fin",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Un chèque sans provision est un chèque :",
+  "choix": [
+   "signé par deux personnes",
+   "remis à l'encaissement par son bénéficiaire auprès de sa banque",
+   "libellé en francs CFA",
+   "dont le compte n'a pas assez de fonds pour le payer"
+  ],
+  "reponse": 3,
+  "explication": "La provision doit exister à l'émission.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-115",
+  "matiere": "fin",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Le budget d'une collectivité territoriale est :",
+  "choix": [
+   "l'acte qui prévoit et autorise ses recettes et ses dépenses",
+   "la liste des habitants établie lors du recensement",
+   "un contrat de travail",
+   "un jugement"
+  ],
+  "reponse": 0,
+  "explication": "Il est adopté par l'organe délibérant.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-116",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Dépense de fonctionnement ou d'investissement : laquelle est une dépense d'investissement ?",
+  "choix": [
+   "L'achat de fournitures de bureau consommables",
+   "La construction d'une école",
+   "Le salaire mensuel d'un agent",
+   "La facture d'électricité"
+  ],
+  "reponse": 1,
+  "explication": "L'investissement accroît le patrimoine public.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-117",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Les droits d'accises frappent en général :",
+  "choix": [
+   "certains produits comme le tabac et l'alcool",
+   "les actes de naissance",
+   "les seules exportations de produits agricoles bruts",
+   "tous les salaires"
+  ],
+  "reponse": 0,
+  "explication": "Ce sont des impôts indirects spécifiques.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-118",
+  "matiere": "fin",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La quittance est le document qui :",
+  "choix": [
+   "ouvre une dette nouvelle",
+   "constate un paiement reçu",
+   "annule un impôt",
+   "crée une société"
+  ],
+  "reponse": 1,
+  "explication": "Elle sert de preuve de paiement.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-119",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Une facture pro forma est :",
+  "choix": [
+   "une preuve de paiement définitif remise après la vente",
+   "un bilan annuel",
+   "un avis d'imposition",
+   "un document indicatif établi avant la vente"
+  ],
+  "reponse": 3,
+  "explication": "Elle informe le client du prix proposé.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-120",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Dans une entreprise, la trésorerie nette correspond à :",
+  "choix": [
+   "le total des ventes de biens et de services réalisées par l'entreprise au cours de l'année",
+   "le capital social",
+   "la valeur du terrain",
+   "la différence entre la trésorerie disponible et les dettes financières à très court terme"
+  ],
+  "reponse": 3,
+  "explication": "On la calcule aussi par le fonds de roulement moins le besoin en fonds de roulement.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-121",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le recouvrement d'un impôt désigne :",
+  "choix": [
+   "la définition de sa base",
+   "la suppression définitive de cet impôt par la loi",
+   "l'opération qui consiste à le percevoir",
+   "le vote de son taux"
+  ],
+  "reponse": 2,
+  "explication": "Après l'assiette et la liquidation vient le recouvrement.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-122",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le contrôle fiscal a pour but :",
+  "choix": [
+   "de fixer la parité de la monnaie avec les devises étrangères",
+   "de recruter des agents",
+   "de voter le budget",
+   "de vérifier l'exactitude des déclarations du contribuable"
+  ],
+  "reponse": 3,
+  "explication": "Il peut conduire à un redressement.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-123",
+  "matiere": "fin",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Dans un système déclaratif, le contribuable :",
+  "choix": [
+   "fixe librement le taux",
+   "ne communique rien",
+   "déclare lui-même sa base imposable, sous contrôle de l'administration",
+   "paie seulement s'il le souhaite, sans déclarer sa base ni subir aucun contrôle"
+  ],
+  "reponse": 2,
+  "explication": "La déclaration peut être vérifiée.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-124",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La retenue à la source consiste à :",
+  "choix": [
+   "rembourser l'impôt d'office",
+   "payer l'impôt dix ans après avoir perçu le revenu, sur demande de l'administration",
+   "supprimer la déclaration de l'employeur",
+   "prélever l'impôt au moment du versement du revenu par celui qui le verse"
+  ],
+  "reponse": 3,
+  "explication": "L'employeur la pratique sur les salaires.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-125",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La TVA déductible est la taxe :",
+  "choix": [
+   "payée sur les achats, que l'entreprise peut imputer sur la taxe collectée",
+   "payée sur les salaires",
+   "facturée par l'entreprise à ses propres clients sur les ventes",
+   "perçue par la commune"
+  ],
+  "reponse": 0,
+  "explication": "La TVA à reverser est la collectée moins la déductible.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-126",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Une entreprise a collecté 900 000 F CFA de TVA et supporté 350 000 F CFA de TVA déductible. La TVA à reverser est de :",
+  "choix": [
+   "350 000 F CFA",
+   "900 000 F CFA",
+   "1 250 000 F CFA",
+   "550 000 F CFA"
+  ],
+  "reponse": 3,
+  "explication": "900 000 moins 350 000.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-127",
+  "matiere": "fin",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Avec une TVA de 18 %, la taxe sur un montant hors taxe de 250 000 F CFA est de :",
+  "choix": [
+   "45 000 F CFA",
+   "25 000 F CFA",
+   "295 000 F CFA",
+   "18 000 F CFA"
+  ],
+  "reponse": 0,
+  "explication": "250 000 × 0,18.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-128",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Un montant de 236 000 F CFA TTC avec une TVA de 18 % comprend une taxe de :",
+  "choix": [
+   "18 000 F CFA",
+   "36 000 F CFA",
+   "42 480 F CFA",
+   "200 000 F CFA"
+  ],
+  "reponse": 1,
+  "explication": "Hors taxe : 200 000 F CFA.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-129",
+  "matiere": "fin",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Un droit de douane est un prélèvement perçu à l'occasion :",
+  "choix": [
+   "du paiement d'un loyer",
+   "d'un vote",
+   "du passage de marchandises à la frontière",
+   "de la naissance d'un enfant à l'hôpital"
+  ],
+  "reponse": 2,
+  "explication": "Il frappe surtout les importations.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-130",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La valeur en douane sert à :",
+  "choix": [
+   "fixer le salaire du douanier",
+   "établir le casier judiciaire des personnes qui importent",
+   "calculer les droits et taxes sur les marchandises importées",
+   "déterminer le taux directeur"
+  ],
+  "reponse": 2,
+  "explication": "C'est la base de taxation.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-131",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Dans une union douanière, les États membres :",
+  "choix": [
+   "suppriment les droits entre eux et appliquent un tarif extérieur commun",
+   "interdisent tout commerce",
+   "appliquent chacun un tarif extérieur différent et taxent les échanges entre eux",
+   "adoptent obligatoirement une seule langue"
+  ],
+  "reponse": 0,
+  "explication": "Le tarif extérieur commun distingue l'union de la zone de libre-échange.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-132",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Dans une simple zone de libre-échange, les États membres :",
+  "choix": [
+   "réduisent les barrières entre eux mais gardent leur tarif vis-à-vis des tiers",
+   "suppriment leurs budgets",
+   "partagent obligatoirement une même monnaie et une même banque centrale",
+   "ont un tarif extérieur commun"
+  ],
+  "reponse": 0,
+  "explication": "C'est la différence avec l'union douanière.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-133",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le taux de change fixe signifie que la parité de la monnaie :",
+  "choix": [
+   "varie librement à chaque instant selon l'offre et la demande",
+   "est toujours égale à 1",
+   "est maintenue à un niveau déterminé par rapport à une autre",
+   "n'existe pas"
+  ],
+  "reponse": 2,
+  "explication": "Le franc CFA est rattaché à l'euro à parité fixe.",
+  "source": "https://www.banque-france.fr/system/files/2025-04/Fiche_CMAF_23.04.2025.pdf",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-134",
+  "matiere": "fin",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Avec la parité de 655,957 F CFA pour 1 euro, 100 euros valent environ :",
+  "choix": [
+   "152 F CFA",
+   "65 596 F CFA",
+   "6 560 F CFA",
+   "655 957 F CFA"
+  ],
+  "reponse": 1,
+  "explication": "100 × 655,957.",
+  "source": "https://www.banque-france.fr/system/files/2025-04/Fiche_CMAF_23.04.2025.pdf",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-135",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La dévaluation est :",
+  "choix": [
+   "une baisse officielle de la valeur d'une monnaie en régime de change fixe",
+   "une hausse générale des salaires décidée par le gouvernement",
+   "une baisse des impôts",
+   "un excédent budgétaire"
+  ],
+  "reponse": 0,
+  "explication": "Elle renchérit les importations.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-136",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Les réserves de change sont détenues principalement par :",
+  "choix": [
+   "les mairies",
+   "la banque centrale",
+   "les écoles",
+   "les tribunaux"
+  ],
+  "reponse": 1,
+  "explication": "Elles permettent de régler les engagements extérieurs.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-137",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La masse monétaire comprend notamment :",
+  "choix": [
+   "les terrains, les immeubles et les machines des entreprises",
+   "les stocks de céréales",
+   "les billets, les pièces et les dépôts bancaires",
+   "les diplômes"
+  ],
+  "reponse": 2,
+  "explication": "Ce sont les moyens de paiement en circulation.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-138",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Les banques commerciales créent de la monnaie principalement lorsqu'elles :",
+  "choix": [
+   "impriment des billets",
+   "reçoivent des amendes",
+   "ferment des comptes",
+   "accordent des crédits"
+  ],
+  "reponse": 3,
+  "explication": "Le crédit crée un dépôt nouveau.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-139",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le marché financier primaire est celui :",
+  "choix": [
+   "des céréales",
+   "des échanges de titres déjà émis",
+   "des devises des voyageurs uniquement",
+   "des émissions de titres nouveaux"
+  ],
+  "reponse": 3,
+  "explication": "Le marché secondaire permet la revente.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-140",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Une bourse des valeurs est un marché où :",
+  "choix": [
+   "se votent les lois",
+   "s'échangent des titres comme les actions et les obligations",
+   "se vendent les légumes, les céréales et les autres produits agricoles",
+   "se jugent les dettes"
+  ],
+  "reponse": 1,
+  "explication": "Elle assure la liquidité des titres.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-141",
+  "matiere": "fin",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Le microcrédit désigne :",
+  "choix": [
+   "un budget communal",
+   "un impôt prélevé chaque année sur les petits revenus des artisans",
+   "un prêt de faible montant destiné souvent à des personnes exclues des banques",
+   "un salaire journalier"
+  ],
+  "reponse": 2,
+  "explication": "Il finance de petites activités génératrices de revenus.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-142",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le taux d'intérêt réel est approximativement égal :",
+  "choix": [
+   "au taux de TVA",
+   "au taux nominal diminué du taux d'inflation",
+   "au taux nominal augmenté de l'inflation",
+   "au seul taux d'inflation, quel que soit le nominal"
+  ],
+  "reponse": 1,
+  "explication": "C'est la rémunération en pouvoir d'achat.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-143",
+  "matiere": "fin",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Avec un revenu inchangé, une inflation de 5 % entraîne pour un ménage :",
+  "choix": [
+   "une baisse du pouvoir d'achat",
+   "une hausse du pouvoir d'achat",
+   "aucun effet sur les achats possibles",
+   "la suppression de ses dettes"
+  ],
+  "reponse": 0,
+  "explication": "Le même revenu achète moins.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-144",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le PIB nominal est évalué :",
+  "choix": [
+   "en nombre d'habitants",
+   "aux prix d'une année de base",
+   "sans aucun prix",
+   "aux prix courants de l'année"
+  ],
+  "reponse": 3,
+  "explication": "Le PIB réel est évalué à prix constants.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-145",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le secteur primaire comprend notamment :",
+  "choix": [
+   "la banque",
+   "l'agriculture et l'élevage",
+   "l'enseignement secondaire et supérieur",
+   "l'industrie textile"
+  ],
+  "reponse": 1,
+  "explication": "Le secondaire transforme, le tertiaire fournit des services.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-146",
+  "matiere": "fin",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "L'enseignement et le transport relèvent du secteur :",
+  "choix": [
+   "extractif",
+   "primaire",
+   "secondaire",
+   "tertiaire"
+  ],
+  "reponse": 3,
+  "explication": "Ce sont des services.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-147",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "L'économie informelle désigne les activités :",
+  "choix": [
+   "peu ou pas enregistrées, qui échappent en grande partie à la réglementation",
+   "des sociétés cotées à la bourse des valeurs et soumises à un contrôle strict",
+   "toujours criminelles",
+   "réservées à l'État"
+  ],
+  "reponse": 0,
+  "explication": "Elle inclut de nombreux petits métiers.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-148",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "En économie, la rareté signifie que :",
+  "choix": [
+   "aucun bien n'existe",
+   "les ressources sont limitées face aux besoins",
+   "tout est gratuit",
+   "les prix sont interdits par la loi dans tous les pays"
+  ],
+  "reponse": 1,
+  "explication": "Elle oblige à faire des choix.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-149",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le coût d'opportunité d'un choix est :",
+  "choix": [
+   "le prix de l'emballage",
+   "le salaire du vendeur",
+   "le montant de l'impôt payé sur le bien choisi",
+   "la valeur de la meilleure option à laquelle on renonce"
+  ],
+  "reponse": 3,
+  "explication": "Il mesure ce que l'on sacrifie.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-150",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Un monopole est une situation dans laquelle :",
+  "choix": [
+   "un seul vendeur fait face à de nombreux acheteurs",
+   "de très nombreux vendeurs se font librement concurrence",
+   "il n'y a aucun acheteur",
+   "l'État supprime tout prix"
+  ],
+  "reponse": 0,
+  "explication": "Le vendeur unique peut influencer le prix.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-151",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Un bien public pur se caractérise par :",
+  "choix": [
+   "un prix élevé",
+   "la propriété d'une seule personne",
+   "la non-rivalité et la non-exclusion",
+   "sa consommation par un seul à la fois"
+  ],
+  "reponse": 2,
+  "explication": "La défense nationale en est l'exemple classique.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-152",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Une subvention est :",
+  "choix": [
+   "une amende",
+   "une aide financière accordée sans contrepartie directe pour encourager une activité",
+   "un prêt obligatoire qu'il faut rembourser avec des intérêts élevés à l'État",
+   "un impôt sur les bénéfices"
+  ],
+  "reponse": 1,
+  "explication": "Elle pèse sur les dépenses publiques.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-153",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "L'aide publique au développement comprend notamment :",
+  "choix": [
+   "les salaires des fonctionnaires nationaux payés sur les impôts",
+   "des dons et des prêts à conditions favorables",
+   "les impôts locaux",
+   "des amendes douanières"
+  ],
+  "reponse": 1,
+  "explication": "Les prêts concessionnels en font partie.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-154",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le contrôle a priori d'une dépense s'exerce :",
+  "choix": [
+   "après la clôture des comptes",
+   "dix ans plus tard",
+   "jamais",
+   "avant que la dépense soit exécutée"
+  ],
+  "reponse": 3,
+  "explication": "Le contrôle a posteriori intervient après.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-155",
+  "matiere": "fin",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Un audit interne a pour but principal :",
+  "choix": [
+   "d'évaluer le dispositif de contrôle et de proposer des améliorations",
+   "de fixer les impôts",
+   "de voter le budget",
+   "de remplacer la direction dans l'ensemble de ses décisions"
+  ],
+  "reponse": 0,
+  "explication": "Il est une fonction d'évaluation indépendante des opérations.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-156",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La gestion axée sur les résultats met l'accent sur :",
+  "choix": [
+   "la seule consommation des crédits, sans regarder les effets",
+   "les objectifs à atteindre et leur mesure par des indicateurs",
+   "l'ancienneté des agents",
+   "le nombre de signatures"
+  ],
+  "reponse": 1,
+  "explication": "Elle est au cœur du budget-programme.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-157",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Un indicateur de performance doit être de préférence :",
+  "choix": [
+   "choisi après les résultats",
+   "mesurable et lié à un objectif",
+   "sans unité",
+   "secret et invérifiable"
+  ],
+  "reponse": 1,
+  "explication": "Il permet de suivre les progrès.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-158",
+  "matiere": "fin",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "L'efficience consiste à :",
+  "choix": [
+   "obtenir un résultat avec le moins de ressources possible",
+   "atteindre un objectif quel qu'en soit le coût, sans compter les moyens",
+   "dépenser tous les crédits",
+   "ne rien produire"
+  ],
+  "reponse": 0,
+  "explication": "L'efficacité regarde seulement l'atteinte de l'objectif.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-159",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le fonds de roulement est égal :",
+  "choix": [
+   "à l'actif total",
+   "aux ressources stables moins les emplois stables",
+   "au bénéfice après impôt",
+   "au chiffre d'affaires diminué de l'ensemble des salaires"
+  ],
+  "reponse": 1,
+  "explication": "Il finance une partie du cycle d'exploitation.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-160",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Des ressources stables de 8 000 000 F CFA et un actif immobilisé de 5 000 000 F CFA donnent un fonds de roulement de :",
+  "choix": [
+   "13 000 000 F CFA",
+   "3 000 000 F CFA",
+   "5 000 000 F CFA",
+   "1 600 000 F CFA"
+  ],
+  "reponse": 1,
+  "explication": "8 000 000 moins 5 000 000.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-161",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La marge commerciale est la différence entre :",
+  "choix": [
+   "l'actif et le passif",
+   "le capital apporté par les associés et les dettes de la société",
+   "les ventes de marchandises et leur coût d'achat",
+   "les salaires et les impôts"
+  ],
+  "reponse": 2,
+  "explication": "Elle mesure le gain sur le négoce.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-162",
+  "matiere": "fin",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Un commerçant achète un article 12 000 F CFA et le vend 15 000 F CFA. Sa marge rapportée au prix de vente est de :",
+  "choix": [
+   "80 %",
+   "25 %",
+   "20 %",
+   "30 %"
+  ],
+  "reponse": 2,
+  "explication": "3 000 divisé par 15 000.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-163",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le stock final d'une marchandise est égal à :",
+  "choix": [
+   "entrées plus sorties",
+   "sorties moins entrées",
+   "stock initial plus entrées moins sorties",
+   "stock initial moins entrées et sorties"
+  ],
+  "reponse": 2,
+  "explication": "C'est la relation de base de la gestion des stocks.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-164",
+  "matiere": "fin",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Avec un stock initial de 120 unités, 300 entrées et 270 sorties, le stock final est de :",
+  "choix": [
+   "690 unités",
+   "450 unités",
+   "90 unités",
+   "150 unités"
+  ],
+  "reponse": 3,
+  "explication": "120 + 300 - 270.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-165",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Dans la méthode du coût moyen pondéré, 100 unités à 500 F et 300 unités à 700 F donnent un coût unitaire de :",
+  "choix": [
+   "700 F CFA",
+   "550 F CFA",
+   "650 F CFA",
+   "600 F CFA"
+  ],
+  "reponse": 2,
+  "explication": "(50 000 + 210 000) / 400.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-166",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La méthode PEPS de valorisation des stocks suppose que :",
+  "choix": [
+   "tous les articles restent en stock",
+   "les prix sont nuls",
+   "les derniers articles entrés sortent les premiers",
+   "les articles entrés les premiers sortent les premiers"
+  ],
+  "reponse": 3,
+  "explication": "PEPS signifie premier entré, premier sorti.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-167",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Une provision comptable est constituée pour :",
+  "choix": [
+   "supprimer une dette",
+   "enregistrer une vente certaine encaissée",
+   "couvrir une perte ou une charge probable",
+   "augmenter le capital"
+  ],
+  "reponse": 2,
+  "explication": "C'est l'application du principe de prudence.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-168",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le principe de prudence en comptabilité conduit à :",
+  "choix": [
+   "enregistrer dès maintenant tous les profits que l'on espère réaliser plus tard",
+   "ne pas anticiper les profits mais prendre en compte les pertes probables",
+   "ignorer les risques",
+   "doubler les produits"
+  ],
+  "reponse": 1,
+  "explication": "Il évite de surestimer la situation.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-169",
+  "matiere": "fin",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Un journal comptable enregistre les opérations :",
+  "choix": [
+   "dans l'ordre chronologique",
+   "sans montant",
+   "par ordre alphabétique des salariés",
+   "seulement en fin de décennie"
+  ],
+  "reponse": 0,
+  "explication": "Le grand livre les reprend compte par compte.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-170",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La balance des comptes permet notamment de vérifier :",
+  "choix": [
+   "le taux de change",
+   "l'égalité des totaux des débits et des crédits",
+   "la liste des clients absents aux réunions",
+   "la production agricole"
+  ],
+  "reponse": 1,
+  "explication": "Elle reprend tous les comptes du grand livre.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-171",
+  "matiere": "fin",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Dans une feuille de paie, le salaire net s'obtient en retranchant du salaire brut :",
+  "choix": [
+   "les retenues à la charge du salarié",
+   "les ventes de l'entreprise",
+   "le capital social",
+   "les seules charges patronales dues par l'employeur"
+  ],
+  "reponse": 0,
+  "explication": "Cotisations et impôt du salarié sont déduits.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-172",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le seuil de rentabilité en volume, avec 900 000 F CFA de charges fixes et une marge unitaire sur coût variable de 1 500 F CFA, est de :",
+  "choix": [
+   "1 350 unités",
+   "60 unités",
+   "600 unités",
+   "900 unités"
+  ],
+  "reponse": 2,
+  "explication": "900 000 divisé par 1 500.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-173",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel capital placé à intérêt simple de 5 % par an rapporte 15 000 F CFA en un an ?",
+  "choix": [
+   "150 000 F CFA",
+   "75 000 F CFA",
+   "750 000 F CFA",
+   "300 000 F CFA"
+  ],
+  "reponse": 3,
+  "explication": "15 000 divisé par 0,05.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-174",
+  "matiere": "fin",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Une somme de 90 000 F CFA est partagée proportionnellement à 2, 3 et 4. La plus grande part est de :",
+  "choix": [
+   "20 000 F CFA",
+   "45 000 F CFA",
+   "40 000 F CFA",
+   "30 000 F CFA"
+  ],
+  "reponse": 2,
+  "explication": "Chaque part unitaire vaut 10 000 F CFA.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-175",
+  "matiere": "fin",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Les recettes d'une commune sont de 80 millions et ses dépenses de 92 millions de F CFA. Son solde est :",
+  "choix": [
+   "un excédent de 12 millions",
+   "un déficit de 172 millions",
+   "nul",
+   "un déficit de 12 millions"
+  ],
+  "reponse": 3,
+  "explication": "80 moins 92.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-176",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Un budget de 40 millions de F CFA est exécuté à hauteur de 34 millions. Le taux d'exécution est de :",
+  "choix": [
+   "115 %",
+   "74 %",
+   "94 %",
+   "85 %"
+  ],
+  "reponse": 3,
+  "explication": "34 divisé par 40.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-177",
+  "matiere": "fin",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Une dépense augmente de 50 000 à 60 000 F CFA. Son taux d'augmentation est de :",
+  "choix": [
+   "20 %",
+   "16 %",
+   "25 %",
+   "10 %"
+  ],
+  "reponse": 0,
+  "explication": "10 000 rapporté à 50 000.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-178",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La pression fiscale d'un pays se mesure généralement par le rapport :",
+  "choix": [
+   "des recettes fiscales au produit intérieur brut",
+   "des exportations de biens aux importations",
+   "de la dette à la population",
+   "des salaires au capital"
+  ],
+  "reponse": 0,
+  "explication": "Elle s'exprime en pourcentage du PIB.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-179",
+  "matiere": "fin",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Un PIB de 10 000 milliards et des recettes fiscales de 1 700 milliards de F CFA donnent une pression fiscale de :",
+  "choix": [
+   "17 %",
+   "58 %",
+   "83 %",
+   "1,7 %"
+  ],
+  "reponse": 0,
+  "explication": "1 700 divisé par 10 000.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "fin-180",
+  "matiere": "fin",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Un dépôt à vue est une somme :",
+  "choix": [
+   "que le déposant peut retirer à tout moment",
+   "bloquée pour dix ans",
+   "due au titre d'un impôt",
+   "que la banque n'est jamais tenue de rendre"
+  ],
+  "reponse": 0,
+  "explication": "Le dépôt à terme est, lui, bloqué pour une durée convenue.",
   "source": "",
   "verifie_le": "2027-01-01"
  }

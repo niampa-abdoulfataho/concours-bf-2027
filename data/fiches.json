@@ -533,5 +533,114 @@
    "XIXe et XXe siècles : Hegel, Marx, Nietzsche, Sartre, Beauvoir, Arendt.",
    "Afrique : Cheikh Anta Diop, Fanon, Paulin Hountondji."
   ]
+ },
+ {
+  "matiere": "droit",
+  "titre": "Loi de finances et textes budgétaires (LOLF 2015)",
+  "points": [
+   "Loi organique n°073-2015/CNT : trois catégories de lois de finances (année, rectificative, règlement).",
+   "La loi de règlement arrête les comptes définitifs d'un exercice.",
+   "L'exercice budgétaire correspond à l'année civile.",
+   "Le ministre chargé des finances est ordonnateur principal unique des recettes du budget général.",
+   "La Cour des comptes juge les comptes des comptables publics et certifie les comptes de l'État."
+  ]
+ },
+ {
+  "matiere": "droit",
+  "titre": "Fonction publique d'État (loi n°081-2015/CNT)",
+  "points": [
+   "Stage probatoire d'une année au moins, prorogeable une seule fois.",
+   "Positions : activité, mise à disposition, détachement, disponibilité, sous les drapeaux.",
+   "Sanctions : avertissement, exclusion temporaire (30 jours au plus), retard d'avancement, abaissement d'échelon, révocation.",
+   "Congé annuel : 30 jours consécutifs pour onze mois de service.",
+   "Catégories : P, A, B, C, D et E."
+  ]
+ },
+ {
+  "matiere": "fin",
+  "titre": "Les principes budgétaires",
+  "points": [
+   "Annualité : l'autorisation vaut pour un an.",
+   "Unité : recettes et dépenses dans un document d'ensemble.",
+   "Universalité : pas de compensation ni d'affectation, sauf exceptions prévues.",
+   "Spécialité : les crédits ont une destination déterminée.",
+   "Sincérité : les prévisions sont établies honnêtement."
+  ]
+ },
+ {
+  "matiere": "fin",
+  "titre": "Calculs utiles : TVA, intérêts, seuil de rentabilité",
+  "points": [
+   "TTC = HT × 1,18 avec la TVA à 18 % ; HT = TTC ÷ 1,18.",
+   "Intérêt simple : capital × taux × durée en années.",
+   "Intérêt composé : capital × (1 + taux) puissance nombre d'années.",
+   "Seuil de rentabilité = charges fixes ÷ taux de marge sur coût variable.",
+   "Taux de variation = (valeur finale - valeur initiale) ÷ valeur initiale."
+  ]
+ },
+ {
+  "matiere": "ped",
+  "titre": "Les trois formes d'évaluation",
+  "points": [
+   "Diagnostique : avant l'apprentissage, pour connaître les acquis.",
+   "Formative : pendant, pour repérer et corriger les difficultés.",
+   "Sommative : à la fin, pour faire le bilan.",
+   "Validité : on mesure bien ce qu'on veut mesurer. Fidélité : résultats stables d'un correcteur à l'autre."
+  ]
+ },
+ {
+  "matiere": "ped",
+  "titre": "Grands courants et auteurs",
+  "points": [
+   "Behaviorisme (Pavlov, Skinner) : stimulus, réponse, renforcement.",
+   "Constructivisme (Piaget) : assimilation, accommodation, stades du développement.",
+   "Socioconstructivisme (Vygotsky) : interactions, zone proximale de développement.",
+   "Éducation nouvelle : Dewey, Decroly, Freinet, Montessori.",
+   "Bandura : apprentissage par observation et sentiment d'efficacité personnelle."
+  ]
+ },
+ {
+  "matiere": "san",
+  "titre": "Prévention des maladies : l'essentiel",
+  "points": [
+   "Primaire : empêcher la maladie (vaccin, hygiène, moustiquaire).",
+   "Secondaire : dépister tôt. Tertiaire : limiter les séquelles.",
+   "Paludisme : anophèle femelle, parasite Plasmodium. Dengue : moustiques Aedes.",
+   "Diarrhées : eau potable, lavage des mains, latrines ; réhydratation par les SRO.",
+   "Les antibiotiques n'agissent pas contre les virus."
+  ]
+ },
+ {
+  "matiere": "san",
+  "titre": "Premiers secours",
+  "points": [
+   "Ne respire pas : alerter et commencer les compressions thoraciques (100 à 120 par minute chez l'adulte).",
+   "Inconsciente mais respire, sans traumatisme suspecté : position latérale de sécurité.",
+   "Saignement abondant : compression directe.",
+   "Brûlure simple : refroidir à l'eau fraîche.",
+   "Morsure de serpent : calmer, immobiliser, évacuer ; ni incision ni aspiration."
+  ]
+ },
+ {
+  "matiere": "sci",
+  "titre": "Formules de physique à connaître",
+  "points": [
+   "v = d ÷ t ; 1 m/s = 3,6 km/h.",
+   "P = m × g (poids) ; ρ = m ÷ V (masse volumique) ; p = F ÷ S (pression).",
+   "U = R × I ; puissance P = U × I ; énergie E = P × t.",
+   "Série : R = R1 + R2 ; parallèle : 1/R = 1/R1 + 1/R2.",
+   "f = 1 ÷ T ; longueur d'onde = vitesse ÷ fréquence."
+  ]
+ },
+ {
+  "matiere": "sci",
+  "titre": "Cellule et reproduction",
+  "points": [
+   "La cellule est l'unité de base du vivant ; le noyau porte l'ADN.",
+   "Mitochondries : respiration cellulaire. Chloroplastes : photosynthèse.",
+   "Mitose : deux cellules identiques. Méiose : gamètes avec moitié moins de chromosomes.",
+   "Espèce humaine : 46 chromosomes par cellule, 23 par gamète.",
+   "Fleur : étamine (mâle), pistil (femelle) ; l'ovaire devient le fruit, l'ovule la graine."
+  ]
  }
 ]

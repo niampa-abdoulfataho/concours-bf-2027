@@ -78,6 +78,24 @@ def valider_questions(questions: list[dict]) -> list[str]:
     return erreurs
 
 
+def biais_longueur(questions: list, seuil: float = 0.4, effectif_min: int = 30) -> list[str]:
+    """Refuse une banque où la bonne réponse est trop souvent le choix le plus long (devinable)."""
+    if not isinstance(questions, list) or len(questions) < effectif_min:
+        return []
+    total = longues = 0
+    for q in questions:
+        try:
+            tailles = [len(c.strip()) for c in q["choix"]]
+            bonne = tailles.pop(q["reponse"])
+            longues += bonne > max(tailles)
+            total += 1
+        except (KeyError, TypeError, IndexError, AttributeError, ValueError):
+            continue  # question mal formée : déjà signalée par valider_questions
+    if total and longues / total > seuil:
+        return [f"biais de longueur : la bonne réponse est la plus longue dans {longues / total:.0%} des cas"]
+    return []
+
+
 def valider_fiches(fiches) -> list[str]:
     if not isinstance(fiches, list):
         return ["ce n'est pas une liste"]
@@ -148,6 +166,7 @@ def valider_dossier(racine: Path) -> list[str]:
         if questions is None:
             continue
         signaler(chemin, valider_questions(questions))
+        signaler(chemin, biais_longueur(questions))
         if chemin.stem not in MATIERES:
             signaler(chemin, ["nom de fichier inconnu"])
         if isinstance(questions, list):
@@ -164,6 +183,7 @@ def valider_dossier(racine: Path) -> list[str]:
             if not date_valide(actu.get("mis_a_jour")):
                 signaler(chemin, ["mis_a_jour doit être une date AAAA-MM-JJ"])
             signaler(chemin, valider_questions(actu["questions"]))
+            signaler(chemin, biais_longueur(actu["questions"]))
             if any(isinstance(q, dict) and q.get("matiere") != "actu" for q in actu["questions"]):
                 signaler(chemin, ["chaque question doit avoir la matiere « actu »"])
             toutes.extend(actu["questions"])

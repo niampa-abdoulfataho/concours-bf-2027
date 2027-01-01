@@ -546,5 +546,2772 @@
   "explication": "Dans l'ADN, A s'associe à T et C à G ; l'uracile appartient à l'ARN.",
   "source": "",
   "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-031",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Un véhicule parcourt 150 km en 2 h. Quelle est sa vitesse moyenne ?",
+  "choix": [
+   "75 km/h",
+   "152 km/h",
+   "50 km/h",
+   "300 km/h"
+  ],
+  "reponse": 0,
+  "explication": "v = d / t = 150 / 2.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-032",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quelle distance parcourt en 3 h un cycliste roulant à 18 km/h ?",
+  "choix": [
+   "21 km",
+   "48 km",
+   "6 km",
+   "54 km"
+  ],
+  "reponse": 3,
+  "explication": "d = v × t = 18 × 3.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-033",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Une vitesse de 72 km/h correspond en m/s à :",
+  "choix": [
+   "20 m/s",
+   "72 m/s",
+   "12 m/s",
+   "259,2 m/s"
+  ],
+  "reponse": 0,
+  "explication": "On divise par 3,6.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-034",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Une vitesse de 15 m/s correspond en km/h à :",
+  "choix": [
+   "4,2 km/h",
+   "150 km/h",
+   "36 km/h",
+   "54 km/h"
+  ],
+  "reponse": 3,
+  "explication": "On multiplie par 3,6.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-035",
+  "matiere": "sci",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Un mobile passe de 5 m/s à 25 m/s en 4 s. Son accélération moyenne est :",
+  "choix": [
+   "5 m/s²",
+   "6,25 m/s²",
+   "80 m/s²",
+   "7,5 m/s²"
+  ],
+  "reponse": 0,
+  "explication": "a = Δv / Δt = 20 / 4.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-036",
+  "matiere": "sci",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle force donne une accélération de 3 m/s² à un corps de 8 kg ?",
+  "choix": [
+   "11 N",
+   "24 N",
+   "2,7 N",
+   "5 N"
+  ],
+  "reponse": 1,
+  "explication": "F = m × a.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-037",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Sur la Lune, où g vaut environ 1,6 N/kg, quel est le poids d'une masse de 50 kg ?",
+  "choix": [
+   "31,25 N",
+   "80 N",
+   "51,6 N",
+   "500 N"
+  ],
+  "reponse": 1,
+  "explication": "P = m × g.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-038",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Un objet pèse 120 N là où g = 10 N/kg. Quelle est sa masse ?",
+  "choix": [
+   "110 kg",
+   "12 kg",
+   "130 kg",
+   "1200 kg"
+  ],
+  "reponse": 1,
+  "explication": "m = P / g.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-039",
+  "matiere": "sci",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Un moteur fournit un travail de 6 000 J en 20 s. Sa puissance est :",
+  "choix": [
+   "6020 W",
+   "300 W",
+   "30 W",
+   "120 000 W"
+  ],
+  "reponse": 1,
+  "explication": "P = W / t.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-040",
+  "matiere": "sci",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle est l'énergie potentielle de pesanteur d'une masse de 4 kg élevée de 5 m ? (g = 10 N/kg)",
+  "choix": [
+   "20 J",
+   "50 J",
+   "200 J",
+   "2000 J"
+  ],
+  "reponse": 2,
+  "explication": "Ep = m g h.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-041",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Une force de 300 N s'exerce sur une surface de 2 m². La pression est :",
+  "choix": [
+   "302 Pa",
+   "600 Pa",
+   "150 Pa",
+   "298 Pa"
+  ],
+  "reponse": 2,
+  "explication": "p = F / S.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-042",
+  "matiere": "sci",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle est la pression due à 10 m d'eau ? (masse volumique 1 000 kg/m³, g = 10 N/kg)",
+  "choix": [
+   "10 000 Pa",
+   "1000 Pa",
+   "1 000 000 Pa",
+   "100 000 Pa"
+  ],
+  "reponse": 3,
+  "explication": "p = ρ g h.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-043",
+  "matiere": "sci",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel est le moment d'une force de 40 N dont la droite d'action est à 0,5 m de l'axe ?",
+  "choix": [
+   "40,5 N·m",
+   "80 N·m",
+   "20 N·m",
+   "39,5 N·m"
+  ],
+  "reponse": 2,
+  "explication": "M = F × d.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-044",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Un bloc de 2 m³ a une masse de 5 000 kg. Sa masse volumique est :",
+  "choix": [
+   "4998 kg/m³",
+   "250 kg/m³",
+   "10 000 kg/m³",
+   "2500 kg/m³"
+  ],
+  "reponse": 3,
+  "explication": "ρ = m / V.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-045",
+  "matiere": "sci",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La quantité de mouvement d'un corps de 6 kg se déplaçant à 4 m/s vaut :",
+  "choix": [
+   "48 kg·m/s",
+   "1,5 kg·m/s",
+   "24 kg·m/s",
+   "10 kg·m/s"
+  ],
+  "reponse": 2,
+  "explication": "p = m v.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-046",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quelle est la résistance d'un dipôle traversé par 0,5 A sous 12 V ?",
+  "choix": [
+   "6 Ω",
+   "11,5 Ω",
+   "12,5 Ω",
+   "24 Ω"
+  ],
+  "reponse": 3,
+  "explication": "R = U / I.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-047",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Une lampe sous 12 V a une résistance de 48 Ω. Quelle intensité la traverse ?",
+  "choix": [
+   "0,25 A",
+   "4 A",
+   "36 A",
+   "576 A"
+  ],
+  "reponse": 0,
+  "explication": "I = U / R.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-048",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Deux résistances de 30 Ω et 50 Ω sont en série. La résistance équivalente vaut :",
+  "choix": [
+   "18,75 Ω",
+   "20 Ω",
+   "1500 Ω",
+   "80 Ω"
+  ],
+  "reponse": 3,
+  "explication": "En série on additionne.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-049",
+  "matiere": "sci",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Deux résistances de 60 Ω et 30 Ω sont montées en parallèle. La résistance équivalente vaut :",
+  "choix": [
+   "30 Ω",
+   "20 Ω",
+   "45 Ω",
+   "90 Ω"
+  ],
+  "reponse": 1,
+  "explication": "R = R1 R2 / (R1 + R2).",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-050",
+  "matiere": "sci",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Trois résistances de 90 Ω montées en parallèle équivalent à :",
+  "choix": [
+   "270 Ω",
+   "30 Ω",
+   "45 Ω",
+   "90 Ω"
+  ],
+  "reponse": 1,
+  "explication": "R / 3 pour trois résistances égales.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-051",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Un appareil de 100 W fonctionne pendant 5 h. L'énergie consommée est :",
+  "choix": [
+   "0,5 kWh",
+   "20 kWh",
+   "5 kWh",
+   "500 kWh"
+  ],
+  "reponse": 0,
+  "explication": "E = P × t = 500 Wh.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-052",
+  "matiere": "sci",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle intensité traverse un appareil de 1 100 W alimenté sous 220 V (résistif) ?",
+  "choix": [
+   "0,2 A",
+   "50 A",
+   "2,5 A",
+   "5 A"
+  ],
+  "reponse": 3,
+  "explication": "I = P / U.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-053",
+  "matiere": "sci",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle charge électrique transporte un courant de 2 A pendant 30 s ?",
+  "choix": [
+   "28 C",
+   "15 C",
+   "60 C",
+   "32 C"
+  ],
+  "reponse": 2,
+  "explication": "Q = I × t.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-054",
+  "matiere": "sci",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle puissance dissipe une résistance de 10 Ω parcourue par 3 A ?",
+  "choix": [
+   "90 W",
+   "13 W",
+   "900 W",
+   "30 W"
+  ],
+  "reponse": 0,
+  "explication": "P = R I².",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-055",
+  "matiere": "sci",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Un transformateur idéal a 500 spires au primaire et 50 au secondaire. Sous 220 V au primaire, la tension au secondaire est :",
+  "choix": [
+   "2200 V",
+   "11 V",
+   "22 V",
+   "440 V"
+  ],
+  "reponse": 2,
+  "explication": "U2 = U1 × N2 / N1.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-056",
+  "matiere": "sci",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle est la vergence d'une lentille convergente de distance focale 0,25 m ?",
+  "choix": [
+   "4 δ",
+   "2,5 δ",
+   "0,25 δ",
+   "40 δ"
+  ],
+  "reponse": 0,
+  "explication": "C = 1 / f.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-057",
+  "matiere": "sci",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle est la fréquence d'un signal de période 0,004 s ?",
+  "choix": [
+   "25 Hz",
+   "4 Hz",
+   "250 Hz",
+   "2500 Hz"
+  ],
+  "reponse": 2,
+  "explication": "f = 1 / T.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-058",
+  "matiere": "sci",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Une onde de fréquence 200 Hz se propage à 340 m/s. Sa longueur d'onde est :",
+  "choix": [
+   "0,59 m",
+   "1,7 m",
+   "68 000 m",
+   "540 m"
+  ],
+  "reponse": 1,
+  "explication": "λ = v / f.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-059",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Le son se propage à 340 m/s. On entend le tonnerre 5 s après l'éclair. L'orage est à environ :",
+  "choix": [
+   "1700 m",
+   "345 m",
+   "3400 m",
+   "68 m"
+  ],
+  "reponse": 0,
+  "explication": "d = v × t.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-060",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Un rayon frappe un miroir plan avec un angle d'incidence de 35°. L'angle de réflexion est :",
+  "choix": [
+   "70 °",
+   "145 °",
+   "55 °",
+   "35 °"
+  ],
+  "reponse": 3,
+  "explication": "Les angles d'incidence et de réflexion sont égaux.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-061",
+  "matiere": "sci",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle est la masse de 3 mol de dioxyde de carbone (CO2, M = 44 g/mol) ?",
+  "choix": [
+   "47 g",
+   "264 g",
+   "14,67 g",
+   "132 g"
+  ],
+  "reponse": 3,
+  "explication": "m = n × M.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-062",
+  "matiere": "sci",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle est la masse de 2,5 mol de méthane (CH4, M = 16 g/mol) ?",
+  "choix": [
+   "40 g",
+   "18,5 g",
+   "6,4 g",
+   "80 g"
+  ],
+  "reponse": 0,
+  "explication": "m = n × M.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-063",
+  "matiere": "sci",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle est la masse de 0,5 mol de glucose (C6H12O6, M = 180 g/mol) ?",
+  "choix": [
+   "180,5 g",
+   "180 g",
+   "90 g",
+   "360 g"
+  ],
+  "reponse": 2,
+  "explication": "m = n × M.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-064",
+  "matiere": "sci",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle est la masse de 0,2 mol de hydroxyde de sodium (NaOH, M = 40 g/mol) ?",
+  "choix": [
+   "40,2 g",
+   "8 g",
+   "200 g",
+   "16 g"
+  ],
+  "reponse": 1,
+  "explication": "m = n × M.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-065",
+  "matiere": "sci",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle est la masse molaire du dioxyde de carbone ? (C = 12 g/mol, O = 16 g/mol)",
+  "choix": [
+   "40 g/mol",
+   "56 g/mol",
+   "44 g/mol",
+   "28 g/mol"
+  ],
+  "reponse": 2,
+  "explication": "12 + 2 × 16.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-066",
+  "matiere": "sci",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle est la masse molaire du méthane CH4 ? (C = 12 g/mol, H = 1 g/mol)",
+  "choix": [
+   "16 g/mol",
+   "13 g/mol",
+   "48 g/mol",
+   "52 g/mol"
+  ],
+  "reponse": 0,
+  "explication": "12 + 4 × 1.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-067",
+  "matiere": "sci",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle est la concentration molaire d'une solution contenant 0,5 mol de soluté dans 2 L ?",
+  "choix": [
+   "2,5 mol/L",
+   "1 mol/L",
+   "4 mol/L",
+   "0,25 mol/L"
+  ],
+  "reponse": 3,
+  "explication": "c = n / V.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-068",
+  "matiere": "sci",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "On dissout 20 g de sel dans de l'eau pour obtenir 0,5 L de solution. La concentration massique est :",
+  "choix": [
+   "10 g/L",
+   "40 g/L",
+   "20,5 g/L",
+   "100 g/L"
+  ],
+  "reponse": 1,
+  "explication": "Cm = m / V.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-069",
+  "matiere": "sci",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel volume occupent 2 mol d'un gaz dans des conditions où le volume molaire est 22,4 L/mol ?",
+  "choix": [
+   "44,8 L",
+   "20,4 L",
+   "11,2 L",
+   "24,4 L"
+  ],
+  "reponse": 0,
+  "explication": "V = n × Vm.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-070",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Combien de neutrons contient un noyau de sodium de numéro atomique 11 et de nombre de masse 23 ?",
+  "choix": [
+   "23",
+   "12",
+   "11",
+   "34"
+  ],
+  "reponse": 1,
+  "explication": "N = A - Z.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-071",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Un atome de numéro atomique 17 neutre possède combien d'électrons ?",
+  "choix": [
+   "18",
+   "17",
+   "35",
+   "7"
+  ],
+  "reponse": 1,
+  "explication": "Un atome neutre a autant d'électrons que de protons.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-072",
+  "matiere": "sci",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "On dilue 10 mL d'une solution à 2 mol/L jusqu'à 100 mL. La nouvelle concentration est :",
+  "choix": [
+   "2 mol/L",
+   "0,02 mol/L",
+   "0,2 mol/L",
+   "20 mol/L"
+  ],
+  "reponse": 2,
+  "explication": "c1 V1 = c2 V2.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-073",
+  "matiere": "sci",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Une bactérie se divise toutes les 20 minutes. Combien de bactéries obtient-on à partir d'une seule après 1 heure ?",
+  "choix": [
+   "60",
+   "3",
+   "8",
+   "6"
+  ],
+  "reponse": 2,
+  "explication": "Trois divisions : 2 × 2 × 2.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-074",
+  "matiere": "sci",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Dans un croisement Aa × Aa, quelle proportion de descendants est attendue avec le phénotype récessif ?",
+  "choix": [
+   "75 %",
+   "100 %",
+   "50 %",
+   "25 %"
+  ],
+  "reponse": 3,
+  "explication": "Un quart des descendants est aa.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-075",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Une cellule humaine non sexuelle contient normalement combien de chromosomes ?",
+  "choix": [
+   "92",
+   "46",
+   "44",
+   "23"
+  ],
+  "reponse": 1,
+  "explication": "Soit 23 paires.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-076",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Combien de chromosomes contient un gamète humain normal ?",
+  "choix": [
+   "23",
+   "46",
+   "92",
+   "22"
+  ],
+  "reponse": 0,
+  "explication": "Les gamètes sont haploïdes.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-077",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quelle est l'unité du travail et de l'énergie dans le Système international ?",
+  "choix": [
+   "Le pascal",
+   "Le joule",
+   "Le watt",
+   "Le newton"
+  ],
+  "reponse": 1,
+  "explication": "1 J = 1 N·m.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-078",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quelle est l'unité de la puissance ?",
+  "choix": [
+   "Le newton",
+   "Le joule",
+   "Le volt",
+   "Le watt"
+  ],
+  "reponse": 3,
+  "explication": "1 W = 1 J/s.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-079",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quelle est l'unité de la pression dans le Système international ?",
+  "choix": [
+   "Le hertz",
+   "Le joule",
+   "Le newton",
+   "Le pascal"
+  ],
+  "reponse": 3,
+  "explication": "1 Pa = 1 N/m².",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-080",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quelle est l'unité de la tension électrique ?",
+  "choix": [
+   "Le watt",
+   "Le volt",
+   "L'ohm",
+   "L'ampère"
+  ],
+  "reponse": 1,
+  "explication": "Symbole V.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-081",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quelle est l'unité de l'intensité du courant électrique ?",
+  "choix": [
+   "Le coulomb",
+   "Le volt",
+   "L'ohm",
+   "L'ampère"
+  ],
+  "reponse": 3,
+  "explication": "Symbole A.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-082",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quelle est l'unité de la résistance électrique ?",
+  "choix": [
+   "Le volt",
+   "L'ampère",
+   "Le henry",
+   "L'ohm"
+  ],
+  "reponse": 3,
+  "explication": "Symbole Ω.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-083",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel appareil mesure une tension électrique ?",
+  "choix": [
+   "Le voltmètre, branché en dérivation",
+   "L'ampèremètre, branché en série",
+   "Le baromètre",
+   "Le dynamomètre"
+  ],
+  "reponse": 0,
+  "explication": "Il se place aux bornes du dipôle.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-084",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel instrument mesure l'intensité d'une force ?",
+  "choix": [
+   "La balance de Roberval",
+   "Le thermomètre",
+   "Le voltmètre",
+   "Le dynamomètre"
+  ],
+  "reponse": 3,
+  "explication": "Son ressort s'allonge avec la force.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-085",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Quel instrument mesure la pression atmosphérique ?",
+  "choix": [
+   "Le pluviomètre",
+   "L'hygromètre",
+   "L'anémomètre",
+   "Le baromètre"
+  ],
+  "reponse": 3,
+  "explication": "L'anémomètre mesure la vitesse du vent.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-086",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La masse d'un corps :",
+  "choix": [
+   "devient nulle sur la Lune",
+   "reste la même sur la Terre et sur la Lune",
+   "se mesure en newtons",
+   "varie avec l'altitude comme le poids"
+  ],
+  "reponse": 1,
+  "explication": "Le poids, lui, dépend de g.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-087",
+  "matiere": "sci",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Selon le principe d'inertie, un corps soumis à des forces qui se compensent :",
+  "choix": [
+   "s'arrête nécessairement",
+   "tourne en rond",
+   "reste au repos ou en mouvement rectiligne uniforme",
+   "accélère toujours"
+  ],
+  "reponse": 2,
+  "explication": "Première loi de Newton.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-088",
+  "matiere": "sci",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Selon le principe des actions réciproques, les forces d'interaction entre deux corps sont :",
+  "choix": [
+   "de même valeur et de sens opposés",
+   "toujours nulles",
+   "de valeurs différentes selon la masse",
+   "de même sens"
+  ],
+  "reponse": 0,
+  "explication": "Troisième loi de Newton.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-089",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La poussée d'Archimède est :",
+  "choix": [
+   "une tension électrique",
+   "une force dirigée vers le centre de la Terre",
+   "un frottement solide",
+   "une force verticale vers le haut exercée par un fluide sur un corps immergé"
+  ],
+  "reponse": 3,
+  "explication": "Elle égale le poids du fluide déplacé.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-090",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Un corps flotte sur l'eau si sa masse volumique moyenne est :",
+  "choix": [
+   "supérieure à celle de l'eau",
+   "sans rapport avec le phénomène",
+   "inférieure à celle de l'eau",
+   "infinie"
+  ],
+  "reponse": 2,
+  "explication": "Le bois sec en est un exemple.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-091",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Le passage de l'état liquide à l'état gazeux s'appelle :",
+  "choix": [
+   "la fusion",
+   "la vaporisation",
+   "la solidification",
+   "la condensation"
+  ],
+  "reponse": 1,
+  "explication": "Ébullition et évaporation en sont deux formes.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-092",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Le passage de l'état solide à l'état liquide s'appelle :",
+  "choix": [
+   "la fusion",
+   "la solidification",
+   "la vaporisation",
+   "la sublimation"
+  ],
+  "reponse": 0,
+  "explication": "La glace fond à 0 °C à pression normale.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-093",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Le passage direct de l'état solide à l'état gazeux est :",
+  "choix": [
+   "la liquéfaction",
+   "la sublimation",
+   "la fusion",
+   "la dissolution"
+  ],
+  "reponse": 1,
+  "explication": "La neige carbonique en est un exemple.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-094",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "À la pression atmosphérique normale, l'eau pure bout à :",
+  "choix": [
+   "212 °C",
+   "100 °C",
+   "0 °C",
+   "50 °C"
+  ],
+  "reponse": 1,
+  "explication": "Elle gèle à 0 °C.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-095",
+  "matiere": "sci",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le zéro absolu correspond environ à :",
+  "choix": [
+   "0 °C",
+   "-373 °C",
+   "-273 °C",
+   "-100 °C"
+  ],
+  "reponse": 2,
+  "explication": "C'est 0 kelvin.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-096",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Le transfert de chaleur à travers une barre métallique se fait principalement par :",
+  "choix": [
+   "évaporation",
+   "rayonnement",
+   "convection",
+   "conduction"
+  ],
+  "reponse": 3,
+  "explication": "La chaleur se propage de proche en proche sans déplacement de matière.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-097",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La chaleur du Soleil nous parvient à travers le vide par :",
+  "choix": [
+   "conduction",
+   "ébullition",
+   "convection",
+   "rayonnement"
+  ],
+  "reponse": 3,
+  "explication": "Aucun support matériel n'est nécessaire.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-098",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Dans quel milieu le son ne peut-il pas se propager ?",
+  "choix": [
+   "L'air",
+   "Le vide",
+   "L'eau",
+   "L'acier"
+  ],
+  "reponse": 1,
+  "explication": "Le son a besoin d'un support matériel.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-099",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La lumière se propage dans un milieu homogène et transparent :",
+  "choix": [
+   "en ligne droite",
+   "en zigzag",
+   "en cercle",
+   "seulement la nuit"
+  ],
+  "reponse": 0,
+  "explication": "C'est la propagation rectiligne.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-100",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La décomposition de la lumière blanche par un prisme montre qu'elle :",
+  "choix": [
+   "est d'une seule couleur",
+   "est formée de plusieurs couleurs",
+   "est un son",
+   "n'a pas de couleur possible"
+  ],
+  "reponse": 1,
+  "explication": "C'est la dispersion, comme dans l'arc-en-ciel.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-101",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Lors d'une éclipse de Soleil :",
+  "choix": [
+   "Mars masque le Soleil",
+   "la Lune se place entre la Terre et le Soleil",
+   "le Soleil passe entre la Terre et la Lune",
+   "la Terre se place entre le Soleil et la Lune"
+  ],
+  "reponse": 1,
+  "explication": "L'éclipse de Lune correspond au cas où la Terre est au milieu.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-102",
+  "matiere": "sci",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Une lentille convergente a la propriété de :",
+  "choix": [
+   "les absorber entièrement",
+   "les colorer en noir",
+   "rapprocher vers un foyer des rayons parallèles à son axe",
+   "les écarter"
+  ],
+  "reponse": 2,
+  "explication": "Elle est plus épaisse au centre.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-103",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Un matériau conducteur d'électricité est par exemple :",
+  "choix": [
+   "le cuivre",
+   "le verre",
+   "le plastique",
+   "le bois sec"
+  ],
+  "reponse": 0,
+  "explication": "Les métaux conduisent le courant.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-104",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Dans un circuit en série, si une lampe est dévissée :",
+  "choix": [
+   "les autres s'éteignent",
+   "les autres brillent davantage",
+   "rien ne change",
+   "le générateur se recharge"
+  ],
+  "reponse": 0,
+  "explication": "Le circuit est ouvert.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-105",
+  "matiere": "sci",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La loi des nœuds énonce que la somme des intensités qui arrivent à un nœud :",
+  "choix": [
+   "est égale à la somme de celles qui en partent",
+   "est nulle pour chaque branche",
+   "est toujours doublée",
+   "dépend de la couleur des fils"
+  ],
+  "reponse": 0,
+  "explication": "Conservation de la charge.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-106",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Un fusible sert à :",
+  "choix": [
+   "stocker l'énergie",
+   "couper le circuit en cas d'intensité excessive",
+   "augmenter la tension",
+   "produire de la lumière"
+  ],
+  "reponse": 1,
+  "explication": "Il protège l'installation.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-107",
+  "matiere": "sci",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Un courant alternatif se caractérise par :",
+  "choix": [
+   "un sens qui change périodiquement",
+   "l'absence de fréquence",
+   "un sens constant",
+   "une intensité toujours nulle"
+  ],
+  "reponse": 0,
+  "explication": "Celui du secteur est alternatif.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-108",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Laquelle de ces sources d'énergie est renouvelable ?",
+  "choix": [
+   "Le gaz naturel",
+   "Le charbon",
+   "L'énergie solaire",
+   "Le pétrole"
+  ],
+  "reponse": 2,
+  "explication": "Les combustibles fossiles s'épuisent.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-109",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Un panneau photovoltaïque convertit :",
+  "choix": [
+   "l'électricité en pétrole",
+   "le vent en eau",
+   "la chaleur en son",
+   "l'énergie lumineuse en énergie électrique"
+  ],
+  "reponse": 3,
+  "explication": "Le panneau solaire thermique, lui, chauffe un fluide.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-110",
+  "matiere": "sci",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Un générateur de centrale hydroélectrique convertit surtout :",
+  "choix": [
+   "la lumière en chaleur",
+   "l'énergie nucléaire en son",
+   "l'électricité en eau",
+   "l'énergie mécanique en énergie électrique"
+  ],
+  "reponse": 3,
+  "explication": "La chute d'eau fait tourner la turbine.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-111",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Un atome est constitué :",
+  "choix": [
+   "de photons seulement",
+   "d'un noyau entouré d'électrons",
+   "d'une molécule entourée d'eau",
+   "de cellules"
+  ],
+  "reponse": 1,
+  "explication": "Le noyau contient protons et neutrons.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-112",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La charge électrique d'un électron est :",
+  "choix": [
+   "négative",
+   "variable selon la température",
+   "positive",
+   "nulle"
+  ],
+  "reponse": 0,
+  "explication": "Le proton est positif, le neutron neutre.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-113",
+  "matiere": "sci",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Des isotopes sont des atomes qui ont :",
+  "choix": [
+   "le même nombre de neutrons seulement",
+   "des numéros atomiques différents et la même masse",
+   "le même nombre de protons mais des nombres de neutrons différents",
+   "aucun électron"
+  ],
+  "reponse": 2,
+  "explication": "Exemple : carbone 12 et carbone 14.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-114",
+  "matiere": "sci",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Un cation est un atome ou groupe d'atomes qui :",
+  "choix": [
+   "a gagné des électrons",
+   "est électriquement neutre",
+   "a perdu tous ses protons",
+   "a perdu un ou plusieurs électrons"
+  ],
+  "reponse": 3,
+  "explication": "Il porte une charge positive.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-115",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel est le symbole chimique du potassium ?",
+  "choix": [
+   "Pt",
+   "P",
+   "K",
+   "Po"
+  ],
+  "reponse": 2,
+  "explication": "Du latin kalium.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-116",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel est le symbole chimique de l'or ?",
+  "choix": [
+   "Ag",
+   "Au",
+   "Or",
+   "O"
+  ],
+  "reponse": 1,
+  "explication": "Du latin aurum.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-117",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel est le symbole chimique de l'argent ?",
+  "choix": [
+   "Au",
+   "Ar",
+   "At",
+   "Ag"
+  ],
+  "reponse": 3,
+  "explication": "Du latin argentum.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-118",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel est le symbole chimique du cuivre ?",
+  "choix": [
+   "C",
+   "Cr",
+   "Co",
+   "Cu"
+  ],
+  "reponse": 3,
+  "explication": "Du latin cuprum.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-119",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel est le symbole chimique du calcium ?",
+  "choix": [
+   "Cl",
+   "C",
+   "Ca",
+   "Cm"
+  ],
+  "reponse": 2,
+  "explication": "Métal alcalino-terreux.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-120",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quelle est la formule du chlorure de sodium, le sel de cuisine ?",
+  "choix": [
+   "Na2CO3",
+   "NaCl",
+   "KCl",
+   "NaOH"
+  ],
+  "reponse": 1,
+  "explication": "Un ion sodium pour un ion chlorure.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-121",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quelle est la formule du dioxyde de carbone ?",
+  "choix": [
+   "CH4",
+   "CO2",
+   "CO",
+   "C2O"
+  ],
+  "reponse": 1,
+  "explication": "Un carbone et deux oxygènes.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-122",
+  "matiere": "sci",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La formule de l'acide sulfurique est :",
+  "choix": [
+   "H2SO4",
+   "HNO3",
+   "HCl",
+   "H2CO3"
+  ],
+  "reponse": 0,
+  "explication": "Acide fort très corrosif.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-123",
+  "matiere": "sci",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La formule de l'acide chlorhydrique est :",
+  "choix": [
+   "NaOH",
+   "NH3",
+   "HCl",
+   "H2SO4"
+  ],
+  "reponse": 2,
+  "explication": "Chlorure d'hydrogène en solution.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-124",
+  "matiere": "sci",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La formule de l'ammoniac est :",
+  "choix": [
+   "CH4",
+   "NO2",
+   "NH3",
+   "N2"
+  ],
+  "reponse": 2,
+  "explication": "Un azote et trois hydrogènes.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-125",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Une solution de pH égal à 7 à 25 °C est :",
+  "choix": [
+   "acide",
+   "basique",
+   "saturée",
+   "neutre"
+  ],
+  "reponse": 3,
+  "explication": "En dessous de 7 elle est acide.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-126",
+  "matiere": "sci",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le produit de la réaction entre un acide fort et une base forte est :",
+  "choix": [
+   "du pétrole",
+   "du dioxygène et un métal",
+   "de l'eau et un sel",
+   "du dihydrogène uniquement"
+  ],
+  "reponse": 2,
+  "explication": "C'est une neutralisation.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-127",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Une combustion complète d'un hydrocarbure produit principalement :",
+  "choix": [
+   "du dioxyde de carbone et de l'eau",
+   "du dihydrogène et de l'ozone",
+   "du diazote et du sel",
+   "de l'or"
+  ],
+  "reponse": 0,
+  "explication": "Elle consomme du dioxygène.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-128",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Une combustion incomplète peut dégager un gaz très toxique :",
+  "choix": [
+   "le monoxyde de carbone",
+   "l'hélium",
+   "l'argon",
+   "le diazote"
+  ],
+  "reponse": 0,
+  "explication": "Il est incolore et inodore.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-129",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La rouille se forme sur le fer en présence :",
+  "choix": [
+   "d'huile",
+   "de dioxygène et d'eau",
+   "de vide",
+   "de diazote sec seulement"
+  ],
+  "reponse": 1,
+  "explication": "C'est une oxydation.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-130",
+  "matiere": "sci",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Lors d'une réaction chimique, la masse totale :",
+  "choix": [
+   "se conserve",
+   "double",
+   "disparaît",
+   "diminue toujours de moitié"
+  ],
+  "reponse": 0,
+  "explication": "Loi de Lavoisier.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-131",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Dans l'eau salée, le sel est :",
+  "choix": [
+   "le soluté",
+   "le solvant",
+   "le précipité",
+   "le filtrat"
+  ],
+  "reponse": 0,
+  "explication": "L'eau est le solvant.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-132",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Pour récupérer le sel dissous dans l'eau, on peut :",
+  "choix": [
+   "faire évaporer l'eau",
+   "décanter",
+   "utiliser un aimant",
+   "filtrer sur papier"
+  ],
+  "reponse": 0,
+  "explication": "La filtration ne retient pas les substances dissoutes.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-133",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel procédé sépare un solide en suspension d'un liquide ?",
+  "choix": [
+   "La fusion",
+   "L'ionisation",
+   "La filtration",
+   "La combustion"
+  ],
+  "reponse": 2,
+  "explication": "Le filtre retient les particules.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-134",
+  "matiere": "sci",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La distillation permet de séparer des liquides grâce à leurs différences de :",
+  "choix": [
+   "conductivité du verre",
+   "température d'ébullition",
+   "forme du récipient",
+   "couleur"
+  ],
+  "reponse": 1,
+  "explication": "On vaporise puis on condense.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-135",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quelle est l'unité de base de tout être vivant ?",
+  "choix": [
+   "L'organe",
+   "Le tissu",
+   "L'atome de fer",
+   "La cellule"
+  ],
+  "reponse": 3,
+  "explication": "C'est la théorie cellulaire.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-136",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quelle partie de la cellule contient l'essentiel de l'information génétique ?",
+  "choix": [
+   "Le noyau",
+   "La membrane",
+   "Le cytoplasme",
+   "La vacuole"
+  ],
+  "reponse": 0,
+  "explication": "L'ADN y est organisé en chromosomes.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-137",
+  "matiere": "sci",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quels organites sont le siège principal de la respiration cellulaire ?",
+  "choix": [
+   "Les mitochondries",
+   "Les vacuoles",
+   "Les ribosomes",
+   "Les chloroplastes"
+  ],
+  "reponse": 0,
+  "explication": "Elles produisent l'ATP.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-138",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quels organites permettent la photosynthèse chez les plantes ?",
+  "choix": [
+   "Les lysosomes",
+   "Les mitochondries",
+   "Les chloroplastes",
+   "Les noyaux"
+  ],
+  "reponse": 2,
+  "explication": "Ils contiennent la chlorophylle.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-139",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Au cours de la photosynthèse, la plante verte absorbe du dioxyde de carbone et rejette :",
+  "choix": [
+   "du monoxyde de carbone",
+   "du méthane",
+   "du dioxygène",
+   "du diazote"
+  ],
+  "reponse": 2,
+  "explication": "La lumière fournit l'énergie.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-140",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Par quelles structures des feuilles se font surtout les échanges gazeux ?",
+  "choix": [
+   "Les graines",
+   "Les stomates",
+   "Les étamines",
+   "Les poils absorbants"
+  ],
+  "reponse": 1,
+  "explication": "Les stomates s'ouvrent et se ferment.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-141",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Les racines absorbent l'eau et les sels minéraux principalement par :",
+  "choix": [
+   "les poils absorbants",
+   "les pétales",
+   "les bourgeons",
+   "l'écorce des fruits"
+  ],
+  "reponse": 0,
+  "explication": "Ils augmentent la surface d'absorption.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-142",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "L'organe reproducteur mâle d'une fleur est :",
+  "choix": [
+   "le sépale",
+   "le pistil",
+   "l'étamine",
+   "le pétale"
+  ],
+  "reponse": 2,
+  "explication": "Elle produit le pollen.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-143",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Après la fécondation, l'ovaire d'une fleur se transforme généralement en :",
+  "choix": [
+   "racine",
+   "tige",
+   "feuille",
+   "fruit"
+  ],
+  "reponse": 3,
+  "explication": "L'ovule devient la graine.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-144",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Le transport du pollen vers le stigmate s'appelle :",
+  "choix": [
+   "la transpiration",
+   "la germination",
+   "la pollinisation",
+   "la fermentation"
+  ],
+  "reponse": 2,
+  "explication": "Le vent et les insectes y participent.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-145",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Les légumineuses enrichissent le sol grâce à des bactéries qui fixent :",
+  "choix": [
+   "l'or",
+   "l'azote de l'air",
+   "le chlore",
+   "le sable"
+  ],
+  "reponse": 1,
+  "explication": "Elles vivent dans les nodosités des racines.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-146",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Dans une chaîne alimentaire, les végétaux verts sont :",
+  "choix": [
+   "des prédateurs",
+   "des producteurs",
+   "des décomposeurs",
+   "des consommateurs primaires"
+  ],
+  "reponse": 1,
+  "explication": "Ils fabriquent leur matière organique.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-147",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Les êtres qui transforment la matière morte en matière minérale sont :",
+  "choix": [
+   "les décomposeurs",
+   "les super-prédateurs",
+   "les herbivores",
+   "les producteurs"
+  ],
+  "reponse": 0,
+  "explication": "Bactéries et champignons du sol.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-148",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Lequel de ces animaux est un mammifère ?",
+  "choix": [
+   "Le crocodile",
+   "L'autruche",
+   "La chauve-souris",
+   "La grenouille"
+  ],
+  "reponse": 2,
+  "explication": "La femelle allaite ses petits.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-149",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC"
+  ],
+  "question": "Les insectes adultes ont en général :",
+  "choix": [
+   "dix paires de pattes",
+   "quatre paires de pattes",
+   "trois paires de pattes",
+   "deux paires de pattes"
+  ],
+  "reponse": 2,
+  "explication": "Les araignées en ont quatre paires.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-150",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La grenouille passe par un stade larvaire appelé :",
+  "choix": [
+   "la nymphe",
+   "l'asticot",
+   "la chenille",
+   "le têtard"
+  ],
+  "reponse": 3,
+  "explication": "C'est une métamorphose.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-151",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "L'ADN est principalement le support :",
+  "choix": [
+   "de la digestion",
+   "de la contraction musculaire seule",
+   "de l'information héréditaire",
+   "de la température"
+  ],
+  "reponse": 2,
+  "explication": "Il est organisé en gènes.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-152",
+  "matiere": "sci",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle division cellulaire produit les gamètes ?",
+  "choix": [
+   "La méiose",
+   "La bipartition",
+   "La mitose",
+   "Le bourgeonnement"
+  ],
+  "reponse": 0,
+  "explication": "Elle divise par deux le nombre de chromosomes.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-153",
+  "matiere": "sci",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La mitose donne à partir d'une cellule :",
+  "choix": [
+   "quatre cellules haploïdes",
+   "une seule cellule plus petite",
+   "des gamètes",
+   "deux cellules génétiquement identiques"
+  ],
+  "reponse": 3,
+  "explication": "Elle assure la croissance et le renouvellement.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-154",
+  "matiere": "sci",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Chez l'être humain, les chromosomes sexuels d'un homme sont en général :",
+  "choix": [
+   "XY",
+   "XX",
+   "XO",
+   "YY"
+  ],
+  "reponse": 0,
+  "explication": "La femme a généralement XX.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-155",
+  "matiere": "sci",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Un caractère récessif s'exprime chez un individu lorsqu'il possède :",
+  "choix": [
+   "deux allèles dominants",
+   "deux exemplaires de l'allèle récessif",
+   "aucun chromosome",
+   "un seul exemplaire avec un allèle dominant"
+  ],
+  "reponse": 1,
+  "explication": "Cas des autosomes.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-156",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Les séismes se produisent principalement :",
+  "choix": [
+   "au centre des lacs",
+   "uniquement aux pôles",
+   "aux limites des plaques tectoniques",
+   "dans l'atmosphère"
+  ],
+  "reponse": 2,
+  "explication": "Les contraintes s'y accumulent.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-157",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel instrument enregistre les secousses sismiques ?",
+  "choix": [
+   "Le voltmètre",
+   "Le sismographe",
+   "Le pluviomètre",
+   "Le baromètre"
+  ],
+  "reponse": 1,
+  "explication": "Il trace un sismogramme.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-158",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "L'érosion des sols est aggravée par :",
+  "choix": [
+   "la disparition du couvert végétal",
+   "les cordons pierreux",
+   "le reboisement",
+   "le paillage"
+  ],
+  "reponse": 0,
+  "explication": "Les autres pratiques la limitent.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-159",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "L'effet de serre est renforcé principalement par l'augmentation :",
+  "choix": [
+   "du sable",
+   "du diazote pur",
+   "de l'hélium",
+   "des gaz comme le dioxyde de carbone et le méthane"
+  ],
+  "reponse": 3,
+  "explication": "Il contribue au réchauffement.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-160",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quelle planète est la plus proche du Soleil ?",
+  "choix": [
+   "Vénus",
+   "Mercure",
+   "Mars",
+   "Jupiter"
+  ],
+  "reponse": 1,
+  "explication": "Vient ensuite Vénus.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-161",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quelle est la plus grande planète du système solaire ?",
+  "choix": [
+   "Saturne",
+   "La Terre",
+   "Neptune",
+   "Jupiter"
+  ],
+  "reponse": 3,
+  "explication": "C'est une géante gazeuse.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-162",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La rotation de la Terre sur elle-même explique :",
+  "choix": [
+   "les phases de la Lune",
+   "la durée d'une année",
+   "l'alternance du jour et de la nuit",
+   "les éclipses uniquement"
+  ],
+  "reponse": 2,
+  "explication": "Elle dure environ 24 heures.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-163",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La Terre effectue une révolution autour du Soleil en environ :",
+  "choix": [
+   "28 jours",
+   "24 heures",
+   "365 jours",
+   "10 ans"
+  ],
+  "reponse": 2,
+  "explication": "C'est la durée d'une année.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-164",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quelle est l'unité de la fréquence ?",
+  "choix": [
+   "Le hertz",
+   "Le mètre",
+   "Le coulomb",
+   "La seconde"
+  ],
+  "reponse": 0,
+  "explication": "1 Hz = 1 par seconde.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-165",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel est l'élément principal, en masse, du charbon ?",
+  "choix": [
+   "Le soufre",
+   "Le fer",
+   "Le carbone",
+   "L'azote"
+  ],
+  "reponse": 2,
+  "explication": "Le charbon est une roche riche en carbone.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-166",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quelle est la formule chimique du dioxygène ?",
+  "choix": [
+   "O3",
+   "O2",
+   "O",
+   "CO"
+  ],
+  "reponse": 1,
+  "explication": "Molécule de deux atomes d'oxygène.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-167",
+  "matiere": "sci",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La formule O3 désigne :",
+  "choix": [
+   "le dioxygène",
+   "l'ozone",
+   "l'oxyde de carbone",
+   "l'eau oxygénée"
+  ],
+  "reponse": 1,
+  "explication": "Il filtre une partie des ultraviolets en altitude.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-168",
+  "matiere": "sci",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La formule chimique du glucose est :",
+  "choix": [
+   "C2H6O",
+   "C12H22O11",
+   "C6H12O6",
+   "CH4"
+  ],
+  "reponse": 2,
+  "explication": "C12H22O11 est le saccharose.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-169",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel gaz trouble l'eau de chaux ?",
+  "choix": [
+   "Le diazote",
+   "Le dioxygène",
+   "Le dihydrogène",
+   "Le dioxyde de carbone"
+  ],
+  "reponse": 3,
+  "explication": "C'est son test d'identification.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-170",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel gaz produit une petite détonation à l'approche d'une flamme ?",
+  "choix": [
+   "Le dioxyde de carbone",
+   "L'argon",
+   "Le dihydrogène",
+   "Le diazote"
+  ],
+  "reponse": 2,
+  "explication": "C'est son test classique.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-171",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel gaz ravive une bûchette incandescente ?",
+  "choix": [
+   "Le dioxygène",
+   "Le dioxyde de carbone",
+   "L'hélium",
+   "Le diazote"
+  ],
+  "reponse": 0,
+  "explication": "Il entretient la combustion.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-172",
+  "matiere": "sci",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Dans la classification périodique, les éléments sont rangés par :",
+  "choix": [
+   "numéro atomique croissant",
+   "couleur",
+   "date de découverte",
+   "ordre alphabétique"
+  ],
+  "reponse": 0,
+  "explication": "Les colonnes réunissent des propriétés voisines.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-173",
+  "matiere": "sci",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Les gaz nobles, comme l'hélium et le néon, sont :",
+  "choix": [
+   "des acides forts",
+   "des métaux liquides",
+   "très peu réactifs",
+   "très corrosifs"
+  ],
+  "reponse": 2,
+  "explication": "Leur couche externe est saturée.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-174",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel métal est liquide à la température ambiante ordinaire ?",
+  "choix": [
+   "Le zinc",
+   "Le mercure",
+   "L'aluminium",
+   "Le fer"
+  ],
+  "reponse": 1,
+  "explication": "Son symbole est Hg.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-175",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Un aimant attire notamment :",
+  "choix": [
+   "le bois",
+   "le verre",
+   "le plastique",
+   "le fer"
+  ],
+  "reponse": 3,
+  "explication": "Fer, nickel et cobalt sont ferromagnétiques.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-176",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quelles enzymes ou substances de la salive commencent à transformer l'amidon ?",
+  "choix": [
+   "L'amylase",
+   "La pepsine",
+   "L'insuline",
+   "La bile"
+  ],
+  "reponse": 0,
+  "explication": "La pepsine agit sur les protéines dans l'estomac.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-177",
+  "matiere": "sci",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Les enzymes sont des substances qui :",
+  "choix": [
+   "remplacent l'ADN",
+   "accélèrent des réactions biologiques sans être consommées",
+   "forment les os",
+   "stockent le dioxygène"
+  ],
+  "reponse": 1,
+  "explication": "Ce sont des catalyseurs, le plus souvent des protéines.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-178",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La germination d'une graine nécessite en général :",
+  "choix": [
+   "de l'huile",
+   "du sel et de l'obscurité froide",
+   "du vide",
+   "de l'eau, de l'air et une température convenable"
+  ],
+  "reponse": 3,
+  "explication": "La lumière n'est pas toujours indispensable.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-179",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La transpiration des plantes correspond surtout à :",
+  "choix": [
+   "une production de graines",
+   "une absorption de minéraux par les fleurs",
+   "une fixation de sable",
+   "une perte d'eau sous forme de vapeur par les feuilles"
+  ],
+  "reponse": 3,
+  "explication": "Elle favorise la montée de la sève.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "sci-180",
+  "matiere": "sci",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Les vertébrés se distinguent par la présence :",
+  "choix": [
+   "d'une colonne vertébrale",
+   "de chlorophylle",
+   "de six pattes",
+   "d'une coquille externe"
+  ],
+  "reponse": 0,
+  "explication": "Poissons, amphibiens, reptiles, oiseaux et mammifères.",
+  "source": "",
+  "verifie_le": "2027-01-01"
  }
 ]

@@ -11,7 +11,7 @@
    "à l'étude des sols",
    "aux soins des pieds",
    "aux méthodes et pratiques d'enseignement et d'éducation",
-   "à la gestion des marchés publics"
+   "aux règles de passation de tous les marchés publics"
   ],
   "reponse": 2,
   "explication": "La pédagogie porte sur l'art d'enseigner et d'accompagner les apprentissages.",
@@ -27,7 +27,7 @@
   ],
   "question": "La didactique d'une discipline étudie surtout :",
   "choix": [
-   "l'organisation des élections scolaires",
+   "l'organisation et le calendrier des élections scolaires",
    "la transmission et l'acquisition des contenus de cette discipline",
    "la construction des salles de classe",
    "le calcul des salaires des enseignants"
@@ -46,8 +46,8 @@
   ],
   "question": "Quel est l'objet de la loi n°013-2007/AN du 30 juillet 2007 au Burkina Faso ?",
   "choix": [
-   "La santé publique",
-   "Le statut des collectivités",
+   "La santé publique et l'hygiène hospitalière",
+   "Le statut général des collectivités territoriales",
    "L'orientation de l'éducation",
    "Le code minier"
   ],
@@ -103,7 +103,7 @@
   "question": "Quelle est la première classe de l'enseignement primaire au Burkina Faso ?",
   "choix": [
    "Le CM1",
-   "Le CE1",
+   "La sixième année",
    "La sixième",
    "Le CP1"
   ],
@@ -140,7 +140,7 @@
   ],
   "question": "Que signifie le sigle ENEP ?",
   "choix": [
-   "Établissement national des examens publics",
+   "Établissement national des examens professionnels",
    "École nouvelle d'éducation populaire",
    "École nationale des enseignants du primaire",
    "École nationale d'études politiques"
@@ -158,7 +158,7 @@
   ],
   "question": "Quel auteur a décrit les stades du développement de l'intelligence chez l'enfant, dont le stade sensori-moteur ?",
   "choix": [
-   "Max Weber",
+   "Herbert Spencer",
    "Émile Durkheim",
    "Jean Piaget",
    "Ivan Pavlov"
@@ -195,7 +195,7 @@
   "question": "Le behaviorisme explique l'apprentissage principalement par :",
   "choix": [
    "la modification des comportements sous l'effet de stimuli et de renforcements",
-   "la seule maturation du cerveau",
+   "la seule maturation biologique du cerveau, quels que soient l'environnement et l'exercice",
    "l'intuition innée sans expérience",
    "l'hérédité des connaissances"
   ],
@@ -212,7 +212,7 @@
   ],
   "question": "Selon le constructivisme, l'apprenant :",
   "choix": [
-   "n'apprend que par la punition",
+   "n'apprend que lorsqu'il est puni ou menacé de l'être",
    "construit activement ses connaissances",
    "ne peut rien apprendre avant l'âge adulte",
    "reçoit passivement un savoir tout fait"
@@ -288,9 +288,9 @@
   ],
   "question": "Dans la préparation d'une leçon, l'objectif d'apprentissage indique :",
   "choix": [
-   "le salaire de l'enseignant",
+   "le salaire que l'enseignant doit percevoir à la fin",
    "ce que l'élève doit être capable de faire à la fin",
-   "le nombre de tables de la classe",
+   "le nombre de tables et de bancs que la classe doit contenir",
    "la taille du tableau"
   ],
   "reponse": 1,
@@ -324,7 +324,7 @@
   ],
   "question": "La pédagogie différenciée consiste à :",
   "choix": [
-   "donner la même aide à tous sans observer",
+   "donner la même aide à tous les élèves sans les observer",
    "adapter les démarches aux besoins différents des élèves",
    "réserver la classe aux meilleurs",
    "séparer définitivement les élèves faibles"
@@ -343,8 +343,8 @@
   ],
   "question": "Face à un élève qui fait une erreur, l'attitude la plus formatrice est de :",
   "choix": [
-   "l'humilier devant la classe",
-   "ignorer l'erreur définitivement",
+   "l'humilier devant toute la classe pour dissuader les autres de se tromper",
+   "ignorer l'erreur définitivement et ne jamais y revenir",
    "analyser l'erreur avec lui pour la dépasser",
    "l'exclure du cours"
   ],
@@ -364,7 +364,7 @@
   "choix": [
    "la copie silencieuse toute la journée",
    "la participation de l'élève à la recherche et à la découverte",
-   "le monologue continu du maître",
+   "le monologue continu du maître pendant que les élèves écoutent sans intervenir",
    "l'absence de tout objectif"
   ],
   "reponse": 1,
@@ -381,7 +381,7 @@
   "question": "La « classe multigrade » désigne une classe où :",
   "choix": [
    "un enseignant prend en charge plusieurs niveaux en même temps",
-   "les cours ont lieu uniquement la nuit",
+   "les cours ont lieu uniquement la nuit, à la lumière de plusieurs lampes",
    "plusieurs enseignants se partagent un élève",
    "tous les élèves ont le même grade militaire"
   ],
@@ -402,7 +402,7 @@
    "supprimer toute évaluation",
    "regrouper les filles hors de l'école",
    "accueillir tous les enfants, y compris ceux en situation de handicap, et répondre à leurs besoins",
-   "réserver l'école aux enfants sans difficulté"
+   "réserver l'école aux seuls enfants qui n'ont aucune difficulté d'apprentissage ou de santé"
   ],
   "reponse": 2,
   "explication": "L'inclusion adapte l'école à la diversité des élèves.",
@@ -419,7 +419,7 @@
   "choix": [
    "La connaissance (mémorisation)",
    "La synthèse",
-   "L'analyse",
+   "L'analyse critique des éléments d'un ensemble",
    "L'évaluation"
   ],
   "reponse": 0,
@@ -436,7 +436,7 @@
   "question": "La motivation intrinsèque est celle d'un élève qui travaille :",
   "choix": [
    "par intérêt pour l'activité elle-même",
-   "uniquement pour une récompense",
+   "uniquement pour obtenir une récompense matérielle",
    "seulement pour faire plaisir à un voisin",
    "par peur d'une punition"
   ],
@@ -457,7 +457,7 @@
    "le code pénal scolaire",
    "l'imprimerie à l'école et le texte libre",
    "la théorie de la relativité",
-   "le vaccin contre la rage"
+   "le vaccin contre la rage à partir de ses travaux en laboratoire"
   ],
   "reponse": 1,
   "explication": "Freinet a promu une pédagogie fondée sur l'expression, la coopération et le travail réel.",
@@ -473,8 +473,8 @@
   "question": "La pédagogie de Maria Montessori met l'accent sur :",
   "choix": [
    "les châtiments corporels",
-   "la récitation collective exclusive",
-   "l'absence de matériel",
+   "la récitation collective et à haute voix comme unique façon d'apprendre en classe",
+   "l'absence totale de matériel et de manipulation pour l'enfant en classe",
    "l'autonomie de l'enfant dans un environnement préparé"
   ],
   "reponse": 3,
@@ -492,7 +492,7 @@
   "question": "Les châtiments corporels à l'école :",
   "choix": [
    "portent atteinte aux droits et à la sécurité de l'enfant et sont à proscrire",
-   "sont la meilleure méthode d'apprentissage",
+   "sont la meilleure méthode pour faire apprendre durablement et sont à généraliser dans les classes",
    "remplacent l'évaluation formative",
    "sont obligatoires pour les absents"
   ],
@@ -530,7 +530,7 @@
   "choix": [
    "copier les réponses d'un voisin",
    "réciter sans comprendre",
-   "mémoriser seulement des dates",
+   "mémoriser seulement des dates et des définitions sans jamais avoir à les utiliser",
    "mobiliser savoirs et savoir-faire pour résoudre des situations"
   ],
   "reponse": 3,
@@ -547,13 +547,2785 @@
   ],
   "question": "Avant d'aborder une notion nouvelle, rappeler les acquis antérieurs permet surtout :",
   "choix": [
-   "de remplacer les exercices",
+   "de remplacer définitivement tous les exercices d'application par une simple récitation",
    "de relier le nouveau savoir à ce que l'élève sait déjà",
    "de réduire l'année scolaire",
    "de supprimer la leçon"
   ],
   "reponse": 1,
   "explication": "Les apprentissages nouveaux s'appuient sur les connaissances antérieures.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-031",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La psychologie de l'enfant intéresse l'enseignant surtout parce qu'elle :",
+  "choix": [
+   "fixe le montant du salaire et des primes versés aux maîtres",
+   "aide à adapter l'enseignement au développement des élèves",
+   "remplace le programme officiel par les préférences de chaque élève",
+   "supprime l'évaluation"
+  ],
+  "reponse": 1,
+  "explication": "Connaître l'enfant permet de choisir des activités adaptées.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-032",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "L'andragogie désigne :",
+  "choix": [
+   "l'éducation des nourrissons et des enfants de moins de trois ans",
+   "l'art et la science de la formation des adultes",
+   "l'étude de l'architecture et de l'entretien des bâtiments scolaires",
+   "la gestion des cantines"
+  ],
+  "reponse": 1,
+  "explication": "Elle se distingue de la pédagogie centrée sur l'enfant.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-033",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le « triangle pédagogique » de Jean Houssaye met en relation :",
+  "choix": [
+   "l'élève, le parent d'élève et le maire de la commune",
+   "l'enseignant, l'élève et le savoir",
+   "le programme, le budget et l'examen",
+   "la classe, la cour et la cantine"
+  ],
+  "reponse": 1,
+  "explication": "Chaque côté correspond à un processus : enseigner, former, apprendre.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-034",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le « contrat didactique », notion développée par Guy Brousseau, désigne :",
+  "choix": [
+   "le contrat de travail écrit qui fixe le salaire et les horaires du maître",
+   "le règlement de la cantine",
+   "un accord entre deux écoles",
+   "les attentes réciproques, souvent implicites, entre enseignant et élèves à propos du savoir"
+  ],
+  "reponse": 3,
+  "explication": "L'élève agit selon ce qu'il croit attendu de lui.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-035",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La « transposition didactique » est :",
+  "choix": [
+   "le déplacement d'un élève d'une classe à une autre au cours de la même année scolaire",
+   "la transformation d'un savoir savant en savoir à enseigner",
+   "le changement d'horaire",
+   "la traduction d'un bulletin"
+  ],
+  "reponse": 1,
+  "explication": "Notion popularisée par Yves Chevallard.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-036",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Les « représentations » ou conceptions initiales des élèves sont :",
+  "choix": [
+   "les images et les schémas imprimés dans le manuel pour illustrer chaque leçon du programme",
+   "leurs dessins de vacances uniquement",
+   "les notes du trimestre",
+   "les idées qu'ils ont déjà sur un sujet avant l'enseignement"
+  ],
+  "reponse": 3,
+  "explication": "L'enseignement doit les prendre en compte pour les faire évoluer.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-037",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Un « conflit sociocognitif » naît :",
+  "choix": [
+   "d'une bagarre dans la cour",
+   "du retard répété du maître qui laisse les apprenants sans activité ni consigne",
+   "de la confrontation de points de vue différents entre apprenants",
+   "d'une grève"
+  ],
+  "reponse": 2,
+  "explication": "Il peut provoquer une restructuration des connaissances.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-038",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Dans la théorie de Piaget, l'assimilation consiste à :",
+  "choix": [
+   "oublier un savoir",
+   "répéter sans comprendre",
+   "modifier profondément ses structures mentales pour s'adapter à un objet qui les contredit",
+   "intégrer une information nouvelle dans les structures déjà présentes"
+  ],
+  "reponse": 3,
+  "explication": "L'accommodation, elle, modifie les structures.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-039",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Dans la théorie de Piaget, l'accommodation désigne :",
+  "choix": [
+   "la simple mémorisation",
+   "l'installation d'un élève dans une nouvelle classe au début de l'année",
+   "la modification des structures mentales pour intégrer une situation nouvelle",
+   "la récompense d'un bon comportement"
+  ],
+  "reponse": 2,
+  "explication": "Elle complète l'assimilation.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-040",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Selon Piaget, le stade des opérations concrètes correspond approximativement à la période de :",
+  "choix": [
+   "7 à 11 ans",
+   "2 à 7 ans",
+   "0 à 2 ans",
+   "16 à 20 ans"
+  ],
+  "reponse": 0,
+  "explication": "L'enfant raisonne logiquement sur des objets concrets.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-041",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Selon Piaget, le stade sensori-moteur couvre approximativement :",
+  "choix": [
+   "6 à 12 ans",
+   "4 à 7 ans",
+   "de 12 ans à l'âge adulte",
+   "la naissance à 2 ans"
+  ],
+  "reponse": 3,
+  "explication": "L'intelligence passe par les sensations et l'action.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-042",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Selon Piaget, la pensée formelle, qui raisonne sur des hypothèses, apparaît vers :",
+  "choix": [
+   "2 ans",
+   "20 ou 25 ans",
+   "11 ou 12 ans",
+   "4 ans"
+  ],
+  "reponse": 2,
+  "explication": "Le stade des opérations formelles débute à la préadolescence.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-043",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "L'égocentrisme intellectuel chez le jeune enfant désigne :",
+  "choix": [
+   "la difficulté à adopter le point de vue d'autrui",
+   "le refus de partager ses jouets par pure méchanceté envers les autres",
+   "la peur de l'école",
+   "un excès de confiance en ses propres capacités en mathématiques"
+  ],
+  "reponse": 0,
+  "explication": "Il est décrit par Piaget au stade préopératoire.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-044",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Pour Vygotsky, le développement de l'enfant est fortement lié :",
+  "choix": [
+   "à la taille de la classe",
+   "aux interactions sociales et à la culture, notamment au langage",
+   "à la seule maturation biologique, sans influence de l'entourage ni du langage",
+   "aux seules punitions"
+  ],
+  "reponse": 1,
+  "explication": "Sa théorie est dite socioconstructiviste.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-045",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "L'« étayage », notion associée à Jerome Bruner, est :",
+  "choix": [
+   "la répétition d'une punition",
+   "le classement des élèves par ordre de mérite après chaque composition mensuelle",
+   "l'aide temporaire apportée à l'apprenant puis retirée progressivement",
+   "la construction d'un mur"
+  ],
+  "reponse": 2,
+  "explication": "Le but est l'autonomie.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-046",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La métacognition désigne :",
+  "choix": [
+   "la vitesse à laquelle un élève lit un texte à voix haute sans erreur",
+   "la mémoire des lieux",
+   "la capacité à effectuer rapidement des opérations de calcul mental sans support écrit",
+   "la réflexion de l'apprenant sur sa propre façon d'apprendre"
+  ],
+  "reponse": 3,
+  "explication": "Elle aide à réguler ses stratégies.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-047",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La mémoire de travail est :",
+  "choix": [
+   "sans aucun rôle dans la compréhension ni dans l'apprentissage",
+   "réservée aux adultes",
+   "illimitée",
+   "limitée en capacité et en durée"
+  ],
+  "reponse": 3,
+  "explication": "Il faut éviter de la surcharger.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-048",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Pour favoriser la mémorisation durable, il est préférable de :",
+  "choix": [
+   "ne jamais se tester",
+   "revoir la notion à plusieurs reprises espacées dans le temps",
+   "étudier sans dormir",
+   "tout réciter une seule fois, la veille, sans jamais y revenir"
+  ],
+  "reponse": 1,
+  "explication": "La répétition espacée et le rappel actif sont efficaces.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-049",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le renforcement positif consiste à :",
+  "choix": [
+   "ignorer tout effort",
+   "punir sévèrement",
+   "retirer l'élève de l'école chaque fois que son comportement ne convient pas à l'enseignant",
+   "ajouter une conséquence agréable qui augmente la fréquence d'un comportement"
+  ],
+  "reponse": 3,
+  "explication": "Concept associé à Skinner.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-050",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le conditionnement classique est associé aux travaux de :",
+  "choix": [
+   "Henri Wallon",
+   "Maria Montessori",
+   "Célestin Freinet",
+   "Ivan Pavlov"
+  ],
+  "reponse": 3,
+  "explication": "Ses expériences sur la salivation du chien sont célèbres.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-051",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Dans la pyramide de Maslow, les besoins situés à la base sont :",
+  "choix": [
+   "les besoins esthétiques",
+   "les besoins d'estime",
+   "les besoins physiologiques",
+   "les besoins d'accomplissement"
+  ],
+  "reponse": 2,
+  "explication": "Manger, boire et dormir précèdent les autres.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-052",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Un élève qui a faim ou manque de sommeil :",
+  "choix": [
+   "risque d'avoir plus de mal à se concentrer",
+   "n'est pas concerné, car la faim et le sommeil n'agissent pas sur l'attention",
+   "doit être exclu",
+   "apprend toujours mieux et plus vite que les autres"
+  ],
+  "reponse": 0,
+  "explication": "Les besoins de base influencent l'attention.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-053",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "L'effet Pygmalion désigne l'influence :",
+  "choix": [
+   "de la taille des tables",
+   "de la pratique de la sculpture sur les progrès des élèves en lecture à voix haute",
+   "du bruit sur le sommeil",
+   "des attentes de l'enseignant sur les performances des élèves"
+  ],
+  "reponse": 3,
+  "explication": "Des attentes positives peuvent favoriser la réussite.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-054",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le pédagogue tchèque Comenius est l'auteur de :",
+  "choix": [
+   "La Phénoménologie de l'esprit",
+   "L'Esprit absorbant",
+   "La Grande Didactique",
+   "Émile ou De l'éducation"
+  ],
+  "reponse": 2,
+  "explication": "Il est souvent considéré comme un père de la didactique.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-055",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "« Émile ou De l'éducation » a été écrit par :",
+  "choix": [
+   "Voltaire",
+   "John Dewey",
+   "Johann Heinrich Pestalozzi",
+   "Jean-Jacques Rousseau"
+  ],
+  "reponse": 3,
+  "explication": "Publié en 1762.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-056",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La formule « apprendre en faisant » (learning by doing) est associée à :",
+  "choix": [
+   "John Dewey",
+   "Sigmund Freud",
+   "Émile Durkheim",
+   "Auguste Comte"
+  ],
+  "reponse": 0,
+  "explication": "Dewey est une figure de l'éducation nouvelle.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-057",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Ovide Decroly est connu pour la pédagogie :",
+  "choix": [
+   "des centres d'intérêt",
+   "de l'enseignement programmé",
+   "du travail forcé",
+   "de la récitation"
+  ],
+  "reponse": 0,
+  "explication": "Il partait des besoins de l'enfant.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-058",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "L'enseignement mutuel consiste à :",
+  "choix": [
+   "faire participer des élèves plus avancés à l'instruction de leurs camarades",
+   "confier entièrement la classe aux parents qui se relaient à la place du maître",
+   "interdire aux élèves de parler",
+   "supprimer le maître"
+  ],
+  "reponse": 0,
+  "explication": "Les moniteurs encadrent de petits groupes.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-059",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Dans un cours magistral :",
+  "choix": [
+   "l'enseignant expose et les élèves écoutent principalement",
+   "la classe se déroule toujours dehors et les élèves manipulent seuls sans exposé",
+   "personne ne parle",
+   "les élèves enseignent au maître"
+  ],
+  "reponse": 0,
+  "explication": "Il est efficace pour transmettre mais peu actif.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-060",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La méthode inductive part :",
+  "choix": [
+   "d'une règle générale apprise par cœur pour l'appliquer ensuite à des exercices",
+   "d'exemples particuliers pour dégager une règle générale",
+   "d'une punition infligée à la classe avant toute explication",
+   "de la conclusion sans exemple"
+  ],
+  "reponse": 1,
+  "explication": "La méthode déductive fait le chemin inverse.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-061",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La méthode déductive consiste à :",
+  "choix": [
+   "ne rien expliquer",
+   "tirer au sort la réponse",
+   "partir d'une règle générale pour l'appliquer à des cas particuliers",
+   "partir de plusieurs cas particuliers pour trouver la règle générale"
+  ],
+  "reponse": 2,
+  "explication": "Elle va du général au particulier.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-062",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La pédagogie de projet amène les élèves à :",
+  "choix": [
+   "rester passifs",
+   "réaliser collectivement une production qui donne du sens aux apprentissages",
+   "passer des examens chaque heure",
+   "recopier chaque jour des pages du manuel, individuellement et sans autre production finale"
+  ],
+  "reponse": 1,
+  "explication": "Le projet mobilise plusieurs savoirs.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-063",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le travail de groupe est plus efficace lorsque :",
+  "choix": [
+   "la consigne est claire et chaque membre a un rôle",
+   "le maître quitte la classe et laisse les élèves sans consigne ni suivi",
+   "aucun objectif n'est fixé",
+   "un seul élève fait tout"
+  ],
+  "reponse": 0,
+  "explication": "La responsabilité de chacun compte.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-064",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Une bonne consigne doit être :",
+  "choix": [
+   "donnée à voix très basse",
+   "longue, ambiguë et formulée avec des mots inconnus des élèves",
+   "claire, précise et comprise par les élèves",
+   "changée toutes les minutes pendant que les élèves travaillent"
+  ],
+  "reponse": 2,
+  "explication": "On peut la faire reformuler pour vérifier.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-065",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Pour vérifier qu'une consigne est comprise, l'enseignant peut :",
+  "choix": [
+   "la répéter plusieurs fois de suite sans jamais écouter ce que les élèves ont compris",
+   "sortir de la classe",
+   "demander à un élève de la reformuler avec ses mots",
+   "demander seulement « compris ? » puis continuer"
+  ],
+  "reponse": 2,
+  "explication": "La reformulation révèle les incompréhensions.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-066",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Une question ouverte est une question qui :",
+  "choix": [
+   "n'admet que oui ou non",
+   "contient déjà en elle la réponse attendue",
+   "permet des réponses développées et variées",
+   "n'a pas de sens"
+  ],
+  "reponse": 2,
+  "explication": "Elle stimule la réflexion.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-067",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La fiche pédagogique sert à :",
+  "choix": [
+   "préparer le déroulement d'une leçon",
+   "enregistrer le salaire des enseignants",
+   "remplacer le bulletin de notes des élèves",
+   "inscrire les naissances"
+  ],
+  "reponse": 0,
+  "explication": "Elle précise objectifs, activités, supports et évaluation.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-068",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La progression annuelle est :",
+  "choix": [
+   "la croissance des élèves",
+   "la liste des absents",
+   "le budget prévisionnel que l'école adopte pour couvrir ses dépenses pendant l'année",
+   "la répartition des contenus dans le temps sur l'année"
+  ],
+  "reponse": 3,
+  "explication": "Elle organise l'enseignement du programme.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-069",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Un programme scolaire indique principalement :",
+  "choix": [
+   "les noms des élèves",
+   "les contenus et les compétences à enseigner par niveau",
+   "les dates des congés annuels accordés aux parents qui travaillent dans la fonction publique",
+   "le menu de la cantine"
+  ],
+  "reponse": 1,
+  "explication": "C'est le cadre officiel de l'enseignement.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-070",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Le matériel didactique désigne :",
+  "choix": [
+   "les supports utilisés pour faciliter l'apprentissage",
+   "le mobilier réservé au bureau du directeur",
+   "les vêtements des élèves",
+   "les frais d'inscription"
+  ],
+  "reponse": 0,
+  "explication": "Images, objets, cartes ou tableaux en sont des exemples.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-071",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Un critère d'évaluation est :",
+  "choix": [
+   "la note obtenue par l'élève l'année passée",
+   "une qualité attendue qui sert à juger une production",
+   "le nom de l'élève",
+   "la durée de la récréation"
+  ],
+  "reponse": 1,
+  "explication": "Les indicateurs rendent le critère observable.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-072",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La docimologie est l'étude :",
+  "choix": [
+   "des maladies infectieuses et de leurs remèdes",
+   "des plantes",
+   "de la construction des bâtiments",
+   "des examens et de la notation"
+  ],
+  "reponse": 3,
+  "explication": "Elle analyse notamment les biais des correcteurs.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-073",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "L'effet de halo, en notation, consiste à :",
+  "choix": [
+   "corriger à l'aveugle",
+   "être influencé par une impression générale sur l'élève ou la copie",
+   "attribuer la même note à toutes les copies sans en avoir lu une seule au préalable",
+   "noter uniquement l'orthographe"
+  ],
+  "reponse": 1,
+  "explication": "Une copie soignée peut être surnotée.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-074",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Une évaluation est « valide » lorsqu'elle :",
+  "choix": [
+   "est si difficile qu'aucun élève ne parvient à répondre",
+   "mesure bien ce qu'elle prétend mesurer",
+   "dure longtemps",
+   "donne des notes élevées"
+  ],
+  "reponse": 1,
+  "explication": "La validité concerne la pertinence de la mesure.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-075",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Une évaluation est « fidèle » lorsqu'elle :",
+  "choix": [
+   "donne des résultats stables quel que soit le correcteur ou le moment",
+   "est corrigée à chaque fois par l'élève qui l'a lui-même rédigée et qui choisit sa note",
+   "ne porte sur rien",
+   "plaît aux parents"
+  ],
+  "reponse": 0,
+  "explication": "La fidélité renvoie à la constance de la mesure.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-076",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La remédiation désigne :",
+  "choix": [
+   "la suppression des notes",
+   "l'exclusion définitive des élèves faibles hors de la classe",
+   "les activités destinées à combler les difficultés repérées",
+   "le redoublement automatique"
+  ],
+  "reponse": 2,
+  "explication": "Elle suit l'évaluation formative ou diagnostique.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-077",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Une grille de correction permet surtout :",
+  "choix": [
+   "de dispenser le correcteur de lire les copies des élèves",
+   "de noter les copies au hasard et sans les lire",
+   "de supprimer les critères",
+   "de noter de façon plus objective et homogène"
+  ],
+  "reponse": 3,
+  "explication": "Elle explicite les points attendus.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-078",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "L'autoévaluation invite l'élève à :",
+  "choix": [
+   "deviner sa note au hasard",
+   "juger son propre travail à partir de critères connus",
+   "corriger à la place du jury les copies des examens nationaux de fin de cycle",
+   "noter le maître à la fin de chaque journée de classe"
+  ],
+  "reponse": 1,
+  "explication": "Elle développe l'autonomie.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-079",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La discipline en classe se construit le mieux par :",
+  "choix": [
+   "des humiliations publiques répétées chaque fois qu'un élève enfreint une consigne",
+   "des règles claires, connues et appliquées avec constance et équité",
+   "l'arbitraire",
+   "des châtiments corporels"
+  ],
+  "reponse": 1,
+  "explication": "L'élève accepte mieux des règles justes et explicites.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-080",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Face à deux élèves qui se disputent, l'enseignant doit d'abord :",
+  "choix": [
+   "les ignorer dans tous les cas et poursuivre la leçon",
+   "les renvoyer définitivement de l'école sans chercher à connaître les faits",
+   "assurer leur sécurité et les écouter avec calme",
+   "les frapper"
+  ],
+  "reponse": 2,
+  "explication": "Le dialogue vient après la mise en sécurité.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-081",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Le harcèlement scolaire se caractérise par :",
+  "choix": [
+   "une seule dispute entre camarades vite réglée",
+   "un devoir difficile",
+   "une note faible",
+   "des violences ou moqueries répétées contre un élève"
+  ],
+  "reponse": 3,
+  "explication": "La répétition et le déséquilibre des forces sont des signes.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-082",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La discrimination à l'école fondée sur le sexe :",
+  "choix": [
+   "est contraire au principe d'égalité des chances",
+   "n'a aucun effet",
+   "est une méthode efficace pour motiver la classe",
+   "est obligatoire"
+  ],
+  "reponse": 0,
+  "explication": "Filles et garçons ont le même droit à l'éducation.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-083",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "L'équité en éducation consiste à :",
+  "choix": [
+   "donner exactement la même chose à tous sans regarder les besoins",
+   "favoriser les enfants des riches",
+   "supprimer l'école publique",
+   "donner à chacun l'aide dont il a besoin pour réussir"
+  ],
+  "reponse": 3,
+  "explication": "Elle complète le principe d'égalité.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-084",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La dyslexie est un trouble spécifique qui affecte principalement :",
+  "choix": [
+   "l'apprentissage de la lecture",
+   "la croissance",
+   "la marche",
+   "l'audition des sons graves et aigus"
+  ],
+  "reponse": 0,
+  "explication": "Elle n'est pas un manque d'intelligence.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-085",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Un élève assis au fond qui plisse les yeux et copie mal le tableau a peut-être :",
+  "choix": [
+   "un excès de motivation qu'il faut freiner rapidement",
+   "une allergie aux cahiers qui ne se manifeste que lorsqu'il faut écrire",
+   "besoin d'une punition",
+   "un problème de vue à signaler à la famille"
+  ],
+  "reponse": 3,
+  "explication": "Il faut le rapprocher et orienter vers un contrôle.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-086",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La scolarisation des filles contribue notamment à :",
+  "choix": [
+   "augmenter le nombre de mariages d'enfants et de grossesses précoces dans les villages",
+   "supprimer l'agriculture et l'élevage dans les campagnes",
+   "améliorer la santé des familles et le développement",
+   "réduire le savoir collectif"
+  ],
+  "reponse": 2,
+  "explication": "Ses bénéfices sociaux sont largement reconnus.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-087",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Le règlement intérieur d'une école fixe :",
+  "choix": [
+   "le programme national",
+   "les droits et les devoirs au sein de l'établissement",
+   "les peines prévues par le code pénal pour les crimes et délits",
+   "le budget de l'État"
+  ],
+  "reponse": 1,
+  "explication": "Il organise la vie scolaire.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-088",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le conseil des maîtres est avant tout un lieu de :",
+  "choix": [
+   "recrutement des ministres",
+   "concertation pédagogique entre enseignants",
+   "vote du budget national",
+   "jugement des élèves fautifs par un tribunal composé de leurs maîtres"
+  ],
+  "reponse": 1,
+  "explication": "Il harmonise les pratiques de l'école.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-089",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Le cahier de préparation de l'enseignant sert à :",
+  "choix": [
+   "recueillir les plaintes des habitants du quartier",
+   "noter au jour le jour les dépenses du ménage de l'enseignant",
+   "planifier et garder trace des leçons",
+   "remplacer le registre d'appel"
+  ],
+  "reponse": 2,
+  "explication": "Il témoigne de la préparation des cours.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-090",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Le registre d'appel permet de :",
+  "choix": [
+   "suivre la présence des élèves",
+   "noter les menus servis à la cantine",
+   "fixer les salaires",
+   "planifier les élections"
+  ],
+  "reponse": 0,
+  "explication": "Il aide à repérer l'absentéisme.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-091",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "L'absentéisme répété d'un élève doit conduire l'enseignant à :",
+  "choix": [
+   "l'ignorer",
+   "lui baisser toutes les notes",
+   "chercher les causes et contacter la famille",
+   "l'effacer des listes de la classe sans rien dire à la famille ni à la direction"
+  ],
+  "reponse": 2,
+  "explication": "Une action précoce limite le décrochage.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-092",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Le décrochage scolaire désigne :",
+  "choix": [
+   "l'abandon progressif ou brutal de l'école avant la fin du parcours",
+   "le passage anticipé et exceptionnel en classe supérieure",
+   "la réussite à un examen",
+   "une sortie pédagogique"
+  ],
+  "reponse": 0,
+  "explication": "Ses causes sont souvent multiples.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-093",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Dans une classe à effectif pléthorique, une stratégie utile est :",
+  "choix": [
+   "supprimer les exercices écrits et ne faire qu'exposer",
+   "ne jamais évaluer",
+   "organiser des groupes avec des rôles et des moniteurs",
+   "ne parler qu'au premier rang"
+  ],
+  "reponse": 2,
+  "explication": "Elle augmente la participation.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-094",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "En début de leçon, le « rappel » sert à :",
+  "choix": [
+   "terminer la séance",
+   "réactiver les connaissances nécessaires à la nouvelle notion",
+   "remplacer entièrement la leçon du jour par la récitation de celle de la veille",
+   "punir les absents"
+  ],
+  "reponse": 1,
+  "explication": "Il prépare l'apprentissage nouveau.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-095",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La synthèse en fin de leçon permet :",
+  "choix": [
+   "de fixer l'essentiel de ce qui a été appris",
+   "de faire l'appel",
+   "d'introduire le programme d'une autre classe",
+   "de supprimer toute évaluation des élèves sur ce point"
+  ],
+  "reponse": 0,
+  "explication": "Elle structure les acquis.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-096",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Un objectif « spécifique » se distingue d'un objectif général parce qu'il :",
+  "choix": [
+   "couvre tout un cycle",
+   "ne concerne pas l'élève",
+   "ne peut en aucun cas être évalué et reste volontairement vague sur le résultat",
+   "décrit un résultat précis et observable visé par une séance"
+  ],
+  "reponse": 3,
+  "explication": "Il guide le choix des activités et de l'évaluation.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-097",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Lequel de ces verbes est le moins adapté pour formuler un objectif observable ?",
+  "choix": [
+   "Dessiner",
+   "Comprendre",
+   "Calculer",
+   "Nommer"
+  ],
+  "reponse": 1,
+  "explication": "« Comprendre » ne se constate pas directement.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-098",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Dans la taxonomie de Bloom, utiliser une règle dans une situation nouvelle relève :",
+  "choix": [
+   "de la simple reconnaissance",
+   "de l'évaluation",
+   "de l'application",
+   "de la mémorisation"
+  ],
+  "reponse": 2,
+  "explication": "On mobilise le savoir dans un contexte.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-099",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Distinguer les parties d'un tout et leurs relations relève, chez Bloom, de :",
+  "choix": [
+   "l'analyse",
+   "la connaissance",
+   "l'application",
+   "l'imitation"
+  ],
+  "reponse": 0,
+  "explication": "C'est le niveau de l'analyse.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-100",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Les trois grands domaines d'objectifs souvent distingués sont :",
+  "choix": [
+   "primaire, secondaire et supérieur",
+   "oral, écrit et numérique",
+   "local, national et mondial",
+   "cognitif, affectif et psychomoteur"
+  ],
+  "reponse": 3,
+  "explication": "Savoirs, attitudes et habiletés motrices.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-101",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Apprendre à tracer correctement des lettres relève surtout du domaine :",
+  "choix": [
+   "psychomoteur",
+   "affectif",
+   "juridique",
+   "économique"
+  ],
+  "reponse": 0,
+  "explication": "Il s'agit d'un geste à maîtriser.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-102",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Développer le respect des autres relève surtout du domaine :",
+  "choix": [
+   "mécanique",
+   "comptable",
+   "affectif",
+   "psychomoteur"
+  ],
+  "reponse": 2,
+  "explication": "Il concerne les attitudes et les valeurs.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-103",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Selon la loi n°013-2007/AN, quelles langues sont utilisées dans l'enseignement au Burkina Faso ?",
+  "choix": [
+   "Le français et les langues nationales",
+   "Les langues nationales à l'exclusion du français",
+   "Le français seul",
+   "L'anglais seul"
+  ],
+  "reponse": 0,
+  "explication": "L'article 10 les prévoit dans la pratique pédagogique et les évaluations.",
+  "source": "https://axl.cefan.ulaval.ca/afrique/burkina-lois_educ.htm",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-104",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel texte la loi d'orientation de l'éducation n°013-2007/AN a-t-elle abrogé ?",
+  "choix": [
+   "La loi n°081-2015/CNT",
+   "Le code des personnes et de la famille",
+   "La loi n°013/96/ADP de 1996",
+   "La loi organique n°073-2015/CNT"
+  ],
+  "reponse": 2,
+  "explication": "L'article 66 prononce cette abrogation.",
+  "source": "https://axl.cefan.ulaval.ca/afrique/burkina-lois_educ.htm",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-105",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Dans la loi n°013-2007/AN, l'éducation non formelle destinée aux adolescents concerne la tranche de :",
+  "choix": [
+   "9 à 15 ans",
+   "30 à 40 ans",
+   "0 à 3 ans",
+   "18 à 25 ans"
+  ],
+  "reponse": 0,
+  "explication": "Les articles 31 à 33 distinguent petite enfance, adolescents et adultes.",
+  "source": "https://axl.cefan.ulaval.ca/afrique/burkina-lois_educ.htm",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-106",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Parmi les finalités fixées par la loi n°013-2007/AN figure la formation d'un citoyen :",
+  "choix": [
+   "spécialiste d'un seul métier dès l'enfance",
+   "uniquement diplômé",
+   "responsable, producteur et créatif",
+   "passif et entièrement dépendant des autres"
+  ],
+  "reponse": 2,
+  "explication": "L'article 13 vise aussi le développement intégral de l'individu.",
+  "source": "https://axl.cefan.ulaval.ca/afrique/burkina-lois_educ.htm",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-107",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Le préscolaire a surtout pour rôle :",
+  "choix": [
+   "de délivrer un diplôme professionnel qui permet d'exercer un métier dès la sortie",
+   "de remplacer la famille",
+   "de favoriser l'éveil, la socialisation et la préparation à l'école primaire",
+   "de préparer au baccalauréat"
+  ],
+  "reponse": 2,
+  "explication": "Le jeu y tient une grande place.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-108",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Le jeu en éducation est utile parce qu'il :",
+  "choix": [
+   "mobilise l'attention et permet d'apprendre en agissant",
+   "est réservé aux adultes",
+   "remplace tous les objectifs",
+   "empêche durablement toute forme d'apprentissage"
+  ],
+  "reponse": 0,
+  "explication": "Il doit rester relié à un but pédagogique.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-109",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Henri Wallon a particulièrement insisté sur le rôle :",
+  "choix": [
+   "de la géométrie seule",
+   "de la comptabilité",
+   "des émotions dans le développement de l'enfant",
+   "du droit commercial dans les échanges"
+  ],
+  "reponse": 2,
+  "explication": "Il articule affectif, moteur et cognitif.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-110",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Alfred Binet est connu pour avoir contribué à :",
+  "choix": [
+   "l'imprimerie scolaire",
+   "la première échelle de mesure de l'intelligence des enfants",
+   "la psychanalyse",
+   "la rédaction des lois qui organisent l'école en Afrique"
+  ],
+  "reponse": 1,
+  "explication": "Travaux menés avec Théodore Simon vers 1905.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-111",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La théorie des intelligences multiples a été proposée par :",
+  "choix": [
+   "Howard Gardner",
+   "Burrhus Skinner",
+   "Jean Piaget",
+   "Ivan Pavlov"
+  ],
+  "reponse": 0,
+  "explication": "Publiée en 1983.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-112",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Dans l'apprentissage social d'Albert Bandura, l'enfant apprend beaucoup :",
+  "choix": [
+   "seulement en dormant",
+   "uniquement par hérédité, sans rien observer",
+   "sans aucun contact avec son environnement",
+   "par observation et imitation de modèles"
+  ],
+  "reponse": 3,
+  "explication": "L'exemple de l'adulte compte.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-113",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le sentiment d'efficacité personnelle désigne :",
+  "choix": [
+   "son origine sociale telle qu'elle est déterminée par le métier et le revenu des parents",
+   "la croyance d'une personne en sa capacité à réussir une tâche",
+   "sa note réelle",
+   "sa taille"
+  ],
+  "reponse": 1,
+  "explication": "Concept développé par Bandura.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-114",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La pédagogie non directive est associée à :",
+  "choix": [
+   "Frederick Taylor",
+   "Comenius",
+   "Carl Rogers",
+   "Ivan Pavlov"
+  ],
+  "reponse": 2,
+  "explication": "Elle place la relation et la personne au centre.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-115",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Paulo Freire a critiqué la conception « bancaire » de l'éducation, qui consiste à :",
+  "choix": [
+   "ouvrir des comptes aux élèves",
+   "enseigner la comptabilité et les opérations bancaires aux élèves",
+   "déposer des savoirs dans un élève passif",
+   "faire payer les cours"
+  ],
+  "reponse": 2,
+  "explication": "Il prône le dialogue et la conscientisation.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-116",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La « pédagogie de la maîtrise » est associée à :",
+  "choix": [
+   "Benjamin Bloom",
+   "Maria Montessori",
+   "Sigmund Freud",
+   "Karl Marx"
+  ],
+  "reponse": 0,
+  "explication": "Elle suppose que la plupart des élèves peuvent réussir avec le temps et l'aide nécessaires.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-117",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La pédagogie par objectifs met surtout l'accent sur :",
+  "choix": [
+   "le seul discours du maître, sans préciser ce que les élèves devront savoir faire",
+   "l'improvisation permanente",
+   "la formulation de comportements observables attendus des élèves",
+   "l'absence d'évaluation"
+  ],
+  "reponse": 2,
+  "explication": "Elle s'inspire notamment du behaviorisme.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-118",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Une « situation-problème » vise à :",
+  "choix": [
+   "piéger pour punir",
+   "remplacer toute la leçon par une longue dictée corrigée mot à mot",
+   "placer l'élève devant un obstacle qui l'oblige à construire un nouveau savoir",
+   "donner la solution avant la question"
+  ],
+  "reponse": 2,
+  "explication": "L'obstacle doit être franchissable.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-119",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Dans l'approche par les compétences, une compétence est :",
+  "choix": [
+   "une note sur vingt",
+   "un diplôme",
+   "une leçon apprise par cœur et récitée mot pour mot, sans jamais être utilisée ailleurs",
+   "la capacité à mobiliser des ressources pour traiter une famille de situations"
+  ],
+  "reponse": 3,
+  "explication": "Les ressources sont des savoirs, savoir-faire et attitudes.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-120",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Un « savoir-faire » est :",
+  "choix": [
+   "une habileté à réaliser une action",
+   "un diplôme",
+   "une émotion",
+   "une connaissance récitée sans action"
+  ],
+  "reponse": 0,
+  "explication": "Par exemple mesurer une longueur.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-121",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Un « savoir-être » renvoie :",
+  "choix": [
+   "au salaire",
+   "au nombre de livres possédés",
+   "à des formules de chimie organique",
+   "à des attitudes et des comportements"
+  ],
+  "reponse": 3,
+  "explication": "Ponctualité et respect en sont des exemples.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-122",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Le transfert des apprentissages est la capacité à :",
+  "choix": [
+   "transporter des manuels",
+   "recopier fidèlement dans son cahier une leçon écrite au tableau",
+   "réutiliser ce qui a été appris dans une situation nouvelle",
+   "changer d'école"
+  ],
+  "reponse": 2,
+  "explication": "C'est un but essentiel de l'enseignement.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-123",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La « surcharge cognitive » survient lorsque :",
+  "choix": [
+   "la quantité d'informations à traiter dépasse les capacités de la mémoire de travail",
+   "la classe est silencieuse",
+   "l'élève s'ennuie parce qu'on ne lui donne aucune tâche à faire en classe",
+   "le manuel est fermé"
+  ],
+  "reponse": 0,
+  "explication": "Il faut découper et guider.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-124",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "L'attention des jeunes élèves est mieux maintenue si l'enseignant :",
+  "choix": [
+   "interdit toute question",
+   "varie les activités et les fait participer",
+   "lit le manuel à voix basse sans regarder la classe",
+   "parle pendant deux heures sans pause, sans exemples et sans aucune activité"
+  ],
+  "reponse": 1,
+  "explication": "L'alternance relance l'attention.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-125",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Encourager un élève pour ses efforts et ses stratégies tend à :",
+  "choix": [
+   "le décourager",
+   "supprimer tout travail",
+   "empêcher durablement tout apprentissage",
+   "soutenir sa motivation et sa persévérance"
+  ],
+  "reponse": 3,
+  "explication": "Un retour précis vaut mieux qu'un jugement sur la personne.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-126",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Un retour (feedback) utile à l'élève est :",
+  "choix": [
+   "limité à une note chiffrée communiquée sans aucune explication ni conseil",
+   "vague et tardif",
+   "précis, rapide et orienté vers les moyens de progresser",
+   "une moquerie"
+  ],
+  "reponse": 2,
+  "explication": "Il indique quoi améliorer et comment.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-127",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Lorsqu'un élève donne une réponse fausse à l'oral, l'enseignant a intérêt à :",
+  "choix": [
+   "passer immédiatement à un autre élève sans rien dire de cette réponse",
+   "lui demander d'expliquer son raisonnement",
+   "se moquer de lui",
+   "lui interdire de parler"
+  ],
+  "reponse": 1,
+  "explication": "Cela permet de localiser l'erreur.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-128",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Laisser un temps de réflexion après une question permet :",
+  "choix": [
+   "d'empêcher les élèves de répondre et de clore la question au plus vite",
+   "de noter l'enseignant",
+   "de perdre le programme entier",
+   "à davantage d'élèves de préparer une réponse réfléchie"
+  ],
+  "reponse": 3,
+  "explication": "Le temps d'attente améliore la participation.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-129",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Interroger seulement les volontaires présente le risque :",
+  "choix": [
+   "d'annuler la leçon",
+   "de laisser de côté les élèves timides ou en difficulté",
+   "de ralentir les meilleurs uniquement",
+   "de faire participer également tous les élèves"
+  ],
+  "reponse": 1,
+  "explication": "Il faut répartir la parole.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-130",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "L'enseignant doit tenir compte de l'âge des élèves pour :",
+  "choix": [
+   "fixer les impôts",
+   "choisir des activités, un langage et des durées adaptés",
+   "réduire toutes les matières du programme à une seule, la même à chaque âge",
+   "changer la loi"
+  ],
+  "reponse": 1,
+  "explication": "L'adaptation facilite la compréhension.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-131",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La classe de CM2 se situe :",
+  "choix": [
+   "au tout début du cycle préscolaire",
+   "en première année d'université",
+   "à la fin du cycle primaire",
+   "au lycée"
+  ],
+  "reponse": 2,
+  "explication": "CM signifie cours moyen.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-132",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Le sigle CE, dans les classes CE1 et CE2, signifie :",
+  "choix": [
+   "centre éducatif",
+   "cours élémentaire",
+   "classe d'examen",
+   "collège d'enseignement"
+  ],
+  "reponse": 1,
+  "explication": "CP, CE et CM forment le primaire.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-133",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Le sigle CP désigne :",
+  "choix": [
+   "le conseil pédagogique",
+   "le certificat professionnel",
+   "le cours principal",
+   "le cours préparatoire"
+  ],
+  "reponse": 3,
+  "explication": "Il ouvre le cycle primaire.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-134",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Que signifie le sigle BEPC ?",
+  "choix": [
+   "Brevet d'études du premier cycle",
+   "Bulletin d'évaluation des programmes de classe",
+   "Baccalauréat d'enseignement professionnel et commercial",
+   "Brevet élémentaire de pédagogie classique"
+  ],
+  "reponse": 0,
+  "explication": "Il sanctionne le premier cycle du secondaire.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-135",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Dans la déontologie enseignante, noter différemment un élève parce que ses parents ont offert un cadeau est :",
+  "choix": [
+   "une obligation imposée par la politesse",
+   "sans importance",
+   "une pratique professionnelle à encourager",
+   "une faute contraire à l'équité"
+  ],
+  "reponse": 3,
+  "explication": "L'évaluation doit reposer sur le travail.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-136",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Le secret professionnel ou la discrétion conduit l'enseignant à :",
+  "choix": [
+   "publier les notes avec des moqueries",
+   "ne pas divulguer les informations personnelles sur les élèves",
+   "afficher les difficultés familiales au tableau",
+   "raconter au marché les problèmes de santé d'un élève et de toute sa famille"
+  ],
+  "reponse": 1,
+  "explication": "La dignité de l'enfant doit être protégée.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-137",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Devant des signes de maltraitance chez un élève, l'enseignant doit :",
+  "choix": [
+   "punir l'enfant",
+   "garder le silence à tout prix",
+   "accuser publiquement la famille devant la classe",
+   "alerter les responsables ou services compétents"
+  ],
+  "reponse": 3,
+  "explication": "La protection de l'enfant est prioritaire.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-138",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "L'exemplarité de l'enseignant signifie qu'il doit :",
+  "choix": [
+   "respecter lui-même les règles qu'il demande aux élèves",
+   "arriver en retard pour montrer son autorité sur tous",
+   "favoriser ses proches",
+   "insulter pour corriger"
+  ],
+  "reponse": 0,
+  "explication": "Les élèves apprennent aussi par imitation.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-139",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La collaboration entre l'école et les parents permet surtout :",
+  "choix": [
+   "de remplacer complètement l'enseignant par la famille",
+   "de supprimer les cours",
+   "de fixer les sujets et les dates des examens nationaux",
+   "de suivre et soutenir les apprentissages de l'enfant"
+  ],
+  "reponse": 3,
+  "explication": "La communication régulière est utile.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-140",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Une association de parents d'élèves a pour vocation de :",
+  "choix": [
+   "noter les enseignants à la place des encadreurs et décider de leur avancement",
+   "rédiger les lois",
+   "juger les élèves",
+   "participer à la vie de l'école et défendre l'intérêt des élèves"
+  ],
+  "reponse": 3,
+  "explication": "Elle relie l'école et la communauté.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-141",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "L'hygiène à l'école comprend notamment :",
+  "choix": [
+   "l'interdiction de boire",
+   "la fermeture des fenêtres en permanence",
+   "le lavage des mains et la propreté des latrines et de l'eau",
+   "le partage des mêmes gobelets entre tous les élèves sans aucun lavage au savon"
+  ],
+  "reponse": 2,
+  "explication": "Elle prévient les maladies.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-142",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Une salle de classe bien organisée doit permettre :",
+  "choix": [
+   "d'empêcher l'air de passer",
+   "aux seuls élèves du premier rang de voir le tableau et d'entendre le maître",
+   "à tous les élèves de voir, d'entendre et de circuler en sécurité",
+   "de bloquer la sortie"
+  ],
+  "reponse": 2,
+  "explication": "Lumière et aération comptent aussi.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-143",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Dans une classe multigrade, une bonne organisation consiste à :",
+  "choix": [
+   "alterner travail avec le maître et travail autonome ou en tutorat",
+   "enseigner à un seul niveau toute l'année",
+   "faire la même évaluation à tous les niveaux sans distinction",
+   "laisser les petits sans activité"
+  ],
+  "reponse": 0,
+  "explication": "Le maître répartit son temps entre les groupes.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-144",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le tutorat entre élèves profite :",
+  "choix": [
+   "à personne",
+   "souvent à la fois au tuteur et à l'élève aidé",
+   "au seul maître",
+   "uniquement au plus faible, jamais au tuteur"
+  ],
+  "reponse": 1,
+  "explication": "Expliquer consolide aussi le savoir du tuteur.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-145",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Les technologies numériques en classe sont utiles lorsqu'elles :",
+  "choix": [
+   "distraient les élèves sans but",
+   "servent un objectif d'apprentissage précis",
+   "remplacent toute réflexion personnelle de l'élève",
+   "suppriment complètement le rôle de l'enseignant auprès des élèves"
+  ],
+  "reponse": 1,
+  "explication": "L'outil reste au service de la pédagogie.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-146",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La « classe inversée » consiste à :",
+  "choix": [
+   "commencer l'année par la fin du programme en examen",
+   "faire découvrir les contenus avant le cours et consacrer la classe aux activités",
+   "placer le maître au fond de la salle pendant que les élèves copient sans activité ni objectif",
+   "interdire les devoirs"
+  ],
+  "reponse": 1,
+  "explication": "Le temps en présence sert à pratiquer.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-147",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La formation continue des enseignants a pour but :",
+  "choix": [
+   "d'actualiser et de renforcer leurs compétences au cours de la carrière",
+   "de supprimer les inspections",
+   "de réduire leur salaire",
+   "de remplacer la formation initiale que reçoivent les élèves"
+  ],
+  "reponse": 0,
+  "explication": "Elle complète la formation initiale.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-148",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Une visite de classe par un encadreur pédagogique vise surtout :",
+  "choix": [
+   "à punir les élèves",
+   "à vendre des manuels",
+   "à organiser les élections des représentants des enseignants",
+   "à conseiller et améliorer les pratiques d'enseignement"
+  ],
+  "reponse": 3,
+  "explication": "Elle est suivie d'un échange.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-149",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La lecture à haute voix entraîne particulièrement :",
+  "choix": [
+   "la soudure des métaux en atelier",
+   "le calcul des surfaces et des volumes",
+   "la course",
+   "la fluidité et la prononciation"
+  ],
+  "reponse": 3,
+  "explication": "Elle ne suffit pas à garantir la compréhension.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-150",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La méthode syllabique d'apprentissage de la lecture part :",
+  "choix": [
+   "de textes entiers appris par cœur, sans analyser les lettres",
+   "des lettres et des sons pour former des syllabes puis des mots",
+   "des chiffres",
+   "des règles de grammaire complexes"
+  ],
+  "reponse": 1,
+  "explication": "La méthode globale part au contraire de mots ou de phrases.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-151",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La méthode globale de lecture part :",
+  "choix": [
+   "de la conjugaison",
+   "de mots ou de phrases reconnus dans leur ensemble",
+   "des lettres et des sons étudiés isolément, avant tout mot",
+   "du calcul"
+  ],
+  "reponse": 1,
+  "explication": "Les méthodes mixtes combinent les deux démarches.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-152",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Pour introduire les fractions, il est pédagogiquement préférable de :",
+  "choix": [
+   "partir de partages d'objets concrets",
+   "commencer par des équations abstraites",
+   "faire apprendre des formules sans exemples",
+   "éviter tout dessin"
+  ],
+  "reponse": 0,
+  "explication": "Le concret précède l'abstraction.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-153",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "En sciences, la démarche expérimentale commence généralement par :",
+  "choix": [
+   "la rédaction de la conclusion",
+   "une observation et une question",
+   "la récréation",
+   "la note"
+  ],
+  "reponse": 1,
+  "explication": "Suivent hypothèse, expérience, résultats et interprétation.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-154",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Dans la démarche d'investigation, une hypothèse est :",
+  "choix": [
+   "une punition donnée à l'élève distrait",
+   "une note",
+   "une vérité définitive à ne pas vérifier",
+   "une réponse provisoire à vérifier"
+  ],
+  "reponse": 3,
+  "explication": "L'expérience permet de la confirmer ou de l'infirmer.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-155",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Un support visuel au tableau doit être :",
+  "choix": [
+   "lisible, organisé et en lien avec la leçon",
+   "effacé avant d'être lu",
+   "sans rapport avec le cours",
+   "écrit en très petits caractères illisibles"
+  ],
+  "reponse": 0,
+  "explication": "Il aide à structurer la compréhension.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-156",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La planification à rebours consiste à :",
+  "choix": [
+   "définir d'abord les acquis visés et leur évaluation, puis les activités",
+   "enseigner les leçons de la dernière à la première, sans raison",
+   "évaluer sans avoir enseigné",
+   "commencer par les activités sans objectif"
+  ],
+  "reponse": 0,
+  "explication": "Elle assure la cohérence.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-157",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La cohérence pédagogique suppose l'accord entre :",
+  "choix": [
+   "la taille moyenne des élèves et le volume du programme",
+   "les objectifs, les activités et l'évaluation",
+   "les horaires et les menus",
+   "le salaire de l'enseignant et la note de l'élève"
+  ],
+  "reponse": 1,
+  "explication": "On parle parfois d'alignement pédagogique.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-158",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Évaluer ce qui n'a pas été enseigné :",
+  "choix": [
+   "fausse le jugement sur les acquis",
+   "est la meilleure méthode d'évaluation",
+   "augmente la validité",
+   "est obligatoire dans tous les examens"
+  ],
+  "reponse": 0,
+  "explication": "L'évaluation doit correspondre aux apprentissages visés.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-159",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La moyenne d'une classe ne suffit pas à juger son niveau car elle :",
+  "choix": [
+   "masque la dispersion des résultats",
+   "ne peut jamais être calculée en classe",
+   "est toujours fausse",
+   "dépend de la couleur des copies"
+  ],
+  "reponse": 0,
+  "explication": "Il faut aussi regarder la répartition des notes.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-160",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Un élève a obtenu 12, 15 et 9 sur 20 à trois devoirs de même poids. Sa moyenne est :",
+  "choix": [
+   "11",
+   "36",
+   "13",
+   "12"
+  ],
+  "reponse": 3,
+  "explication": "36 divisé par 3.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-161",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Sur 40 élèves, 30 réussissent un examen. Le taux de réussite est de :",
+  "choix": [
+   "80 %",
+   "30 %",
+   "75 %",
+   "70 %"
+  ],
+  "reponse": 2,
+  "explication": "30 divisé par 40.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-162",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le taux brut de scolarisation peut dépasser 100 % parce qu'il inclut :",
+  "choix": [
+   "tous les enfants du même âge qui ne sont pas scolarisés",
+   "des élèves plus âgés ou plus jeunes que l'âge officiel du cycle",
+   "les enseignants",
+   "des élèves comptés deux fois obligatoirement"
+  ],
+  "reponse": 1,
+  "explication": "Le taux net ne retient que l'âge officiel.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-163",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le taux net de scolarisation rapporte :",
+  "choix": [
+   "les diplômés aux enseignants",
+   "tous les élèves inscrits à la population totale du pays",
+   "les classes aux écoles",
+   "les élèves d'âge officiel du cycle à la population de cet âge"
+  ],
+  "reponse": 3,
+  "explication": "Il ne peut en principe dépasser 100 %.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-164",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le ratio élèves-enseignant correspond :",
+  "choix": [
+   "à la surface de la salle disponible par élève",
+   "au salaire par élève",
+   "au nombre de classes par école",
+   "au nombre d'élèves divisé par le nombre d'enseignants"
+  ],
+  "reponse": 3,
+  "explication": "C'est un indicateur d'encadrement.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-165",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "L'indice de parité filles-garçons égal à 1 indique :",
+  "choix": [
+   "l'absence de filles",
+   "deux fois plus de garçons que de filles",
+   "une égalité des taux entre les deux sexes",
+   "une seule élève"
+  ],
+  "reponse": 2,
+  "explication": "Il rapporte l'indicateur des filles à celui des garçons.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-166",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Un redoublement consiste à :",
+  "choix": [
+   "quitter définitivement l'école",
+   "sauter directement une classe",
+   "changer de métier",
+   "refaire la même classe"
+  ],
+  "reponse": 3,
+  "explication": "Son efficacité est discutée.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-167",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Une pédagogie centrée sur l'apprenant :",
+  "choix": [
+   "ignore ses difficultés",
+   "part de ses acquis et le rend actif",
+   "supprime les objectifs",
+   "réduit l'élève au silence et ne tient aucun compte de ce qu'il sait déjà"
+  ],
+  "reponse": 1,
+  "explication": "L'enseignant y devient guide et médiateur.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-168",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le rôle de médiateur de l'enseignant consiste à :",
+  "choix": [
+   "aider l'élève à construire le lien avec le savoir",
+   "remplacer les parents en tout",
+   "juger les conflits fonciers entre familles",
+   "dicter sans explication"
+  ],
+  "reponse": 0,
+  "explication": "Il guide, questionne et reformule.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-169",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La gestion du temps en classe demande :",
+  "choix": [
+   "de prévoir une durée pour chaque étape de la leçon",
+   "de ne jamais consulter l'heure et de prolonger chaque activité sans limite",
+   "de supprimer la synthèse",
+   "d'improviser toute la journée sans aucune préparation"
+  ],
+  "reponse": 0,
+  "explication": "La fiche de préparation l'indique.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-170",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "L'éducation civique vise surtout à :",
+  "choix": [
+   "former des citoyens connaissant leurs droits et devoirs",
+   "apprendre la comptabilité analytique des entreprises",
+   "préparer uniquement au sport",
+   "enseigner la soudure"
+  ],
+  "reponse": 0,
+  "explication": "Elle prépare à la vie en société.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-171",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "L'éducation environnementale cherche à :",
+  "choix": [
+   "encourager le brûlage des déchets plastiques dans la cour de l'école",
+   "ignorer la gestion de l'eau",
+   "développer des comportements responsables envers le milieu",
+   "supprimer les arbres de l'école"
+  ],
+  "reponse": 2,
+  "explication": "Elle associe savoirs et gestes quotidiens.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-172",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La scolarisation en situation d'urgence vise à :",
+  "choix": [
+   "fermer durablement toutes les écoles",
+   "maintenir la continuité éducative des enfants affectés par une crise",
+   "supprimer l'appui psychosocial",
+   "réserver les salles de classe aux adultes tant que la crise n'est pas terminée"
+  ],
+  "reponse": 1,
+  "explication": "Elle comporte souvent un soutien aux enfants traumatisés.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-173",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Pour un élève nouvellement arrivé après un déplacement, l'enseignant doit :",
+  "choix": [
+   "le noter zéro d'office",
+   "refuser de lui parler avant qu'il ait tout rattrapé",
+   "l'accueillir, repérer ses acquis et l'aider à s'intégrer",
+   "le laisser au fond sans activité"
+  ],
+  "reponse": 2,
+  "explication": "Un accueil bienveillant facilite la reprise.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-174",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La devise pédagogique « aller du simple au complexe » conseille de :",
+  "choix": [
+   "éviter les exemples",
+   "commencer par le plus difficile",
+   "mélanger toutes les notions d'un coup",
+   "graduer les difficultés"
+  ],
+  "reponse": 3,
+  "explication": "La progression soutient la réussite.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-175",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Un « pré-requis » est :",
+  "choix": [
+   "un frais d'inscription",
+   "une sanction prévue par le règlement pour un élève arrivé en retard en classe",
+   "un acquis nécessaire pour aborder un nouvel apprentissage",
+   "une récompense"
+  ],
+  "reponse": 2,
+  "explication": "L'évaluation diagnostique permet de le vérifier.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-176",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Avant une séance, préparer le matériel à l'avance permet surtout :",
+  "choix": [
+   "d'éviter les pertes de temps et d'assurer le déroulement prévu",
+   "de ne pas connaître le contenu",
+   "d'empêcher les élèves de manipuler les objets et de participer à la séance",
+   "de supprimer la leçon"
+  ],
+  "reponse": 0,
+  "explication": "La préparation matérielle fait partie de la préparation de la leçon.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-177",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Lorsqu'une grande partie de la classe échoue à un exercice, l'enseignant devrait d'abord :",
+  "choix": [
+   "passer au chapitre suivant sans rien dire",
+   "punir toute la classe",
+   "supprimer les évaluations",
+   "revoir son explication et l'exercice proposé"
+  ],
+  "reponse": 3,
+  "explication": "Un échec massif interroge aussi l'enseignement.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-178",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Donner des exemples tirés du milieu de vie des élèves permet :",
+  "choix": [
+   "de réduire la participation des élèves en classe",
+   "de donner du sens à la notion étudiée",
+   "de compliquer inutilement",
+   "d'éviter toute abstraction pour toujours"
+  ],
+  "reponse": 1,
+  "explication": "Le familier aide à comprendre le nouveau.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-179",
+  "matiere": "ped",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La « zone » des tâches que l'élève réussit seul, comparée à celle qu'il réussit avec aide, permet à l'enseignant :",
+  "choix": [
+   "de situer le niveau de difficulté le plus profitable",
+   "de supprimer toute forme d'aide dans la classe",
+   "de fixer le calendrier des congés",
+   "de classer les familles"
+  ],
+  "reponse": 0,
+  "explication": "C'est l'usage pratique de la notion de zone proximale.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "ped-180",
+  "matiere": "ped",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Un devoir à la maison est surtout pertinent lorsqu'il :",
+  "choix": [
+   "porte sur une notion jamais abordée",
+   "est donné comme punition",
+   "est réalisable par l'élève et prolonge un apprentissage vu en classe",
+   "exige un matériel introuvable dans le village et l'aide permanente d'un spécialiste"
+  ],
+  "reponse": 2,
+  "explication": "Il doit rester accessible sans aide spécialisée.",
   "source": "",
   "verifie_le": "2027-01-01"
  }

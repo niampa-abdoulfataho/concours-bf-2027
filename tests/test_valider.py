@@ -87,3 +87,12 @@ def test_concours_libres(tmp_path):
     chemin.write_text(json.dumps([libre, libre | {"categorie": 3}]), encoding="utf-8")
     erreurs = valider_dossier(tmp_path)
     assert any("double" in e for e in erreurs) and any("categorie" in e for e in erreurs)
+
+
+def test_biais_de_longueur():
+    from valider import biais_longueur
+    biaisee = [{"choix": ["réponse nettement plus longue", "a", "b", "c"], "reponse": 0}] * 30
+    saine = [{"choix": ["a", "réponse nettement plus longue", "b", "c"], "reponse": 0}] * 30
+    assert biais_longueur(biaisee)
+    assert biais_longueur(saine) == []
+    assert biais_longueur(biaisee[:10]) == []

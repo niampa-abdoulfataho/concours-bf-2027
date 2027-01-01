@@ -27,7 +27,7 @@
   ],
   "question": "Quel est l'agent responsable du paludisme ?",
   "choix": [
-   "Un champignon du genre Candida",
+   "Un champignon microscopique du genre Candida",
    "Une bactérie du genre Vibrio",
    "Un parasite du genre Plasmodium",
    "Un virus de la famille des coronavirus"
@@ -49,7 +49,7 @@
    "la poignée de main",
    "la piqûre d'un moustique anophèle femelle",
    "la mouche tsé-tsé",
-   "l'air respiré"
+   "l'air respiré près d'une personne malade"
   ],
   "reponse": 1,
   "explication": "L'anophèle femelle infectée transmet le parasite lors d'un repas de sang.",
@@ -65,7 +65,7 @@
   ],
   "question": "Quel moyen protège le mieux contre les piqûres de moustiques pendant le sommeil ?",
   "choix": [
-   "Le port d'un chapeau",
+   "Le port d'un chapeau à larges bords pendant toute la nuit",
    "La moustiquaire imprégnée d'insecticide",
    "La fermeture des yeux",
    "La prise de vitamine C"
@@ -87,7 +87,7 @@
    "la rougeole",
    "les formes graves de la tuberculose",
    "la fièvre jaune",
-   "le tétanos"
+   "le tétanos, y compris chez le nouveau-né"
   ],
   "reponse": 1,
   "explication": "Le BCG, administré tôt dans la vie, réduit le risque de formes graves de tuberculose chez l'enfant.",
@@ -103,9 +103,9 @@
   ],
   "question": "Le choléra est causé par :",
   "choix": [
-   "un virus à ARN",
+   "un virus à ARN transmis par voie aérienne",
    "une bactérie, Vibrio cholerae",
-   "un ver intestinal",
+   "un ver intestinal transmis par la viande crue",
    "un parasite Plasmodium"
   ],
   "reponse": 1,
@@ -123,7 +123,7 @@
   "question": "Quelle mesure prévient le mieux les maladies diarrhéiques ?",
   "choix": [
    "Éviter toute vaccination",
-   "Dormir sans moustiquaire",
+   "Dormir sans moustiquaire près d'une eau jamais couverte",
    "Se laver les mains au savon et consommer de l'eau potable",
    "Porter des lunettes"
   ],
@@ -142,7 +142,7 @@
   "question": "Le premier traitement de la déshydratation modérée due à la diarrhée est :",
   "choix": [
    "un antibiotique systématique",
-   "la suppression de toute boisson",
+   "la suppression de toute boisson et de toute alimentation pendant au moins deux jours",
    "un bain chaud",
    "la réhydratation par voie orale avec des sels (SRO)"
   ],
@@ -201,7 +201,7 @@
    "La transmission de la mère à l'enfant sans traitement",
    "Le partage d'une seringue",
    "Serrer la main d'une personne",
-   "Un rapport sexuel non protégé"
+   "Un rapport sexuel sans aucune protection"
   ],
   "reponse": 2,
   "explication": "Le VIH ne se transmet pas par les contacts sociaux ordinaires.",
@@ -422,7 +422,7 @@
   "question": "La méningite est une inflammation :",
   "choix": [
    "des membranes qui entourent le cerveau et la moelle épinière",
-   "de l'enveloppe du cœur",
+   "de la membrane et des parois qui enveloppent le muscle du cœur et ses valves",
    "de la paroi de l'estomac",
    "des articulations"
   ],
@@ -442,7 +442,7 @@
    "empêcher l'introduction de microbes",
    "détruire les microbes déjà présents sur une plaie",
    "mesurer la tension",
-   "endormir le patient"
+   "endormir le patient avant l'opération"
   ],
   "reponse": 0,
   "explication": "L'asepsie est préventive. L'antisepsie détruit ou inhibe les microbes présents sur les tissus vivants.",
@@ -459,7 +459,7 @@
   "question": "Après une piqûre avec une aiguille, il ne faut pas :",
   "choix": [
    "remettre le capuchon à la main sur l'aiguille usagée",
-   "se laver les mains",
+   "se laver soigneusement les mains à l'eau propre et au savon avant puis après le soin",
    "jeter l'aiguille dans une boîte de sécurité",
    "porter des gants pour les soins"
   ],
@@ -479,7 +479,7 @@
   "choix": [
    "attendre l'apparition de signes",
    "laver longuement la plaie à l'eau et au savon puis consulter en urgence",
-   "appliquer de la terre sur la plaie",
+   "appliquer de la terre et de la cendre sur la plaie, puis la bander",
    "recoudre soi-même la plaie"
   ],
   "reponse": 1,
@@ -496,8 +496,8 @@
   "question": "Une personne inconsciente qui respire normalement, sans traumatisme suspecté, doit être placée :",
   "choix": [
    "en position latérale de sécurité",
-   "à plat ventre le visage au sol",
-   "assise la tête en avant",
+   "à plat ventre, le visage tourné contre le sol et les bras sous la poitrine",
+   "assise sur une chaise, la tête penchée en avant",
    "debout contre un mur"
   ],
   "reponse": 0,
@@ -515,7 +515,7 @@
   "question": "Le tétanos se contracte le plus souvent par :",
   "choix": [
    "la consommation d'eau salée",
-   "la toux d'un malade",
+   "la toux ou les éternuements d'un malade",
    "la piqûre d'un anophèle",
    "la contamination d'une plaie"
   ],
@@ -536,7 +536,7 @@
    "physique, mental et social",
    "physique uniquement",
    "financier et professionnel",
-   "scolaire et religieux"
+   "scolaire et religieux seulement"
   ],
   "reponse": 0,
   "explication": "L'OMS précise que la santé ne consiste pas seulement en une absence de maladie ou d'infirmité.",
@@ -552,12 +552,2806 @@
   "question": "Une maladie endémique est une maladie :",
   "choix": [
    "qui touche uniquement une personne",
-   "qui a disparu du monde",
+   "qui a complètement disparu de la surface du monde",
    "présente de façon habituelle dans une région",
    "qui se répand sur tous les continents en même temps"
   ],
   "reponse": 2,
   "explication": "L'épidémie est une hausse inhabituelle des cas et la pandémie une épidémie étendue au monde.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-031",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "L'anatomie étudie :",
+  "choix": [
+   "les médicaments et leurs effets, à l'exclusion du corps",
+   "la structure des organismes et de leurs organes",
+   "le fonctionnement des marchés et la formation des prix",
+   "les lois fiscales"
+  ],
+  "reponse": 1,
+  "explication": "La physiologie, elle, étudie le fonctionnement.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-032",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La physiologie étudie :",
+  "choix": [
+   "le fonctionnement des organes et des systèmes",
+   "la seule forme des os, sans le rôle des organes",
+   "les roches",
+   "les textes de loi"
+  ],
+  "reponse": 0,
+  "explication": "Elle complète l'anatomie.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-033",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Combien d'os compte environ le squelette d'un adulte ?",
+  "choix": [
+   "106",
+   "306",
+   "606",
+   "206"
+  ],
+  "reponse": 3,
+  "explication": "Le nouveau-né en a davantage, certains se soudent ensuite.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-034",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel est l'os le plus long du corps humain ?",
+  "choix": [
+   "Le tibia",
+   "Le fémur",
+   "Le radius",
+   "La clavicule"
+  ],
+  "reponse": 1,
+  "explication": "Il est situé dans la cuisse.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-035",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La boîte crânienne protège principalement :",
+  "choix": [
+   "le cœur",
+   "les reins",
+   "l'estomac",
+   "l'encéphale"
+  ],
+  "reponse": 3,
+  "explication": "Le crâne entoure le cerveau et le cervelet.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-036",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La cage thoracique protège notamment :",
+  "choix": [
+   "le cœur et les poumons",
+   "le cerveau",
+   "la vessie",
+   "les intestins uniquement"
+  ],
+  "reponse": 0,
+  "explication": "Côtes, sternum et vertèbres la forment.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-037",
+  "matiere": "san",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel type de muscle se contracte volontairement ?",
+  "choix": [
+   "Le muscle cardiaque",
+   "Le muscle strié squelettique",
+   "Le muscle lisse de l'intestin",
+   "Le muscle lisse des vaisseaux"
+  ],
+  "reponse": 1,
+  "explication": "Les autres échappent à la volonté.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-038",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel organe propulse le sang dans les vaisseaux ?",
+  "choix": [
+   "Le pancréas",
+   "La vésicule biliaire",
+   "Le cœur",
+   "La rate"
+  ],
+  "reponse": 2,
+  "explication": "C'est un muscle creux.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-039",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Le cœur humain comporte :",
+  "choix": [
+   "deux cavités",
+   "quatre cavités",
+   "trois cavités",
+   "six cavités"
+  ],
+  "reponse": 1,
+  "explication": "Deux oreillettes et deux ventricules.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-040",
+  "matiere": "san",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Les vaisseaux qui ramènent le sang vers le cœur sont :",
+  "choix": [
+   "les nerfs",
+   "les artères",
+   "les bronches",
+   "les veines"
+  ],
+  "reponse": 3,
+  "explication": "Les artères partent du cœur.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-041",
+  "matiere": "san",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle cavité cardiaque envoie le sang dans l'aorte ?",
+  "choix": [
+   "L'oreillette gauche",
+   "L'oreillette droite",
+   "Le ventricule droit",
+   "Le ventricule gauche"
+  ],
+  "reponse": 3,
+  "explication": "Il alimente la grande circulation.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-042",
+  "matiere": "san",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La petite circulation relie le cœur :",
+  "choix": [
+   "aux muscles des jambes",
+   "au cerveau seulement",
+   "aux poumons",
+   "aux reins"
+  ],
+  "reponse": 2,
+  "explication": "Le sang s'y charge en dioxygène.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-043",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Les globules blancs participent principalement :",
+  "choix": [
+   "à la formation des os",
+   "à la défense de l'organisme",
+   "à la digestion des graisses",
+   "au transport du dioxygène"
+  ],
+  "reponse": 1,
+  "explication": "Ce sont des cellules de l'immunité.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-044",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Les plaquettes interviennent surtout dans :",
+  "choix": [
+   "la digestion",
+   "la vision",
+   "la respiration cellulaire",
+   "la coagulation du sang"
+  ],
+  "reponse": 3,
+  "explication": "Elles aident à arrêter les saignements.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-045",
+  "matiere": "san",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La partie liquide du sang est appelée :",
+  "choix": [
+   "la lymphe",
+   "le plasma",
+   "le liquide céphalorachidien",
+   "la bile"
+  ],
+  "reponse": 1,
+  "explication": "Les cellules sanguines y baignent.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-046",
+  "matiere": "san",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Selon le système ABO, un sujet du groupe AB est classiquement appelé :",
+  "choix": [
+   "receveur universel",
+   "sujet sans aucun antigène",
+   "non transfusable",
+   "donneur universel"
+  ],
+  "reponse": 0,
+  "explication": "Il ne possède ni anticorps anti-A ni anti-B.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-047",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "L'échange des gaz dans les poumons se fait au niveau :",
+  "choix": [
+   "des fosses nasales",
+   "de la trachée",
+   "du larynx",
+   "des alvéoles"
+  ],
+  "reponse": 3,
+  "explication": "Leur paroi très fine facilite la diffusion.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-048",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Le muscle principal de la respiration est :",
+  "choix": [
+   "le biceps",
+   "le mollet",
+   "le diaphragme",
+   "le deltoïde"
+  ],
+  "reponse": 2,
+  "explication": "Sa contraction provoque l'inspiration.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-049",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Où commence la digestion chimique des glucides ?",
+  "choix": [
+   "Dans le gros intestin",
+   "Dans la vessie",
+   "Dans la bouche",
+   "Dans le rectum"
+  ],
+  "reponse": 2,
+  "explication": "L'amylase salivaire attaque l'amidon.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-050",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "L'absorption des nutriments se fait principalement :",
+  "choix": [
+   "dans le haut de l'œsophage",
+   "dans la bouche",
+   "dans le rectum",
+   "dans l'intestin grêle"
+  ],
+  "reponse": 3,
+  "explication": "Les villosités augmentent la surface d'échange.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-051",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel organe produit la bile ?",
+  "choix": [
+   "Le rein",
+   "La rate",
+   "Le foie",
+   "Le cœur"
+  ],
+  "reponse": 2,
+  "explication": "Elle est stockée dans la vésicule biliaire.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-052",
+  "matiere": "san",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La bile facilite surtout la digestion :",
+  "choix": [
+   "des graisses",
+   "des sels minéraux",
+   "de l'eau",
+   "des fibres"
+  ],
+  "reponse": 0,
+  "explication": "Elle émulsionne les lipides.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-053",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "L'urine est stockée avant son élimination dans :",
+  "choix": [
+   "la vésicule biliaire",
+   "la vessie",
+   "le côlon",
+   "l'urètre"
+  ],
+  "reponse": 1,
+  "explication": "Elle arrive des reins par les uretères.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-054",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel organe est le centre de commande du système nerveux ?",
+  "choix": [
+   "L'encéphale",
+   "Le poumon",
+   "L'estomac",
+   "Le foie"
+  ],
+  "reponse": 0,
+  "explication": "Il traite les informations et commande les réponses.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-055",
+  "matiere": "san",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le cervelet intervient surtout dans :",
+  "choix": [
+   "la production de l'urine et son évacuation vers la vessie",
+   "la coagulation",
+   "la coordination des mouvements et l'équilibre",
+   "la digestion"
+  ],
+  "reponse": 2,
+  "explication": "Son atteinte trouble la marche.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-056",
+  "matiere": "san",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La cellule de base du système nerveux est :",
+  "choix": [
+   "l'alvéole",
+   "le globule rouge",
+   "le neurone",
+   "le globule blanc"
+  ],
+  "reponse": 2,
+  "explication": "Il transmet l'influx nerveux.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-057",
+  "matiere": "san",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "L'unité fonctionnelle du rein est :",
+  "choix": [
+   "le neurone",
+   "l'alvéole",
+   "la villosité",
+   "le néphron"
+  ],
+  "reponse": 3,
+  "explication": "Chaque rein en compte environ un million.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-058",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel est l'organe le plus étendu du corps humain ?",
+  "choix": [
+   "Le cerveau",
+   "La peau",
+   "Le foie",
+   "Le poumon"
+  ],
+  "reponse": 1,
+  "explication": "Elle protège et régule la température.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-059",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Les organes des sens comprennent notamment :",
+  "choix": [
+   "l'œil, l'oreille, le nez, la langue et la peau",
+   "le cœur, la rate, les artères et l'ensemble des veines",
+   "le foie, les deux reins, la vessie et l'ensemble des uretères",
+   "l'estomac et le côlon"
+  ],
+  "reponse": 0,
+  "explication": "Ils renseignent sur l'environnement.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-060",
+  "matiere": "san",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle hormone, produite par le pancréas, élève la glycémie ?",
+  "choix": [
+   "Le glucagon",
+   "L'insuline",
+   "L'adrénaline",
+   "La thyroxine"
+  ],
+  "reponse": 0,
+  "explication": "Il s'oppose à l'action de l'insuline.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-061",
+  "matiere": "san",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La glande thyroïde est située :",
+  "choix": [
+   "dans l'abdomen",
+   "dans la cuisse",
+   "à la base du cou",
+   "dans le crâne"
+  ],
+  "reponse": 2,
+  "explication": "Elle a besoin d'iode.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-062",
+  "matiere": "san",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La fécondation a lieu normalement :",
+  "choix": [
+   "dans la vessie, au moment du remplissage par l'urine",
+   "dans la trompe de Fallope",
+   "dans le col de l'utérus",
+   "dans le vagin"
+  ],
+  "reponse": 1,
+  "explication": "L'œuf migre ensuite vers l'utérus.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-063",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La nidation de l'œuf se fait normalement :",
+  "choix": [
+   "dans un des ovaires",
+   "dans l'utérus",
+   "dans le rein",
+   "dans l'intestin"
+  ],
+  "reponse": 1,
+  "explication": "Une implantation ailleurs est une grossesse extra-utérine.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-064",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La durée habituelle d'une grossesse humaine est d'environ :",
+  "choix": [
+   "12 mois",
+   "5 mois",
+   "9 mois",
+   "15 mois"
+  ],
+  "reponse": 2,
+  "explication": "Soit environ 40 semaines d'aménorrhée.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-065",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Les échanges entre la mère et le fœtus se font par :",
+  "choix": [
+   "l'estomac",
+   "les ovaires",
+   "la vessie",
+   "le placenta"
+  ],
+  "reponse": 3,
+  "explication": "Le cordon ombilical le relie au fœtus.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-066",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La consultation prénatale sert à :",
+  "choix": [
+   "remplacer l'accouchement",
+   "traiter les fractures et les entorses des membres chez les adultes",
+   "suivre la grossesse et dépister les risques",
+   "vacciner uniquement le père"
+  ],
+  "reponse": 2,
+  "explication": "Elle protège la mère et l'enfant.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-067",
+  "matiere": "san",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Une hémorragie abondante après l'accouchement est :",
+  "choix": [
+   "toujours normale",
+   "un signe de guérison",
+   "un phénomène sans aucune gravité",
+   "une urgence vitale"
+  ],
+  "reponse": 3,
+  "explication": "Elle est une cause majeure de décès maternel.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-068",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Le premier lait sécrété après l'accouchement, riche en anticorps, est :",
+  "choix": [
+   "le plasma",
+   "la bile",
+   "le méconium",
+   "le colostrum"
+  ],
+  "reponse": 3,
+  "explication": "Il doit être donné au nouveau-né.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-069",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Selon l'OMS, dans quel délai après la naissance faut-il commencer l'allaitement ?",
+  "choix": [
+   "Après trois jours complets au moins",
+   "Après une semaine",
+   "Après un mois",
+   "Dans l'heure qui suit la naissance"
+  ],
+  "reponse": 3,
+  "explication": "La mise au sein précoce est recommandée.",
+  "source": "https://www.who.int/fr/news-room/fact-sheets/detail/infant-and-young-child-feeding",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-070",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "L'OMS recommande de poursuivre l'allaitement, avec des aliments complémentaires, jusqu'à :",
+  "choix": [
+   "4 mois",
+   "9 mois au maximum",
+   "2 ans ou plus",
+   "6 mois au maximum"
+  ],
+  "reponse": 2,
+  "explication": "Les compléments sont introduits à partir de 6 mois.",
+  "source": "https://www.who.int/fr/news-room/fact-sheets/detail/infant-and-young-child-feeding",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-071",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Le kwashiorkor est une forme de malnutrition surtout liée à :",
+  "choix": [
+   "un excès de sucre dans l'alimentation",
+   "un excès de vitamine C",
+   "une infection par un moustique",
+   "une carence en protéines"
+  ],
+  "reponse": 3,
+  "explication": "Les œdèmes sont caractéristiques.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-072",
+  "matiere": "san",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le marasme correspond à :",
+  "choix": [
+   "une intoxication alimentaire aiguë provoquée par un repas avarié",
+   "une allergie",
+   "une dénutrition sévère avec fonte des graisses et des muscles",
+   "un excès de poids"
+  ],
+  "reponse": 2,
+  "explication": "Il résulte d'un manque global d'apports.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-073",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La carence en vitamine A peut provoquer :",
+  "choix": [
+   "le scorbut",
+   "des troubles de la vision, notamment nocturne",
+   "une surdité présente dès la naissance et toujours définitive",
+   "un goitre"
+  ],
+  "reponse": 1,
+  "explication": "Elle affaiblit aussi les défenses.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-074",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La carence en vitamine D chez l'enfant provoque :",
+  "choix": [
+   "la pellagre",
+   "le béribéri",
+   "le scorbut",
+   "le rachitisme"
+  ],
+  "reponse": 3,
+  "explication": "Les os se déforment.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-075",
+  "matiere": "san",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le béribéri est dû à une carence en :",
+  "choix": [
+   "vitamine D",
+   "vitamine C",
+   "vitamine K",
+   "vitamine B1"
+  ],
+  "reponse": 3,
+  "explication": "La vitamine B1 est aussi appelée thiamine.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-076",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Lequel de ces aliments est particulièrement riche en protéines ?",
+  "choix": [
+   "L'huile",
+   "Le sel",
+   "Le niébé",
+   "Le sucre"
+  ],
+  "reponse": 2,
+  "explication": "Les légumineuses sont de bonnes sources de protéines.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-077",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Les principaux nutriments énergétiques sont :",
+  "choix": [
+   "les vitamines uniquement",
+   "les fibres alimentaires, l'iode et le fer",
+   "l'eau et le sel",
+   "les glucides, les lipides et les protéines"
+  ],
+  "reponse": 3,
+  "explication": "Les lipides fournissent le plus d'énergie par gramme.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-078",
+  "matiere": "san",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Un gramme de lipides fournit environ :",
+  "choix": [
+   "4 kilocalories",
+   "9 kilocalories",
+   "20 kilocalories",
+   "1 kilocalorie"
+  ],
+  "reponse": 1,
+  "explication": "Glucides et protéines en fournissent environ 4.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-079",
+  "matiere": "san",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "L'indice de masse corporelle se calcule en divisant le poids en kilogrammes par :",
+  "choix": [
+   "le tour de taille mesuré en centimètres",
+   "le carré de la taille en mètres",
+   "la taille exprimée en centimètres",
+   "l'âge en années"
+  ],
+  "reponse": 1,
+  "explication": "IMC = P / T².",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-080",
+  "matiere": "san",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Un adulte de 72 kg mesurant 1,80 m a un IMC d'environ :",
+  "choix": [
+   "18",
+   "40",
+   "30",
+   "22"
+  ],
+  "reponse": 3,
+  "explication": "72 divisé par 3,24 donne environ 22,2.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-081",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Le périmètre brachial sert surtout à dépister :",
+  "choix": [
+   "la malnutrition, notamment chez le jeune enfant",
+   "la myopie",
+   "l'hypertension artérielle chez les personnes âgées",
+   "le paludisme"
+  ],
+  "reponse": 0,
+  "explication": "Un ruban gradué mesure le tour du bras.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-082",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Un vaccin agit principalement en :",
+  "choix": [
+   "remplaçant les globules rouges perdus lors d'une hémorragie abondante",
+   "supprimant la fièvre",
+   "stimulant le système immunitaire avant la rencontre avec l'agent infectieux",
+   "tuant tous les microbes du corps"
+  ],
+  "reponse": 2,
+  "explication": "Il crée une mémoire immunitaire.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-083",
+  "matiere": "san",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La sérothérapie apporte :",
+  "choix": [
+   "un microbe vivant et virulent qui donne d'emblée une immunité valable à vie",
+   "une vitamine",
+   "des anticorps tout prêts, d'effet rapide mais temporaire",
+   "un antibiotique"
+  ],
+  "reponse": 2,
+  "explication": "La vaccination donne une protection active et durable.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-084",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Les antibiotiques agissent contre :",
+  "choix": [
+   "les virus du rhume",
+   "les fractures",
+   "les carences en fer",
+   "les bactéries"
+  ],
+  "reponse": 3,
+  "explication": "Ils sont inefficaces contre les virus.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-085",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Prendre des antibiotiques sans prescription favorise :",
+  "choix": [
+   "la résistance des bactéries",
+   "la guérison de toutes les maladies",
+   "la disparition des virus",
+   "l'immunité définitive"
+  ],
+  "reponse": 0,
+  "explication": "L'automédication rend les traitements moins efficaces.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-086",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "L'automédication désigne :",
+  "choix": [
+   "la consultation prénatale",
+   "une opération chirurgicale programmée et réalisée sous anesthésie générale à l'hôpital",
+   "la prise de médicaments sans avis d'un professionnel de santé",
+   "la vaccination en centre de santé"
+  ],
+  "reponse": 2,
+  "explication": "Elle expose à des erreurs et à des intoxications.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-087",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La posologie d'un médicament indique :",
+  "choix": [
+   "le nom et l'adresse du pharmacien",
+   "son prix",
+   "la dose et la fréquence des prises",
+   "sa couleur"
+  ],
+  "reponse": 2,
+  "explication": "Elle doit être respectée.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-088",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Avant d'utiliser un médicament, il faut vérifier notamment :",
+  "choix": [
+   "le poids de son emballage en carton",
+   "l'âge du vendeur",
+   "sa date de péremption",
+   "la couleur de la boîte seulement"
+  ],
+  "reponse": 2,
+  "explication": "Un produit périmé ne doit pas être utilisé.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-089",
+  "matiere": "san",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Une contre-indication est :",
+  "choix": [
+   "une dose recommandée",
+   "un effet toujours bénéfique",
+   "une situation dans laquelle un médicament ne doit pas être utilisé",
+   "un mode de conservation du médicament à l'abri de la chaleur et de la lumière du soleil"
+  ],
+  "reponse": 2,
+  "explication": "Elle vise à éviter un risque grave.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-090",
+  "matiere": "san",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La voie intraveineuse consiste à administrer un produit :",
+  "choix": [
+   "dans un muscle",
+   "directement dans une veine",
+   "sur la peau, sans effraction",
+   "sous la langue"
+  ],
+  "reponse": 1,
+  "explication": "Son action est rapide.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-091",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La tuberculose est causée par :",
+  "choix": [
+   "un champignon microscopique des poumons",
+   "un virus qui se transmet par les piqûres",
+   "un ver",
+   "une bactérie, le bacille de Koch"
+  ],
+  "reponse": 3,
+  "explication": "Il s'agit de Mycobacterium tuberculosis.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-092",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La tuberculose pulmonaire se transmet principalement :",
+  "choix": [
+   "par l'air, lorsqu'une personne malade tousse",
+   "par le sucre",
+   "par l'eau de boisson conservée dans des récipients ouverts",
+   "par les moustiques"
+  ],
+  "reponse": 0,
+  "explication": "L'aération réduit le risque.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-093",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Une toux qui persiste plus de deux semaines doit faire penser à rechercher :",
+  "choix": [
+   "la tuberculose",
+   "le tétanos",
+   "une fracture",
+   "une carie"
+  ],
+  "reponse": 0,
+  "explication": "Un examen des crachats est indiqué.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-094",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La rougeole est due à :",
+  "choix": [
+   "un parasite",
+   "une bactérie",
+   "un champignon",
+   "un virus"
+  ],
+  "reponse": 3,
+  "explication": "Elle est très contagieuse et évitable par la vaccination.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-095",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La poliomyélite peut entraîner :",
+  "choix": [
+   "une carie",
+   "un goitre",
+   "une cataracte",
+   "une paralysie"
+  ],
+  "reponse": 3,
+  "explication": "La vaccination la prévient.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-096",
+  "matiere": "san",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La fièvre typhoïde est causée par :",
+  "choix": [
+   "un Plasmodium",
+   "un acarien qui vit dans la literie des malades",
+   "une bactérie du genre Salmonella",
+   "un virus de la famille des rétrovirus"
+  ],
+  "reponse": 2,
+  "explication": "Elle se transmet par l'eau et les aliments souillés.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-097",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La bilharziose se contracte principalement :",
+  "choix": [
+   "par une morsure de chien",
+   "par la piqûre d'un anophèle femelle pendant la nuit",
+   "par l'air",
+   "au contact d'eaux douces contaminées"
+  ],
+  "reponse": 3,
+  "explication": "Des larves pénètrent à travers la peau.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-098",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La rage se transmet surtout par :",
+  "choix": [
+   "l'eau de puits",
+   "la morsure d'un animal infecté",
+   "les moustiques",
+   "le simple partage de vêtements ou de draps"
+  ],
+  "reponse": 1,
+  "explication": "Elle est mortelle une fois déclarée et se prévient par la vaccination.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-099",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La dengue est transmise par :",
+  "choix": [
+   "des tiques qui vivent dans les stocks de céréales",
+   "l'eau de boisson souillée par des matières fécales",
+   "des moustiques du genre Aedes",
+   "la mouche tsé-tsé"
+  ],
+  "reponse": 2,
+  "explication": "Les Aedes piquent surtout le jour.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-100",
+  "matiere": "san",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La maladie du sommeil est transmise par :",
+  "choix": [
+   "le pou du corps",
+   "la mouche tsé-tsé",
+   "l'anophèle",
+   "la puce"
+  ],
+  "reponse": 1,
+  "explication": "C'est la trypanosomiase humaine africaine.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-101",
+  "matiere": "san",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "L'onchocercose, ou cécité des rivières, est transmise par :",
+  "choix": [
+   "la simulie",
+   "le rat",
+   "la tique",
+   "l'anophèle"
+  ],
+  "reponse": 0,
+  "explication": "La simulie se reproduit dans les eaux courantes.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-102",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Le trachome est une maladie qui touche :",
+  "choix": [
+   "le foie",
+   "les reins",
+   "les yeux",
+   "les oreilles"
+  ],
+  "reponse": 2,
+  "explication": "Il peut conduire à la cécité.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-103",
+  "matiere": "san",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La lèpre est causée par :",
+  "choix": [
+   "un virus",
+   "une bactérie",
+   "un ver",
+   "un moustique"
+  ],
+  "reponse": 1,
+  "explication": "Mycobacterium leprae atteint la peau et les nerfs.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-104",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "L'hépatite virale atteint principalement :",
+  "choix": [
+   "les os",
+   "le foie",
+   "les poumons",
+   "la peau"
+  ],
+  "reponse": 1,
+  "explication": "Il existe plusieurs virus, dont B et C.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-105",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Un vaccin efficace est disponible contre :",
+  "choix": [
+   "le diabète de type 2",
+   "la drépanocytose",
+   "l'hypertension",
+   "l'hépatite B"
+  ],
+  "reponse": 3,
+  "explication": "Ce vaccin protège contre une infection du foie.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-106",
+  "matiere": "san",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La drépanocytose est :",
+  "choix": [
+   "une infection bactérienne",
+   "une maladie héréditaire de l'hémoglobine",
+   "une carence en iode",
+   "une maladie contagieuse transmise par l'eau de boisson"
+  ],
+  "reponse": 1,
+  "explication": "Les globules rouges se déforment en faucille.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-107",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Le diabète se caractérise par :",
+  "choix": [
+   "un manque de globules rouges",
+   "une fracture répétée des os longs survenant après le moindre choc",
+   "un taux de sucre dans le sang durablement élevé",
+   "une baisse de la vue uniquement"
+  ],
+  "reponse": 2,
+  "explication": "Il est lié à un défaut d'insuline ou de son action.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-108",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "L'hypertension artérielle est dangereuse notamment parce qu'elle :",
+  "choix": [
+   "protège le cœur et les vaisseaux contre toute maladie",
+   "augmente le risque d'accident vasculaire cérébral",
+   "donne toujours des symptômes nets",
+   "guérit toujours toute seule, sans suivi ni traitement, en quelques jours"
+  ],
+  "reponse": 1,
+  "explication": "Elle est souvent silencieuse.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-109",
+  "matiere": "san",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "On parle généralement d'hypertension chez l'adulte à partir d'une tension de :",
+  "choix": [
+   "140/90 mmHg",
+   "110/70 mmHg",
+   "100/65 mmHg",
+   "90/60 mmHg"
+  ],
+  "reponse": 0,
+  "explication": "Le diagnostic repose sur des mesures répétées.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-110",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Parmi ces facteurs, lequel réduit le risque de maladies cardiovasculaires ?",
+  "choix": [
+   "Le tabagisme",
+   "L'activité physique régulière",
+   "L'excès de sel",
+   "La sédentarité prolongée"
+  ],
+  "reponse": 1,
+  "explication": "L'alimentation équilibrée y contribue aussi.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-111",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Le tabac est un facteur de risque majeur :",
+  "choix": [
+   "du cancer du poumon",
+   "du goitre",
+   "du paludisme",
+   "de la poliomyélite"
+  ],
+  "reponse": 0,
+  "explication": "Il favorise aussi les maladies cardiaques et respiratoires.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-112",
+  "matiere": "san",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Une maladie non transmissible est par exemple :",
+  "choix": [
+   "le diabète",
+   "le choléra",
+   "la rougeole",
+   "la tuberculose"
+  ],
+  "reponse": 0,
+  "explication": "Elle ne passe pas d'une personne à l'autre.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-113",
+  "matiere": "san",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Une épidémie est :",
+  "choix": [
+   "une campagne de vaccination",
+   "la présence habituelle et stable d'une maladie à un niveau attendu dans une région donnée, année après année",
+   "la survenue d'un nombre de cas nettement supérieur à l'attendu dans une population et une période données",
+   "un seul cas guéri"
+  ],
+  "reponse": 2,
+  "explication": "La pandémie en est l'extension à plusieurs continents.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-114",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Une pandémie est une épidémie :",
+  "choix": [
+   "limitée à une seule famille ou concession",
+   "sans aucun malade",
+   "étendue à de nombreux pays et continents",
+   "réservée aux animaux"
+  ],
+  "reponse": 2,
+  "explication": "Sa portée géographique est très large.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-115",
+  "matiere": "san",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "L'incidence d'une maladie mesure :",
+  "choix": [
+   "le nombre de nouveaux cas pendant une période",
+   "le nombre de guérisons obtenues à l'hôpital",
+   "le nombre total de malades à un instant",
+   "le nombre d'hôpitaux"
+  ],
+  "reponse": 0,
+  "explication": "La prévalence compte tous les cas présents.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-116",
+  "matiere": "san",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La prévalence d'une maladie mesure :",
+  "choix": [
+   "le nombre de cas existants dans une population à un moment donné",
+   "les seuls nouveaux cas apparus dans une population au cours d'une période donnée",
+   "le nombre de vaccins livrés",
+   "les décès uniquement"
+  ],
+  "reponse": 0,
+  "explication": "Elle inclut les cas anciens et nouveaux.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-117",
+  "matiere": "san",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La létalité d'une maladie est la proportion :",
+  "choix": [
+   "de personnes malades parmi toute la population",
+   "de personnes vaccinées parmi l'ensemble des enfants",
+   "de naissances dans l'année",
+   "de décès parmi les personnes malades"
+  ],
+  "reponse": 3,
+  "explication": "Elle mesure la gravité.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-118",
+  "matiere": "san",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La prévention primaire vise à :",
+  "choix": [
+   "limiter les séquelles",
+   "dépister une maladie déjà présente",
+   "remplacer le traitement",
+   "empêcher l'apparition de la maladie"
+  ],
+  "reponse": 3,
+  "explication": "La vaccination en est un exemple.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-119",
+  "matiere": "san",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le dépistage d'une maladie avant les symptômes relève de la prévention :",
+  "choix": [
+   "quaternaire uniquement",
+   "primaire",
+   "secondaire",
+   "tertiaire"
+  ],
+  "reponse": 2,
+  "explication": "Il permet un traitement précoce.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-120",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Le moyen qui protège à la fois contre le VIH et d'autres infections sexuellement transmissibles est :",
+  "choix": [
+   "le préservatif",
+   "la pilule contraceptive",
+   "l'antibiotique pris au hasard",
+   "le stérilet"
+  ],
+  "reponse": 0,
+  "explication": "La pilule ne protège pas des infections.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-121",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La transmission du VIH de la mère à l'enfant peut être :",
+  "choix": [
+   "évitée par des antibiotiques seuls",
+   "inévitable dans tous les cas, même avec un traitement suivi",
+   "fortement réduite par un traitement antirétroviral et un suivi",
+   "évitée par la moustiquaire"
+  ],
+  "reponse": 2,
+  "explication": "Le dépistage prénatal est essentiel.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-122",
+  "matiere": "san",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Les antirétroviraux permettent :",
+  "choix": [
+   "d'éliminer définitivement le virus de l'organisme en quelques semaines de traitement",
+   "de vacciner contre le VIH",
+   "de soigner le paludisme",
+   "de contrôler la multiplication du VIH sans l'éliminer"
+  ],
+  "reponse": 3,
+  "explication": "Le traitement doit être poursuivi.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-123",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La désinfection vise à :",
+  "choix": [
+   "vacciner un patient",
+   "détruire ou réduire les microbes sur des surfaces ou des objets inertes",
+   "anesthésier localement un patient avant une petite intervention chirurgicale au dispensaire",
+   "nourrir les microbes"
+  ],
+  "reponse": 1,
+  "explication": "L'antisepsie concerne les tissus vivants.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-124",
+  "matiere": "san",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "L'antisepsie s'applique :",
+  "choix": [
+   "aux tissus vivants, comme la peau ou une plaie",
+   "aux moustiquaires",
+   "aux seuls sols et murs des salles d'hospitalisation",
+   "aux médicaments périmés avant leur destruction"
+  ],
+  "reponse": 0,
+  "explication": "La désinfection vise le matériel inerte.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-125",
+  "matiere": "san",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La stérilisation a pour but :",
+  "choix": [
+   "de réduire seulement la quantité de poussière",
+   "de parfumer le matériel",
+   "de laver à l'eau froide",
+   "d'éliminer tous les micro-organismes, spores comprises"
+  ],
+  "reponse": 3,
+  "explication": "L'autoclave à la vapeur sous pression est courant.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-126",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Le geste le plus simple pour limiter les infections associées aux soins est :",
+  "choix": [
+   "le port de bijoux",
+   "l'hygiène des mains",
+   "le balayage à sec pendant les soins",
+   "la réutilisation des aiguilles"
+  ],
+  "reponse": 1,
+  "explication": "Les mains transmettent de nombreux germes.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-127",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Les aiguilles usagées doivent être jetées :",
+  "choix": [
+   "dans un sac en tissu",
+   "dans un conteneur rigide pour objets tranchants",
+   "dans la poubelle à papier du bureau, avec les emballages",
+   "dans les latrines publiques ouvertes"
+  ],
+  "reponse": 1,
+  "explication": "Cela évite les piqûres accidentelles.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-128",
+  "matiere": "san",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Les déchets de soins à risque infectieux doivent être :",
+  "choix": [
+   "triés et traités séparément des ordures ménagères",
+   "mélangés aux restes de repas puis distribués comme aliments aux animaux",
+   "laissés dans la cour",
+   "vendus sur le marché pour être réutilisés par d'autres"
+  ],
+  "reponse": 0,
+  "explication": "Le tri se fait à la source.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-129",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Pour rendre l'eau de boisson plus sûre à la maison, on peut :",
+  "choix": [
+   "la faire bouillir ou la chlorer",
+   "ajouter du sucre",
+   "la remuer longuement avec une cuillère",
+   "la laisser à découvert au soleil avec les animaux"
+  ],
+  "reponse": 0,
+  "explication": "Puis la conserver dans un récipient propre et couvert.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-130",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Les latrines contribuent à la santé en :",
+  "choix": [
+   "attirant les mouches vers la cuisine",
+   "évitant la contamination de l'environnement par les selles",
+   "purifiant l'air des maisons",
+   "remplaçant toutes les vaccinations recommandées chez les enfants"
+  ],
+  "reponse": 1,
+  "explication": "Elles coupent la chaîne de transmission.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-131",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "En cas de brûlure simple, le premier geste est de :",
+  "choix": [
+   "refroidir à l'eau fraîche pendant plusieurs minutes",
+   "appliquer de la cendre",
+   "percer les cloques",
+   "mettre du beurre ou de l'huile sur la zone"
+  ],
+  "reponse": 0,
+  "explication": "L'eau limite l'extension de la brûlure.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-132",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Devant un saignement abondant d'une plaie, il faut d'abord :",
+  "choix": [
+   "comprimer directement la plaie",
+   "attendre sans rien faire ni prévenir",
+   "faire courir la personne",
+   "donner à boire de l'alcool"
+  ],
+  "reponse": 0,
+  "explication": "Puis alerter les secours.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-133",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "En cas de saignement de nez, on conseille de :",
+  "choix": [
+   "se moucher violemment et plusieurs fois de suite tout en renversant la tête en arrière",
+   "pencher la tête légèrement en avant et comprimer les narines",
+   "se coucher sur le dos avec les pieds surélevés par rapport à la tête",
+   "renverser la tête en arrière"
+  ],
+  "reponse": 1,
+  "explication": "Pencher en arrière fait avaler le sang.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-134",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Devant une personne qui ne respire pas, il faut :",
+  "choix": [
+   "lui donner à manger et à boire pour reprendre des forces",
+   "alerter les secours et commencer les compressions thoraciques",
+   "la laisser dormir",
+   "la mettre debout"
+  ],
+  "reponse": 1,
+  "explication": "Chaque minute compte.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-135",
+  "matiere": "san",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Lors d'une réanimation chez l'adulte, le rythme conseillé des compressions est d'environ :",
+  "choix": [
+   "200 à 220 par minute",
+   "100 à 120 par minute",
+   "30 à 40 par minute",
+   "10 à 15 par minute"
+  ],
+  "reponse": 1,
+  "explication": "Les compressions se font au centre de la poitrine.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-136",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Pendant une crise convulsive, il faut :",
+  "choix": [
+   "protéger la personne des chocs et ne rien mettre dans sa bouche",
+   "la maintenir de force contre le sol pour arrêter les mouvements des membres",
+   "lui mettre une cuillère entre les dents",
+   "lui verser de l'eau dans la bouche"
+  ],
+  "reponse": 0,
+  "explication": "Après la crise, on la place sur le côté.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-137",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "En cas de fracture suspectée d'un membre, il faut :",
+  "choix": [
+   "immobiliser le membre et consulter",
+   "masser fortement",
+   "tirer fort pour remettre l'os en place",
+   "faire marcher la personne"
+  ],
+  "reponse": 0,
+  "explication": "L'immobilisation limite les lésions.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-138",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "En cas de morsure de serpent, il faut :",
+  "choix": [
+   "la faire courir",
+   "inciser la morsure, aspirer le venin puis poser un garrot très serré",
+   "calmer et immobiliser la victime et l'évacuer vite vers un centre de santé",
+   "poser de la glace directement pendant des heures"
+  ],
+  "reponse": 2,
+  "explication": "Le sérum antivenimeux est administré en structure de santé.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-139",
+  "matiere": "san",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le coup de chaleur est :",
+  "choix": [
+   "une infection virale",
+   "une urgence avec température très élevée et troubles de la conscience",
+   "une allergie alimentaire",
+   "une simple fatigue passagère, sans aucun risque et qui ne demande aucun soin"
+  ],
+  "reponse": 1,
+  "explication": "Il faut refroidir et évacuer rapidement.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-140",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Dans le système de santé du Burkina Faso, le niveau périphérique correspond :",
+  "choix": [
+   "à l'administration centrale",
+   "à la direction régionale",
+   "au district sanitaire",
+   "aux centres hospitaliers universitaires seuls"
+  ],
+  "reponse": 2,
+  "explication": "Le niveau intermédiaire est la direction régionale.",
+  "source": "https://extranet.who.int/countryplanningcycles/sites/default/files/public_file_rep/BFA_Burkina-Faso_PNDS_2021-2030.pdf",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-141",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel niveau administratif assure la coordination et l'appui aux districts sanitaires au Burkina Faso ?",
+  "choix": [
+   "La direction régionale de la santé",
+   "Le CSPS",
+   "La pharmacie privée du quartier",
+   "La commune voisine"
+  ],
+  "reponse": 0,
+  "explication": "C'est le niveau intermédiaire.",
+  "source": "https://extranet.who.int/countryplanningcycles/sites/default/files/public_file_rep/BFA_Burkina-Faso_PNDS_2021-2030.pdf",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-142",
+  "matiere": "san",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Que désigne le sigle CMA dans l'organisation sanitaire du Burkina Faso ?",
+  "choix": [
+   "Comité médical d'arbitrage des accidents",
+   "Centre municipal d'accouchement",
+   "Centre mutualiste d'assurance",
+   "Centre médical avec antenne chirurgicale"
+  ],
+  "reponse": 3,
+  "explication": "Il relève du premier niveau de soins.",
+  "source": "https://extranet.who.int/countryplanningcycles/sites/default/files/public_file_rep/BFA_Burkina-Faso_PNDS_2021-2030.pdf",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-143",
+  "matiere": "san",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Dans l'organisation des soins au Burkina Faso, le niveau tertiaire est constitué :",
+  "choix": [
+   "des CSPS",
+   "des agents de santé à base communautaire",
+   "des centres médicaux",
+   "des centres hospitaliers universitaires"
+  ],
+  "reponse": 3,
+  "explication": "Le secondaire correspond aux centres hospitaliers régionaux.",
+  "source": "https://extranet.who.int/countryplanningcycles/sites/default/files/public_file_rep/BFA_Burkina-Faso_PNDS_2021-2030.pdf",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-144",
+  "matiere": "san",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Que signifie le sigle ASBC au Burkina Faso ?",
+  "choix": [
+   "Agent de santé à base communautaire",
+   "Assistant social du bloc chirurgical",
+   "Association sanitaire des banques communales",
+   "Agence de surveillance biologique centrale"
+  ],
+  "reponse": 0,
+  "explication": "Il fait le lien entre la communauté et le système de santé.",
+  "source": "https://extranet.who.int/countryplanningcycles/sites/default/files/public_file_rep/BFA_Burkina-Faso_PNDS_2021-2030.pdf",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-145",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel vaccin antipaludique a été introduit dans la vaccination des enfants au Burkina Faso en février 2024 ?",
+  "choix": [
+   "Le BCG",
+   "Le vaccin antirabique",
+   "Le ROR",
+   "Le RTS,S"
+  ],
+  "reponse": 3,
+  "explication": "Son introduction a été annoncée le 5 février 2024.",
+  "source": "https://www.afro.who.int/node/18812",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-146",
+  "matiere": "san",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Combien de doses comprend le schéma de vaccination antipaludique lancé au Burkina Faso en 2024 ?",
+  "choix": [
+   "Une",
+   "Quatre",
+   "Deux",
+   "Six"
+  ],
+  "reponse": 1,
+  "explication": "À 5, 6, 7 et 15 mois.",
+  "source": "https://www.afro.who.int/node/18812",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-147",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Au Burkina Faso, la politique de gratuité des soins lancée en 2016 visait les femmes enceintes et :",
+  "choix": [
+   "les enfants de moins de cinq ans",
+   "les fonctionnaires et agents de l'État",
+   "les élèves inscrits dans l'enseignement secondaire",
+   "les adultes de 20 à 40 ans"
+  ],
+  "reponse": 0,
+  "explication": "Elle a été étendue à tout le pays en juin 2016.",
+  "source": "https://www.afro.who.int/node/10108",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-148",
+  "matiere": "san",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "En quelle année la gratuité des soins pour les femmes enceintes et les jeunes enfants a-t-elle été étendue à tout le Burkina Faso ?",
+  "choix": [
+   "2006",
+   "2022",
+   "2016",
+   "2010"
+  ],
+  "reponse": 2,
+  "explication": "Elle a débuté en avril dans trois régions puis s'est généralisée en juin.",
+  "source": "https://www.afro.who.int/node/10108",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-149",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "L'OMS, Organisation mondiale de la Santé, agit dans le domaine :",
+  "choix": [
+   "de la santé publique internationale",
+   "de la monnaie",
+   "du commerce international des armes",
+   "du droit maritime"
+  ],
+  "reponse": 0,
+  "explication": "Son sigle anglais est WHO.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-150",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Le secret médical oblige le soignant à :",
+  "choix": [
+   "informer les voisins",
+   "publier les diagnostics des patients sur un panneau à l'entrée du centre de santé",
+   "ne pas divulguer les informations confiées par le patient",
+   "vendre les dossiers"
+  ],
+  "reponse": 2,
+  "explication": "Il protège la confiance et la dignité.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-151",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Avant un soin, le consentement du patient suppose qu'il soit :",
+  "choix": [
+   "tenu dans l'ignorance",
+   "contraint d'accepter par la famille ou par le soignant, sans pouvoir dire non",
+   "remplacé par un voisin sans raison",
+   "informé clairement et libre d'accepter"
+  ],
+  "reponse": 3,
+  "explication": "C'est un principe d'éthique médicale.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-152",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Les agents de santé doivent accueillir les patients :",
+  "choix": [
+   "après les proches du personnel dans tous les cas",
+   "selon leur richesse et leur rang social",
+   "sans discrimination et avec respect",
+   "selon leur religion"
+  ],
+  "reponse": 2,
+  "explication": "L'égalité d'accès est un principe.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-153",
+  "matiere": "san",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La référence d'un patient consiste à :",
+  "choix": [
+   "l'orienter vers une structure de niveau plus élevé",
+   "le renvoyer chez lui sans soins",
+   "l'inscrire à un concours de recrutement organisé par la fonction publique",
+   "lui faire payer une amende"
+  ],
+  "reponse": 0,
+  "explication": "La contre-référence est le retour d'information.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-154",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La fièvre correspond à :",
+  "choix": [
+   "une baisse de la tension artérielle en dessous des valeurs habituelles",
+   "une élévation de la température corporelle au-dessus de la normale",
+   "un manque d'appétit",
+   "une douleur du dos"
+  ],
+  "reponse": 1,
+  "explication": "Elle signale souvent une infection.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-155",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Devant une fièvre en zone d'endémie palustre, il est recommandé de :",
+  "choix": [
+   "faire un test de diagnostic du paludisme",
+   "prendre n'importe quel antibiotique",
+   "se couvrir avec plusieurs couvertures et rester à la maison sans consulter personne",
+   "attendre plusieurs semaines"
+  ],
+  "reponse": 0,
+  "explication": "Le traitement suit la confirmation.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-156",
+  "matiere": "san",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Une anémie correspond à :",
+  "choix": [
+   "un excès de globules rouges",
+   "un taux d'hémoglobine inférieur à la normale",
+   "un excès de fer dans le sang qui fait augmenter le nombre de globules",
+   "une hausse de la glycémie"
+  ],
+  "reponse": 1,
+  "explication": "Elle provoque fatigue et pâleur.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-157",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Le moyen le plus fiable de confirmer une grossesse débutante est :",
+  "choix": [
+   "la mesure de la température sous le pied",
+   "un test recherchant l'hormone de grossesse",
+   "la couleur des cheveux",
+   "le poids du jour"
+  ],
+  "reponse": 1,
+  "explication": "La hormone recherchée est la hCG.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-158",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La planification familiale permet notamment :",
+  "choix": [
+   "de remplacer les consultations",
+   "d'empêcher toutes les maladies",
+   "d'espacer les naissances",
+   "de guérir le paludisme"
+  ],
+  "reponse": 2,
+  "explication": "Elle protège la santé de la mère et de l'enfant.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-159",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Le carnet de vaccination sert à :",
+  "choix": [
+   "payer les médicaments",
+   "enregistrer les terrains et les parcelles appartenant à la famille",
+   "noter les notes scolaires",
+   "suivre les vaccins reçus et les rappels à faire"
+  ],
+  "reponse": 3,
+  "explication": "Il doit être conservé.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-160",
+  "matiere": "san",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "L'immunité de groupe désigne la protection obtenue quand :",
+  "choix": [
+   "un seul individu est vacciné",
+   "tous prennent des antibiotiques",
+   "plus personne dans le village ne mange en dehors de la maison familiale",
+   "une grande proportion de la population est immunisée, ce qui freine la transmission"
+  ],
+  "reponse": 3,
+  "explication": "Elle protège aussi ceux qui ne peuvent être vaccinés.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-161",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Une bonne hygiène bucco-dentaire comprend :",
+  "choix": [
+   "le brossage des dents au moins deux fois par jour",
+   "le partage des brosses à dents",
+   "l'ouverture des bouteilles avec les dents de devant",
+   "la consommation d'aliments très sucrés juste avant de dormir"
+  ],
+  "reponse": 0,
+  "explication": "Elle prévient les caries.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-162",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La myopie est un défaut de vision dans lequel :",
+  "choix": [
+   "on voit mal de près uniquement",
+   "on voit mal de loin",
+   "on voit double la nuit seulement",
+   "on ne voit pas les couleurs"
+  ],
+  "reponse": 1,
+  "explication": "Des verres correcteurs la compensent.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-163",
+  "matiere": "san",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La presbytie est liée surtout :",
+  "choix": [
+   "à la perte d'élasticité du cristallin avec l'âge",
+   "à une carence en iode",
+   "à un excès de fer accumulé dans le sang",
+   "à une infection par un ver"
+  ],
+  "reponse": 0,
+  "explication": "La vision de près devient difficile.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-164",
+  "matiere": "san",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La cataracte correspond à :",
+  "choix": [
+   "une opacification du cristallin",
+   "une fracture des os qui forment l'orbite",
+   "une inflammation de l'oreille",
+   "une hausse de la tension oculaire"
+  ],
+  "reponse": 0,
+  "explication": "Elle se traite par chirurgie.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-165",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Le méningocoque, agent de méningites épidémiques en Afrique, est :",
+  "choix": [
+   "une bactérie",
+   "un champignon",
+   "un ver",
+   "un virus"
+  ],
+  "reponse": 0,
+  "explication": "La vaccination permet de prévenir les épidémies.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-166",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Dans la « ceinture de la méningite » en Afrique, les épidémies surviennent surtout :",
+  "choix": [
+   "en pleine saison des pluies",
+   "sans aucune saisonnalité",
+   "en saison sèche",
+   "uniquement en altitude polaire"
+  ],
+  "reponse": 2,
+  "explication": "La poussière et la sécheresse favorisent la transmission.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-167",
+  "matiere": "san",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La raideur de la nuque avec fièvre et maux de tête doit faire évoquer :",
+  "choix": [
+   "une carie",
+   "une méningite",
+   "une myopie",
+   "une entorse du pied"
+  ],
+  "reponse": 1,
+  "explication": "C'est une urgence médicale.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-168",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Les vers intestinaux sont mieux prévenus par :",
+  "choix": [
+   "la consommation d'eau de mare",
+   "l'hygiène, les latrines et le port de chaussures",
+   "le partage des serviettes et des gobelets",
+   "le manque de sommeil"
+  ],
+  "reponse": 1,
+  "explication": "Le déparasitage périodique complète ces mesures.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-169",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La gale est provoquée par :",
+  "choix": [
+   "un virus",
+   "un champignon",
+   "une bactérie du sol",
+   "un acarien"
+  ],
+  "reponse": 3,
+  "explication": "Elle donne des démangeaisons surtout nocturnes.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-170",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Les teignes sont des infections dues à :",
+  "choix": [
+   "des champignons",
+   "des moustiques",
+   "des vers ronds",
+   "des virus"
+  ],
+  "reponse": 0,
+  "explication": "Elles touchent surtout le cuir chevelu et la peau.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-171",
+  "matiere": "san",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "L'agent de la dysenterie amibienne est :",
+  "choix": [
+   "un virus",
+   "un protozoaire",
+   "un insecte",
+   "un champignon"
+  ],
+  "reponse": 1,
+  "explication": "Il s'agit d'Entamoeba histolytica.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-172",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La conservation des aliments cuits à température ambiante pendant de longues heures :",
+  "choix": [
+   "augmente fortement leur teneur en vitamine C",
+   "favorise la multiplication des microbes",
+   "est sans aucun risque pour toute la famille",
+   "stérilise les aliments"
+  ],
+  "reponse": 1,
+  "explication": "Il faut les consommer vite ou les conserver au froid.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-173",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La déshydratation chez le nourrisson peut se reconnaître par :",
+  "choix": [
+   "des ongles longs",
+   "une prise de poids rapide",
+   "des joues très rouges et bien rebondies, sans aucun autre signe",
+   "des yeux enfoncés et une soif ou une grande faiblesse"
+  ],
+  "reponse": 3,
+  "explication": "Un pli cutané qui s'efface lentement est aussi un signe.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-174",
+  "matiere": "san",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le zinc est recommandé chez l'enfant en complément du traitement :",
+  "choix": [
+   "des fractures",
+   "de la carie",
+   "de la diarrhée",
+   "de la myopie"
+  ],
+  "reponse": 2,
+  "explication": "Il réduit la durée et la gravité des épisodes.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-175",
+  "matiere": "san",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La vitamine K intervient principalement dans :",
+  "choix": [
+   "la coagulation du sang",
+   "l'odorat",
+   "la vision des couleurs pendant la nuit",
+   "la solidité des dents seules"
+  ],
+  "reponse": 0,
+  "explication": "Elle est souvent administrée au nouveau-né.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-176",
+  "matiere": "san",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le calcium est surtout important pour :",
+  "choix": [
+   "la production de bile",
+   "la digestion de l'amidon",
+   "les os et les dents",
+   "la couleur des yeux"
+  ],
+  "reponse": 2,
+  "explication": "La vitamine D favorise son absorption.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-177",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La principale source naturelle de vitamine D pour l'organisme est :",
+  "choix": [
+   "l'air respiré",
+   "le sel de cuisine non traité vendu au marché",
+   "l'eau de boisson, qu'elle provienne d'un forage, d'un puits ou d'une borne-fontaine",
+   "la synthèse dans la peau sous l'effet du soleil"
+  ],
+  "reponse": 3,
+  "explication": "L'alimentation apporte un complément.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-178",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Le sel iodé permet de prévenir :",
+  "choix": [
+   "les troubles dus à la carence en iode",
+   "les complications dues au tétanos",
+   "le paludisme",
+   "la rage"
+  ],
+  "reponse": 0,
+  "explication": "C'est une mesure simple de santé publique.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-179",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Un nouveau-né doit être gardé au chaud notamment parce qu'il :",
+  "choix": [
+   "dort trop peu",
+   "n'a pas encore de sang",
+   "ne respire pas",
+   "régule mal sa température"
+  ],
+  "reponse": 3,
+  "explication": "Le contact peau à peau aide.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "san-180",
+  "matiere": "san",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Le cordon ombilical du nouveau-né doit être :",
+  "choix": [
+   "couvert de terre",
+   "frotté avec de la bouse",
+   "gardé propre, sans y appliquer de produits traditionnels souillés",
+   "laissé au contact de l'eau sale et des linges souillés du ménage"
+  ],
+  "reponse": 2,
+  "explication": "Une mauvaise hygiène expose au tétanos néonatal.",
   "source": "",
   "verifie_le": "2027-01-01"
  }

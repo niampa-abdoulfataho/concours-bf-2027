@@ -85,7 +85,7 @@
   "question": "Selon le principe de la présomption d'innocence, une personne poursuivie est considérée comme innocente :",
   "choix": [
    "tant qu'elle n'a pas d'avocat",
-   "jusqu'à l'ouverture de l'enquête",
+   "seulement tant qu'aucune enquête n'a été ouverte contre elle par la police",
    "tant que sa culpabilité n'a pas été légalement établie",
    "jusqu'à son arrestation"
   ],
@@ -103,7 +103,7 @@
   ],
   "question": "Que signifie le principe de non-rétroactivité de la loi pénale plus sévère ?",
   "choix": [
-   "Elle s'applique à toutes les affaires passées",
+   "Elle s'applique à toutes les affaires passées, même définitivement jugées depuis des années",
    "Elle ne concerne que les étrangers",
    "Elle ne peut jamais être modifiée",
    "Elle ne s'applique pas aux faits commis avant son entrée en vigueur"
@@ -160,7 +160,7 @@
   "question": "Quel est l'objet de la loi n°081-2015/CNT du 24 novembre 2015 au Burkina Faso ?",
   "choix": [
    "Le code des impôts",
-   "La loi d'orientation de l'éducation",
+   "La loi d'orientation de l'éducation nationale et de l'alphabétisation",
    "Le statut général de la Fonction publique d'État",
    "Le code forestier"
   ],
@@ -197,7 +197,7 @@
   "question": "La décentralisation se distingue de la déconcentration parce qu'elle :",
   "choix": [
    "ne concerne que les tribunaux",
-   "supprime tout contrôle de l'État",
+   "supprime tout contrôle de l'État sur l'ensemble des services publics locaux du pays",
    "déplace des agents sans changer l'autorité de décision",
    "transfère des compétences à des personnes morales distinctes de l'État"
   ],
@@ -217,7 +217,7 @@
    "L'opposition à mariage",
    "Le recours pour excès de pouvoir",
    "La citation directe",
-   "Le pourvoi en grâce"
+   "Le pourvoi en grâce adressé au chef de l'État"
   ],
   "reponse": 1,
   "explication": "Le recours pour excès de pouvoir permet de demander au juge administratif l'annulation d'une décision illégale.",
@@ -325,7 +325,7 @@
   ],
   "question": "Une personne morale est :",
   "choix": [
-   "une personne de bonne moralité",
+   "une personne reconnue pour sa bonne moralité dans son quartier",
    "un groupement doté de la personnalité juridique",
    "un simple bâtiment public",
    "un mineur émancipé"
@@ -420,7 +420,7 @@
   "choix": [
    "les opinions des journalistes",
    "les coutumes orales uniquement",
-   "les projets de loi non votés",
+   "l'ensemble des projets de loi que le Parlement n'a pas encore votés",
    "l'ensemble des solutions rendues par les juridictions"
   ],
   "reponse": 3,
@@ -439,7 +439,7 @@
    "Il réprime les infractions et fixe les peines",
    "Il fixe le budget de l'État",
    "Il organise les successions",
-   "Il régit les sociétés commerciales"
+   "Il organise la création et la dissolution des sociétés commerciales"
   ],
   "reponse": 0,
   "explication": "Le droit pénal définit les comportements interdits et les sanctions applicables.",
@@ -511,7 +511,7 @@
   ],
   "question": "Le principe d'égalité devant le service public implique que :",
   "choix": [
-   "tous les agents ont le même salaire",
+   "tous les agents publics perçoivent exactement le même salaire, quel que soit leur grade",
    "les riches sont servis en premier",
    "les usagers dans la même situation sont traités de la même façon",
    "l'administration choisit librement ses usagers"
@@ -531,7 +531,7 @@
   "choix": [
    "une consultation directe du peuple sur un texte ou une question",
    "une nomination par décret",
-   "une élection réservée aux députés",
+   "une élection réservée aux députés pour désigner leur bureau et leurs commissions",
    "une décision de justice"
   ],
   "reponse": 0,
@@ -548,12 +548,2776 @@
   "question": "La promulgation d'une loi est l'acte par lequel :",
   "choix": [
    "le citoyen approuve la loi par écrit",
-   "les députés déposent une proposition",
+   "les députés déposent une proposition de texte sur le bureau de leur assemblée",
    "un juge annule le texte",
    "le chef de l'État atteste son existence et ordonne son exécution"
   ],
   "reponse": 3,
   "explication": "La promulgation rend la loi exécutoire. La publication la porte ensuite à la connaissance du public.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-031",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Qu'appelle-t-on « droit objectif » ?",
+  "choix": [
+   "Le droit d'un objet matériel",
+   "L'ensemble des règles qui organisent la vie en société",
+   "L'avis personnel d'un juge",
+   "La faculté reconnue à une personne d'exiger quelque chose"
+  ],
+  "reponse": 1,
+  "explication": "Le droit objectif désigne les règles ; les droits subjectifs sont les prérogatives des personnes.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-032",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Un « droit subjectif » est :",
+  "choix": [
+   "un usage sans valeur juridique",
+   "une règle générale applicable à tous",
+   "une prérogative reconnue à une personne",
+   "une opinion doctrinale"
+  ],
+  "reponse": 2,
+  "explication": "C'est par exemple le droit de propriété dont une personne est titulaire.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-033",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Laquelle de ces branches appartient au droit public ?",
+  "choix": [
+   "Le droit commercial",
+   "Le droit civil",
+   "Le droit administratif",
+   "Le droit du travail"
+  ],
+  "reponse": 2,
+  "explication": "Le droit administratif régit l'administration et ses rapports avec les particuliers.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-034",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Laquelle de ces branches appartient au droit privé ?",
+  "choix": [
+   "Le droit civil",
+   "Le droit constitutionnel",
+   "Le droit fiscal",
+   "Le droit administratif"
+  ],
+  "reponse": 0,
+  "explication": "Le droit civil régit les rapports entre personnes privées.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-035",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La règle de droit se distingue de la règle morale surtout parce qu'elle :",
+  "choix": [
+   "ne concerne que la conscience",
+   "est sanctionnée par l'autorité publique",
+   "n'est jamais écrite",
+   "ne s'applique qu'à une seule personne"
+  ],
+  "reponse": 1,
+  "explication": "La contrainte étatique caractérise la règle juridique.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-036",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Dire que la règle de droit est « générale et impersonnelle » signifie qu'elle :",
+  "choix": [
+   "s'applique à toutes les personnes placées dans la situation qu'elle vise",
+   "désigne nommément chacun de ses destinataires et ne concerne aucune autre personne du pays",
+   "ne vise que les fonctionnaires",
+   "change selon les personnes"
+  ],
+  "reponse": 0,
+  "explication": "Elle ne vise personne en particulier.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-037",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "On appelle « doctrine » :",
+  "choix": [
+   "les lois votées par le Parlement puis promulguées par le chef de l'État",
+   "les décrets du gouvernement",
+   "les opinions et analyses des juristes sur le droit",
+   "les décisions des tribunaux"
+  ],
+  "reponse": 2,
+  "explication": "La doctrine commente et critique le droit sans avoir force obligatoire.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-038",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Qu'est-ce qu'une coutume en droit ?",
+  "choix": [
+   "Un jugement isolé",
+   "Un décret non publié",
+   "Une loi votée d'urgence par les députés sans débat préalable",
+   "Un usage répété et regardé comme obligatoire"
+  ],
+  "reponse": 3,
+  "explication": "Il faut une pratique constante et la conviction qu'elle oblige.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-039",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel organe vote généralement la loi dans un État ?",
+  "choix": [
+   "La Cour des comptes",
+   "Le tribunal de commerce ou du travail",
+   "Le maire",
+   "Le Parlement ou l'assemblée législative"
+  ],
+  "reponse": 3,
+  "explication": "La fonction législative appartient à l'assemblée.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-040",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quels sont les trois éléments constitutifs d'un État ?",
+  "choix": [
+   "Un roi héréditaire, une capitale fortifiée et une large frontière maritime ouverte",
+   "Un territoire, une population et un pouvoir politique organisé",
+   "Une monnaie, une langue et un drapeau",
+   "Une religion, une armée et un hymne"
+  ],
+  "reponse": 1,
+  "explication": "Ces trois éléments sont classiques en droit constitutionnel.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-041",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Un État unitaire se caractérise par :",
+  "choix": [
+   "plusieurs États fédérés dotés chacun de leurs propres lois et de leur propre parlement",
+   "un seul centre de pouvoir législatif pour l'ensemble du territoire",
+   "l'absence d'administration locale",
+   "l'absence de constitution"
+  ],
+  "reponse": 1,
+  "explication": "Il peut être déconcentré ou décentralisé sans devenir fédéral.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-042",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Dans un État fédéral :",
+  "choix": [
+   "les entités fédérées disposent de compétences législatives propres",
+   "un seul parlement légifère en toute matière et les entités fédérées n'ont aucune loi propre",
+   "les régions ne sont que des services du ministère",
+   "il n'y a pas de constitution"
+  ],
+  "reponse": 0,
+  "explication": "La constitution fédérale répartit les compétences.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-043",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La souveraineté d'un État désigne :",
+  "choix": [
+   "la valeur de sa monnaie",
+   "son pouvoir suprême, sans subordination à un autre pouvoir",
+   "l'étendue de son territoire",
+   "le nombre total de ses habitants, y compris ceux qui résident à l'étranger"
+  ],
+  "reponse": 1,
+  "explication": "Elle a une dimension interne et externe.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-044",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Le suffrage universel signifie que :",
+  "choix": [
+   "le droit de vote est reconnu à tous les citoyens remplissant les conditions légales",
+   "seuls les diplômés votent",
+   "seuls les riches votent",
+   "le droit de vote est réservé aux hommes propriétaires d'un domaine et à jour de leurs impôts fonciers"
+  ],
+  "reponse": 0,
+  "explication": "Il s'oppose au suffrage censitaire ou capacitaire.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-045",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le suffrage censitaire réserve le droit de vote :",
+  "choix": [
+   "à tous les adultes, sans condition de revenu",
+   "aux seuls militaires",
+   "aux seuls élus",
+   "à ceux qui paient un certain montant d'impôt"
+  ],
+  "reponse": 3,
+  "explication": "Le cens est le seuil d'impôt exigé.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-046",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Lors d'un suffrage indirect :",
+  "choix": [
+   "le titulaire est tiré au sort",
+   "le titulaire hérite de la fonction",
+   "chaque citoyen élit lui-même le titulaire par son bulletin, sans aucun intermédiaire entre eux",
+   "les électeurs désignent des grands électeurs ou des élus qui votent à leur tour"
+  ],
+  "reponse": 3,
+  "explication": "Il y a au moins deux degrés.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-047",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Dans un régime parlementaire classique, le gouvernement :",
+  "choix": [
+   "est politiquement responsable devant le Parlement",
+   "ne peut jamais être renversé",
+   "n'a pas de chef",
+   "est élu directement par les juges et ne rend aucun compte au Parlement"
+  ],
+  "reponse": 0,
+  "explication": "La responsabilité politique est son trait distinctif.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-048",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le pouvoir constituant originaire est celui qui :",
+  "choix": [
+   "applique la loi",
+   "juge les comptes",
+   "révise un arrêté municipal publié",
+   "établit une nouvelle constitution"
+  ],
+  "reponse": 3,
+  "explication": "Le pouvoir dérivé, lui, révise la constitution existante selon ses règles.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-049",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Une constitution dite « rigide » :",
+  "choix": [
+   "ne peut être révisée que par une procédure plus exigeante que la loi ordinaire",
+   "n'est pas écrite",
+   "ne peut jamais être modifiée",
+   "se modifie selon la même procédure, le même vote et la même majorité qu'une simple loi ordinaire"
+  ],
+  "reponse": 0,
+  "explication": "La constitution souple se révise comme une loi ordinaire.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-050",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Le contrôle de constitutionnalité consiste à vérifier :",
+  "choix": [
+   "la qualité des routes",
+   "la conformité des lois à la Constitution",
+   "l'honnêteté des élus",
+   "l'exactitude des comptes financiers des communes"
+  ],
+  "reponse": 1,
+  "explication": "Il assure la suprématie de la Constitution.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-051",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Une monarchie est un régime dans lequel le chef de l'État :",
+  "choix": [
+   "accède le plus souvent au pouvoir par hérédité",
+   "est élu pour cinq ans au suffrage direct",
+   "est nommé par une entreprise",
+   "est tiré au sort chaque année"
+  ],
+  "reponse": 0,
+  "explication": "La république, au contraire, ne connaît pas de chef d'État héréditaire.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-052",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "L'abrogation d'une loi est :",
+  "choix": [
+   "son adoption",
+   "sa suppression pour l'avenir",
+   "sa traduction dans les langues nationales",
+   "sa publication"
+  ],
+  "reponse": 1,
+  "explication": "Une loi est abrogée par un texte de valeur au moins égale.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-053",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La publication d'une loi au Journal officiel sert à :",
+  "choix": [
+   "l'annuler",
+   "la porter à la connaissance du public",
+   "la soumettre une seconde fois au vote des députés",
+   "en fixer le budget"
+  ],
+  "reponse": 1,
+  "explication": "La publication conditionne son opposabilité.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-054",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le principe de la hiérarchie des normes impose qu'un arrêté :",
+  "choix": [
+   "puisse modifier une loi",
+   "prime sur la Constitution",
+   "respecte les décrets et les lois",
+   "soit voté par le Parlement"
+  ],
+  "reponse": 2,
+  "explication": "La norme inférieure doit être conforme à la norme supérieure.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-055",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Qui prend en principe un arrêté municipal ?",
+  "choix": [
+   "Le notaire",
+   "Le juge d'instruction du tribunal de la ville",
+   "L'huissier",
+   "Le maire ou l'autorité qui dirige la commune"
+  ],
+  "reponse": 3,
+  "explication": "L'arrêté est un acte d'une autorité administrative.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-056",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Une circulaire sert principalement à :",
+  "choix": [
+   "créer de nouvelles infractions pénales et fixer leurs peines",
+   "juger un litige",
+   "expliquer aux services comment appliquer les textes",
+   "réviser la Constitution"
+  ],
+  "reponse": 2,
+  "explication": "La circulaire interprétative n'a pas vocation à créer du droit.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-057",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La police administrative a pour but principal de :",
+  "choix": [
+   "tenir la comptabilité publique",
+   "prévenir les troubles à l'ordre public",
+   "punir les auteurs d'infractions",
+   "rédiger les lois"
+  ],
+  "reponse": 1,
+  "explication": "La prévention la distingue de la police judiciaire.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-058",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La police judiciaire intervient principalement pour :",
+  "choix": [
+   "délivrer les permis de construire et les autorisations d'occuper un terrain",
+   "constater les infractions et en rechercher les auteurs",
+   "prévenir un risque d'inondation",
+   "réglementer le stationnement"
+  ],
+  "reponse": 1,
+  "explication": "Elle a une fonction répressive.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-059",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quelles sont les composantes classiques de l'ordre public ?",
+  "choix": [
+   "La presse, la radio et la télévision",
+   "L'agriculture, l'élevage, la pêche et l'exploitation des forêts",
+   "La sécurité, la tranquillité et la salubrité publiques",
+   "Le commerce, la monnaie et l'impôt"
+  ],
+  "reponse": 2,
+  "explication": "C'est la trilogie classique de la police administrative.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-060",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La déconcentration consiste à :",
+  "choix": [
+   "transférer des compétences à des collectivités dirigées par des élus",
+   "confier des pouvoirs à des agents de l'État placés dans les circonscriptions",
+   "supprimer l'administration centrale",
+   "privatiser un service"
+  ],
+  "reponse": 1,
+  "explication": "Les autorités déconcentrées restent soumises au pouvoir hiérarchique.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-061",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le pouvoir hiérarchique permet au supérieur :",
+  "choix": [
+   "de dissoudre le Parlement",
+   "de donner des ordres et de réformer les actes du subordonné",
+   "de juger pénalement son subordonné et de le condamner à une peine d'emprisonnement",
+   "de voter la loi"
+  ],
+  "reponse": 1,
+  "explication": "Il est propre à une même personne publique.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-062",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La tutelle, ou contrôle administratif, s'exerce :",
+  "choix": [
+   "par un père sur l'administration",
+   "sans aucun texte",
+   "par l'État sur les collectivités décentralisées dans les cas prévus par la loi",
+   "par les communes sur le gouvernement, qui doit faire approuver ses décisions par chaque maire"
+  ],
+  "reponse": 2,
+  "explication": "Contrairement au pouvoir hiérarchique, elle ne se présume pas.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-063",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Lequel de ces éléments est un caractère de l'acte administratif unilatéral ?",
+  "choix": [
+   "Il ne peut jamais être contesté",
+   "Il n'émane que de particuliers",
+   "Il s'impose à son destinataire sans son consentement",
+   "Il nécessite la signature des deux parties"
+  ],
+  "reponse": 2,
+  "explication": "C'est le privilège du préalable : la décision est exécutoire par elle-même.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-064",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Une décision administrative « individuelle » :",
+  "choix": [
+   "s'adresse de manière générale à tous les habitants du pays",
+   "est votée par le Parlement",
+   "vise une ou plusieurs personnes nommément désignées",
+   "ne produit aucun effet"
+  ],
+  "reponse": 2,
+  "explication": "Elle s'oppose à l'acte réglementaire, général et impersonnel.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-065",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Les biens du domaine public sont en principe :",
+  "choix": [
+   "la propriété des occupants",
+   "inaliénables et imprescriptibles",
+   "acquis par simple occupation",
+   "librement vendables"
+  ],
+  "reponse": 1,
+  "explication": "Leur affectation à l'utilité publique les protège.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-066",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "L'expropriation pour cause d'utilité publique suppose :",
+  "choix": [
+   "une condamnation pénale du propriétaire",
+   "une indemnisation du propriétaire",
+   "l'accord d'un voisin",
+   "la gratuité du transfert"
+  ],
+  "reponse": 1,
+  "explication": "Elle est encadrée par la loi et compensée.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-067",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Un marché public est :",
+  "choix": [
+   "un contrat conclu par une personne publique pour des travaux, fournitures ou services contre un prix",
+   "un impôt prélevé par l'État sur chaque vente de marchandises réalisée par un commerçant du pays",
+   "une loi sur le commerce",
+   "le marché hebdomadaire d'une commune"
+  ],
+  "reponse": 0,
+  "explication": "La commande publique obéit à des règles de concurrence.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-068",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel principe impose de traiter équitablement les candidats à un marché public ?",
+  "choix": [
+   "La non-rétroactivité",
+   "L'égalité de traitement des candidats",
+   "L'unité de caisse",
+   "Le secret de l'instruction des affaires pénales"
+  ],
+  "reponse": 1,
+  "explication": "La commande publique repose aussi sur la liberté d'accès et la transparence.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-069",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Une personne physique est :",
+  "choix": [
+   "une société commerciale",
+   "une association",
+   "une commune",
+   "un être humain"
+  ],
+  "reponse": 3,
+  "explication": "Les groupements sont des personnes morales.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-070",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La capacité juridique est l'aptitude à :",
+  "choix": [
+   "courir vite",
+   "payer des impôts sans jamais pouvoir posséder de biens",
+   "voyager à l'étranger",
+   "être titulaire de droits et à les exercer"
+  ],
+  "reponse": 3,
+  "explication": "On distingue capacité de jouissance et capacité d'exercice.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-071",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Un mineur non émancipé est en principe frappé :",
+  "choix": [
+   "d'une peine pénale",
+   "d'une privation de tous ses droits",
+   "d'une incapacité d'exercice",
+   "d'une interdiction d'hériter"
+  ],
+  "reponse": 2,
+  "explication": "Il a des droits mais les exerce par ses représentants.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-072",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Le domicile d'une personne est :",
+  "choix": [
+   "le lieu où elle a son principal établissement",
+   "le domicile de son employeur",
+   "tout lieu qu'elle a visité",
+   "son lieu de naissance dans tous les cas"
+  ],
+  "reponse": 0,
+  "explication": "Il sert notamment à déterminer le tribunal compétent.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-073",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Quel acte d'état civil constate la venue au monde d'une personne ?",
+  "choix": [
+   "Le certificat de nationalité",
+   "Le casier judiciaire",
+   "L'acte de naissance",
+   "L'acte de vente"
+  ],
+  "reponse": 2,
+  "explication": "Il est dressé par l'officier de l'état civil.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-074",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Selon le code des personnes et de la famille burkinabè adopté en 2025, à quel âge est fixée la majorité civile ?",
+  "choix": [
+   "20 ans",
+   "16 ans",
+   "18 ans",
+   "21 ans"
+  ],
+  "reponse": 2,
+  "explication": "Le code adopté le 1er septembre 2025 fixe la majorité à 18 ans pour les deux sexes.",
+  "source": "https://www.sidwaya.info/2025/09/02/assemblee-legislative-de-transition-le-nouveau-code-des-personnes-et-de-la-famille-adopte/",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-075",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Depuis le code des personnes et de la famille adopté en 2025 au Burkina Faso, l'âge légal du mariage est en principe de :",
+  "choix": [
+   "22 ans",
+   "18 ans",
+   "20 ans",
+   "15 ans"
+  ],
+  "reponse": 1,
+  "explication": "Il est passé de 20 à 18 ans, avec dérogation judiciaire possible à 16 ans pour cause grave.",
+  "source": "https://www.sidwaya.info/2025/09/02/assemblee-legislative-de-transition-le-nouveau-code-des-personnes-et-de-la-famille-adopte/",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-076",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Selon le code des personnes et de la famille adopté en 2025, un mariage religieux ou coutumier non transcrit :",
+  "choix": [
+   "produit tous les effets du mariage civil",
+   "n'ouvre pas droit aux effets du mariage civil",
+   "entraîne automatiquement un divorce",
+   "transmet automatiquement la nationalité"
+  ],
+  "reponse": 1,
+  "explication": "La transcription conditionne les effets civils.",
+  "source": "https://www.sidwaya.info/2025/09/02/assemblee-legislative-de-transition-le-nouveau-code-des-personnes-et-de-la-famille-adopte/",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-077",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Dans un contrat de vente, l'obligation principale de l'acheteur est de :",
+  "choix": [
+   "payer le prix",
+   "livrer la chose",
+   "rédiger la loi",
+   "garantir les vices cachés"
+  ],
+  "reponse": 0,
+  "explication": "Le vendeur, lui, délivre la chose et la garantit.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-078",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Dans un contrat de vente, le vendeur doit notamment :",
+  "choix": [
+   "délivrer la chose vendue",
+   "payer le prix",
+   "rembourser les impôts de l'acheteur",
+   "occuper la chose"
+  ],
+  "reponse": 0,
+  "explication": "La délivrance est une obligation essentielle du vendeur.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-079",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le contrat synallagmatique est celui dans lequel :",
+  "choix": [
+   "une seule partie s'oblige",
+   "aucune des parties ne s'oblige envers l'autre",
+   "les parties s'obligent réciproquement",
+   "seul le juge s'oblige"
+  ],
+  "reponse": 2,
+  "explication": "La vente en est un exemple.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-080",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Lequel de ces contrats est en principe à titre gratuit ?",
+  "choix": [
+   "Le louage de services",
+   "La donation",
+   "La vente",
+   "Le bail à loyer"
+  ],
+  "reponse": 1,
+  "explication": "Le donateur n'attend pas de contrepartie.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-081",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La force obligatoire du contrat signifie que :",
+  "choix": [
+   "chaque partie peut le rompre librement",
+   "le contrat n'est qu'un conseil",
+   "le contrat légalement formé tient lieu de loi à ceux qui l'ont fait",
+   "le contrat s'impose à toute la nation, y compris aux personnes qui ne l'ont pas signé"
+  ],
+  "reponse": 2,
+  "explication": "C'est la formule classique héritée du code civil.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-082",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le dol est :",
+  "choix": [
+   "un retard de paiement",
+   "une erreur commise sans aucune intention par les deux parties au contrat",
+   "une manœuvre destinée à tromper pour obtenir le consentement",
+   "un cas de force majeure"
+  ],
+  "reponse": 2,
+  "explication": "Le dol est un vice du consentement.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-083",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Parmi ces éléments, lequel est un vice du consentement ?",
+  "choix": [
+   "La violence",
+   "La publicité",
+   "La quittance",
+   "La livraison"
+  ],
+  "reponse": 0,
+  "explication": "Les vices classiques sont l'erreur, le dol et la violence.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-084",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La force majeure est un événement :",
+  "choix": [
+   "sans aucun effet sur l'exécution",
+   "toujours prévisible",
+   "imprévisible, irrésistible et extérieur au débiteur",
+   "voulu et organisé par le débiteur pour ne pas payer"
+  ],
+  "reponse": 2,
+  "explication": "Elle peut exonérer de responsabilité.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-085",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La nullité d'un contrat a pour effet :",
+  "choix": [
+   "de doubler les obligations",
+   "de le transformer en une loi applicable à tous",
+   "de l'anéantir, en principe rétroactivement",
+   "de le prolonger"
+  ],
+  "reponse": 2,
+  "explication": "Les parties sont en principe remises dans leur état antérieur.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-086",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La prescription extinctive entraîne :",
+  "choix": [
+   "la perte d'un droit d'agir faute de l'avoir exercé dans le délai",
+   "la création automatique d'une nouvelle société entre le créancier et son débiteur",
+   "l'acquisition d'un diplôme",
+   "l'obligation de payer deux fois"
+  ],
+  "reponse": 0,
+  "explication": "Le temps écoulé éteint l'action.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-087",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "En principe, qui doit prouver le fait qu'il invoque devant le juge ?",
+  "choix": [
+   "Toujours le défendeur",
+   "Le greffier",
+   "Le témoin",
+   "Celui qui l'allègue"
+  ],
+  "reponse": 3,
+  "explication": "La charge de la preuve pèse sur celui qui réclame.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-088",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Un acte authentique est :",
+  "choix": [
+   "une simple photocopie",
+   "rédigé et signé librement par les seules parties, sans aucun officier public",
+   "un témoignage oral",
+   "reçu par un officier public compétent, comme un notaire"
+  ],
+  "reponse": 3,
+  "explication": "Il a une force probante renforcée.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-089",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "L'usufruit donne le droit :",
+  "choix": [
+   "de vendre la propriété entière du bien sans demander l'accord de quiconque, y compris du propriétaire",
+   "de détruire le bien d'autrui",
+   "de voter des lois",
+   "d'user d'un bien et d'en percevoir les fruits sans en être propriétaire"
+  ],
+  "reponse": 3,
+  "explication": "Le nu-propriétaire conserve le droit de disposer.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-090",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Le droit de propriété comprend classiquement :",
+  "choix": [
+   "le vote, l'impôt et la défense",
+   "la naissance, le mariage et le décès",
+   "la plainte de la victime, le jugement du tribunal et l'appel du condamné",
+   "l'usage, la perception des fruits et la disposition du bien"
+  ],
+  "reponse": 3,
+  "explication": "Usus, fructus et abusus.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-091",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Un bien immeuble est par exemple :",
+  "choix": [
+   "une chaise",
+   "une bicyclette",
+   "un terrain",
+   "un téléphone"
+  ],
+  "reponse": 2,
+  "explication": "Les biens qui ne peuvent être déplacés sont des immeubles.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-092",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La succession désigne :",
+  "choix": [
+   "l'élection d'un nouveau maire",
+   "la mutation d'un fonctionnaire",
+   "la transmission du patrimoine d'une personne décédée",
+   "la vente d'un fonds de commerce par son propriétaire à un acheteur"
+  ],
+  "reponse": 2,
+  "explication": "Les héritiers recueillent les biens et, selon les règles, les dettes.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-093",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le testament est un acte :",
+  "choix": [
+   "par lequel une personne dispose de ses biens pour le temps où elle ne sera plus",
+   "qui crée une société",
+   "signé par les héritiers après le décès pour se partager entre eux l'ensemble des biens du défunt",
+   "voté par une assemblée"
+  ],
+  "reponse": 0,
+  "explication": "C'est un acte unilatéral et révocable.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-094",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Les trois éléments traditionnels d'une infraction sont :",
+  "choix": [
+   "local, national et international",
+   "oral, écrit et tacite",
+   "civil, fiscal et social",
+   "légal, matériel et moral"
+  ],
+  "reponse": 3,
+  "explication": "Un texte, un comportement et une intention ou une faute.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-095",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Le principe de légalité des délits et des peines signifie que :",
+  "choix": [
+   "nul ne peut être puni pour un fait que la loi ne réprime pas",
+   "la police crée les infractions",
+   "la victime fixe la peine",
+   "le juge invente librement les peines qu'il estime adaptées à chaque affaire"
+  ],
+  "reponse": 0,
+  "explication": "Nulla poena sine lege.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-096",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La tentative suppose notamment :",
+  "choix": [
+   "un aveu écrit",
+   "une simple pensée de commettre l'infraction, même sans aucun acte extérieur ni préparation matérielle",
+   "un commencement d'exécution interrompu pour une cause indépendante de la volonté de l'auteur",
+   "l'accord de la victime"
+  ],
+  "reponse": 2,
+  "explication": "Le désistement volontaire écarte en principe la tentative.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-097",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le complice est celui qui :",
+  "choix": [
+   "juge l'infraction",
+   "subit l'infraction",
+   "assiste à l'infraction par pur hasard et vient ensuite en témoigner librement devant le juge",
+   "aide ou provoque la commission de l'infraction sans en être l'auteur principal"
+  ],
+  "reponse": 3,
+  "explication": "La complicité suppose une participation intentionnelle.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-098",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La légitime défense suppose une riposte :",
+  "choix": [
+   "dirigée contre un tiers innocent",
+   "déclenchée librement en l'absence de toute agression ou menace",
+   "nécessaire et proportionnée à une agression injuste",
+   "préparée plusieurs semaines après"
+  ],
+  "reponse": 2,
+  "explication": "La disproportion fait perdre le bénéfice de la justification.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-099",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La récidive désigne :",
+  "choix": [
+   "l'appel formé par le condamné contre un jugement devant une juridiction supérieure",
+   "la commission d'une nouvelle infraction après une condamnation définitive, dans les conditions légales",
+   "le retrait d'une plainte",
+   "le paiement d'une amende"
+  ],
+  "reponse": 1,
+  "explication": "Elle peut aggraver la peine.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-100",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Une amende est :",
+  "choix": [
+   "une privation de liberté",
+   "un impôt annuel",
+   "une somme d'argent à payer à titre de peine",
+   "une indemnité de départ versée à un salarié"
+  ],
+  "reponse": 2,
+  "explication": "Elle diffère des dommages-intérêts dus à la victime.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-101",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Les dommages-intérêts servent à :",
+  "choix": [
+   "punir par l'emprisonnement",
+   "financer le fonctionnement du Parlement",
+   "réparer le préjudice subi par la victime",
+   "annuler une loi"
+  ],
+  "reponse": 2,
+  "explication": "Leur fonction est réparatrice.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-102",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Le doute, en matière pénale, doit profiter :",
+  "choix": [
+   "à la partie qui accuse",
+   "à la personne poursuivie",
+   "au greffier",
+   "aux témoins"
+  ],
+  "reponse": 1,
+  "explication": "In dubio pro reo.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-103",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Le procureur représente devant les juridictions répressives :",
+  "choix": [
+   "la compagnie d'assurance",
+   "le syndicat des avocats, pour la défense de la profession",
+   "le prévenu",
+   "la société, par l'exercice de l'action publique"
+  ],
+  "reponse": 3,
+  "explication": "Le ministère public requiert l'application de la loi.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-104",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La personne qui assiste et défend un justiciable est :",
+  "choix": [
+   "l'avocat",
+   "le greffier",
+   "l'huissier",
+   "le juge"
+  ],
+  "reponse": 0,
+  "explication": "Le droit à la défense est fondamental.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-105",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le greffier est chargé notamment de :",
+  "choix": [
+   "défendre l'accusé à l'audience et plaider sa cause",
+   "tenir les actes et assurer l'authenticité de la procédure",
+   "voter la loi",
+   "prononcer seul les peines"
+  ],
+  "reponse": 1,
+  "explication": "Il assiste le juge.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-106",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Faire appel d'un jugement, c'est :",
+  "choix": [
+   "publier le jugement",
+   "exécuter le jugement",
+   "retirer la plainte déposée contre son adversaire",
+   "demander à une juridiction supérieure de rejuger l'affaire"
+  ],
+  "reponse": 3,
+  "explication": "C'est l'application du double degré de juridiction.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-107",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La Cour de cassation juge en principe :",
+  "choix": [
+   "les élections de villages",
+   "les seuls comptes publics",
+   "l'application du droit, sans rejuger les faits",
+   "tous les faits depuis le début, en réentendant chaque témoin"
+  ],
+  "reponse": 2,
+  "explication": "Elle casse ou rejette.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-108",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "L'autorité de la chose jugée interdit :",
+  "choix": [
+   "de former un recours contre un jugement dans les délais",
+   "de consulter un avocat",
+   "de publier un jugement",
+   "de rejuger entre les mêmes parties la même demande déjà tranchée"
+  ],
+  "reponse": 3,
+  "explication": "Elle assure la sécurité juridique.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-109",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "L'indépendance de la justice signifie surtout que le juge :",
+  "choix": [
+   "est élu par les parties",
+   "ne motive jamais",
+   "est libre d'ignorer la loi et de juger selon ses préférences personnelles",
+   "statue sans recevoir d'ordres sur les affaires qu'il juge"
+  ],
+  "reponse": 3,
+  "explication": "Il est soumis à la loi.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-110",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Le principe du contradictoire impose que :",
+  "choix": [
+   "le juge entende une seule partie",
+   "le jugement précède l'audience",
+   "les débats se déroulent toujours en secret, hors la présence des parties concernées",
+   "chaque partie puisse connaître et discuter les arguments de l'autre"
+  ],
+  "reponse": 3,
+  "explication": "C'est une garantie d'un procès équitable.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-111",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La conciliation est :",
+  "choix": [
+   "un mode amiable de règlement des différends avec l'aide d'un tiers",
+   "un impôt",
+   "une peine de prison de courte durée prononcée par un juge contre le débiteur",
+   "un recours en cassation"
+  ],
+  "reponse": 0,
+  "explication": "Elle vise un accord entre les parties.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-112",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Dans l'arbitrage, le litige est tranché par :",
+  "choix": [
+   "un jury populaire tiré au sort",
+   "la police",
+   "le maire de la commune, dans tous les cas et sans aucune convention préalable",
+   "un ou plusieurs arbitres choisis en vertu d'une convention"
+  ],
+  "reponse": 3,
+  "explication": "La sentence arbitrale s'impose aux parties.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-113",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Est commerçant celui qui :",
+  "choix": [
+   "possède un diplôme de commerce, même sans avoir jamais exercé aucune activité",
+   "est salarié d'une commune",
+   "achète une fois pour sa consommation",
+   "accomplit des actes de commerce et en fait sa profession"
+  ],
+  "reponse": 3,
+  "explication": "La profession habituelle est déterminante.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-114",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le registre du commerce et du crédit mobilier sert notamment à :",
+  "choix": [
+   "noter les élèves",
+   "enregistrer les naissances",
+   "tenir à jour les listes électorales de chaque commune",
+   "immatriculer les commerçants et les sociétés"
+  ],
+  "reponse": 3,
+  "explication": "Il assure la publicité des informations commerciales.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-115",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Dans une société à responsabilité limitée (SARL), les associés supportent en principe les pertes :",
+  "choix": [
+   "sur tout leur patrimoine sans limite",
+   "à concurrence de leurs apports",
+   "à la place de l'État",
+   "jamais"
+  ],
+  "reponse": 1,
+  "explication": "La responsabilité est limitée aux apports.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-116",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Dans une société anonyme, le capital est divisé en :",
+  "choix": [
+   "parcelles",
+   "bons de commande",
+   "obligations fiscales",
+   "actions"
+  ],
+  "reponse": 3,
+  "explication": "L'actionnaire détient des actions.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-117",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Le traité instituant l'OHADA a été signé en 1993 dans quelle ville ?",
+  "choix": [
+   "Yaoundé",
+   "Abidjan",
+   "Port-Louis",
+   "Dakar"
+  ],
+  "reponse": 2,
+  "explication": "Traité signé à Port-Louis (Maurice) le 17 octobre 1993.",
+  "source": "https://www.ohada.com/textes-ohada/traite-ohada.html",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-118",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Dans quelle ville le traité de l'OHADA a-t-il été révisé en 2008 ?",
+  "choix": [
+   "Québec",
+   "Paris",
+   "Genève",
+   "Port-Louis"
+  ],
+  "reponse": 0,
+  "explication": "La révision date du 17 octobre 2008 à Québec.",
+  "source": "https://www.ohada.com/textes-ohada/traite-ohada.html",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-119",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Où siège le Secrétariat permanent de l'OHADA ?",
+  "choix": [
+   "À Abidjan",
+   "À Yaoundé",
+   "À Lomé",
+   "À Porto-Novo"
+  ],
+  "reponse": 1,
+  "explication": "Le Secrétariat permanent est installé au Cameroun.",
+  "source": "https://www.ohada.com/l-ohada/institutions-de-l-ohada.html?langue=fr",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-120",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Où se trouve l'École régionale supérieure de la magistrature (ERSUMA) de l'OHADA ?",
+  "choix": [
+   "À Bamako",
+   "À Porto-Novo",
+   "À Ouagadougou",
+   "À Yaoundé"
+  ],
+  "reponse": 1,
+  "explication": "L'ERSUMA, rattachée au Secrétariat permanent, est au Bénin.",
+  "source": "https://www.ohada.com/l-ohada/institutions-de-l-ohada.html?langue=fr",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-121",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel organe de l'OHADA adopte les actes uniformes ?",
+  "choix": [
+   "Le Conseil des ministres",
+   "Le Secrétariat permanent",
+   "L'ERSUMA",
+   "La CCJA"
+  ],
+  "reponse": 0,
+  "explication": "Il réunit les ministres de la justice et des finances.",
+  "source": "https://www.ohada.com/l-ohada/institutions-de-l-ohada.html?langue=fr",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-122",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel est le rôle principal de la CCJA de l'OHADA ?",
+  "choix": [
+   "Former les comptables publics",
+   "Voter chaque année le budget de fonctionnement des États membres",
+   "Interpréter et faire appliquer le droit OHADA en dernier ressort",
+   "Battre monnaie"
+  ],
+  "reponse": 2,
+  "explication": "La CCJA est aussi un centre d'arbitrage.",
+  "source": "https://www.ohada.com/l-ohada/institutions-de-l-ohada.html?langue=fr",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-123",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "En quelle année le traité de l'UEMOA a-t-il été signé ?",
+  "choix": [
+   "2002",
+   "1994",
+   "1963",
+   "1975"
+  ],
+  "reponse": 1,
+  "explication": "Il a été signé le 10 janvier 1994.",
+  "source": "https://www.banque-france.fr/system/files/2023-08/Banque%20de%20France%20%E2%80%93%20uemoa.pdf",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-124",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Dans quelle ville siège la Cour internationale de Justice ?",
+  "choix": [
+   "La Haye",
+   "Genève",
+   "Vienne",
+   "New York"
+  ],
+  "reponse": 0,
+  "explication": "Elle siège au Palais de la Paix, aux Pays-Bas.",
+  "source": "https://www.icj-cij.org/fr/cour",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-125",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Combien de juges compte la Cour internationale de Justice ?",
+  "choix": [
+   "12",
+   "9",
+   "15",
+   "21"
+  ],
+  "reponse": 2,
+  "explication": "Quinze juges élus par l'Assemblée générale et le Conseil de sécurité.",
+  "source": "https://www.icj-cij.org/fr/cour",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-126",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle est la durée du mandat d'un juge à la Cour internationale de Justice ?",
+  "choix": [
+   "12 ans",
+   "4 ans",
+   "6 ans",
+   "9 ans"
+  ],
+  "reponse": 3,
+  "explication": "Le mandat est de neuf ans.",
+  "source": "https://www.icj-cij.org/fr/cour",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-127",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Parmi les six organes principaux de l'ONU, lequel ne siège pas à New York ?",
+  "choix": [
+   "L'Assemblée générale",
+   "Le Secrétariat",
+   "Le Conseil de sécurité de l'organisation",
+   "La Cour internationale de Justice"
+  ],
+  "reponse": 3,
+  "explication": "La Cour siège à La Haye.",
+  "source": "https://www.icj-cij.org/fr/cour",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-128",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Un traité est :",
+  "choix": [
+   "un accord conclu entre sujets du droit international et régi par lui",
+   "un contrat de travail conclu entre un employeur et un salarié",
+   "un jugement pénal",
+   "une loi votée par une commune"
+  ],
+  "reponse": 0,
+  "explication": "Les États en sont les principaux auteurs.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-129",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La ratification d'un traité est :",
+  "choix": [
+   "la traduction du traité",
+   "la violation du traité par l'un des États signataires",
+   "l'acte par lequel l'État confirme son engagement à être lié",
+   "son abrogation"
+  ],
+  "reponse": 2,
+  "explication": "Elle suit en principe la signature.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-130",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "L'adage « pacta sunt servanda » signifie :",
+  "choix": [
+   "la loi est dure mais c'est la loi",
+   "nul n'est juge en sa propre cause",
+   "le doute profite à l'accusé",
+   "les conventions doivent être respectées"
+  ],
+  "reponse": 3,
+  "explication": "Principe fondamental des contrats et des traités.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-131",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Que signifie l'adage « dura lex, sed lex » ?",
+  "choix": [
+   "La loi est dure, mais c'est la loi",
+   "La loi est douce pour tous",
+   "Le juge fait la loi",
+   "La coutume vaut mieux que la loi"
+  ],
+  "reponse": 0,
+  "explication": "La règle s'applique même si elle paraît sévère.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-132",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Que signifie l'adage « non bis in idem » ?",
+  "choix": [
+   "Le juge statue en deux temps",
+   "Nul ne peut devoir deux dettes différentes au même créancier en même temps",
+   "On ne punit pas deux fois la même personne pour les mêmes faits",
+   "La loi ne vaut que deux fois"
+  ],
+  "reponse": 2,
+  "explication": "Il protège contre les doubles poursuites.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-133",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "L'adage « nemo judex in causa sua » signifie que :",
+  "choix": [
+   "nul ne peut être juge en sa propre cause",
+   "tout contrat se forme par simple consentement",
+   "toute peine est personnelle",
+   "nul n'est censé ignorer la loi"
+  ],
+  "reponse": 0,
+  "explication": "Il garantit l'impartialité.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-134",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Le principe de la personnalité des peines signifie que :",
+  "choix": [
+   "la famille subit la peine",
+   "la peine ne frappe que la personne condamnée",
+   "chacun choisit sa peine",
+   "la peine varie selon la richesse de la victime de l'infraction"
+  ],
+  "reponse": 1,
+  "explication": "On n'est pénalement responsable que de son propre fait.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-135",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La liberté syndicale est le droit :",
+  "choix": [
+   "d'interdire toute grève",
+   "d'obliger chaque travailleur à se syndiquer sous peine de licenciement",
+   "de fixer seul les salaires",
+   "de constituer un syndicat et d'y adhérer librement"
+  ],
+  "reponse": 3,
+  "explication": "Elle est protégée par les conventions de l'Organisation internationale du Travail.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-136",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Le contrat de travail se caractérise principalement par :",
+  "choix": [
+   "un bail d'habitation",
+   "un prêt d'argent avec intérêts consenti par l'employeur à une personne extérieure",
+   "une donation",
+   "une prestation de travail, une rémunération et un lien de subordination"
+  ],
+  "reponse": 3,
+  "explication": "Le lien de subordination est le critère décisif.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-137",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le contrat de travail à durée indéterminée :",
+  "choix": [
+   "ne fixe pas à l'avance sa date de fin",
+   "prend fin automatiquement au bout d'un seul mois de service",
+   "ne peut jamais être rompu",
+   "ne prévoit pas de salaire"
+  ],
+  "reponse": 0,
+  "explication": "Sa rupture obéit à des règles de préavis et de motif.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-138",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le préavis est :",
+  "choix": [
+   "le délai à respecter avant la rupture effective du contrat",
+   "le congé accordé à une salariée après son accouchement",
+   "une sanction pénale",
+   "une prime annuelle"
+  ],
+  "reponse": 0,
+  "explication": "Il permet à l'autre partie de s'organiser.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-139",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quel est le sort du code du travail burkinabè de 2008 après le vote de mai 2026 ?",
+  "choix": [
+   "Il est remplacé par un nouveau code du travail",
+   "Il est intégré au code des impôts",
+   "Il est supprimé sans qu'aucun autre texte ne vienne le remplacer",
+   "Il reste inchangé"
+  ],
+  "reponse": 0,
+  "explication": "L'Assemblée législative du peuple a adopté un nouveau code le 6 mai 2026.",
+  "source": "https://www.sidwaya.info/nouveau-code-du-travail-le-ministre-mathias-traore-presente-les-innovations/",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-140",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Selon le code du travail burkinabè adopté en 2026, un contrat à durée déterminée peut être renouvelé :",
+  "choix": [
+   "cinq fois",
+   "deux fois au maximum",
+   "jamais",
+   "sans aucune limite"
+  ],
+  "reponse": 1,
+  "explication": "Le nouveau code limite aussi à trois le nombre de CDD avec la même entreprise.",
+  "source": "https://www.sidwaya.info/nouveau-code-du-travail-le-ministre-mathias-traore-presente-les-innovations/",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-141",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Quelle forme d'organisation du travail le code du travail burkinabè de 2026 introduit-il et encadre-t-il formellement ?",
+  "choix": [
+   "Le travail des enfants",
+   "Le télétravail",
+   "Le travail non rémunéré",
+   "Le travail forcé"
+  ],
+  "reponse": 1,
+  "explication": "Le télétravail y est réglementé.",
+  "source": "https://www.sidwaya.info/nouveau-code-du-travail-le-ministre-mathias-traore-presente-les-innovations/",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-142",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Selon la loi n°081-2015/CNT, quelle est la durée minimale du stage probatoire dans la fonction publique d'État ?",
+  "choix": [
+   "Une année",
+   "Trois mois",
+   "Six mois",
+   "Trois ans"
+  ],
+  "reponse": 0,
+  "explication": "Le stage dure une année au moins et peut être prorogé une fois.",
+  "source": "https://www.asce-lc.bf/wp-content/uploads/2023/11/LOI-n%C2%B0081-2015-portant-statut-de-la-fonction-publique.pdf",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-143",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Selon la loi n°081-2015/CNT, combien de fois le stage probatoire jugé non satisfaisant peut-il être prorogé ?",
+  "choix": [
+   "Trois fois",
+   "Deux fois",
+   "Jamais",
+   "Une seule fois"
+  ],
+  "reponse": 3,
+  "explication": "La prorogation est unique et de durée égale.",
+  "source": "https://www.asce-lc.bf/wp-content/uploads/2023/11/LOI-n%C2%B0081-2015-portant-statut-de-la-fonction-publique.pdf",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-144",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Laquelle de ces situations est une position du fonctionnaire prévue par la loi n°081-2015/CNT ?",
+  "choix": [
+   "Le détachement",
+   "La liberté conditionnelle",
+   "La faillite",
+   "L'émancipation"
+  ],
+  "reponse": 0,
+  "explication": "Positions : activité, mise à disposition, détachement, disponibilité, sous les drapeaux.",
+  "source": "https://www.asce-lc.bf/wp-content/uploads/2023/11/LOI-n%C2%B0081-2015-portant-statut-de-la-fonction-publique.pdf",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-145",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Selon la loi n°081-2015/CNT, quelle sanction est la première de l'échelle disciplinaire ?",
+  "choix": [
+   "La révocation",
+   "L'abaissement d'échelon",
+   "L'avertissement",
+   "Le retard à l'avancement"
+  ],
+  "reponse": 2,
+  "explication": "L'échelle va de l'avertissement à la révocation.",
+  "source": "https://www.asce-lc.bf/wp-content/uploads/2023/11/LOI-n%C2%B0081-2015-portant-statut-de-la-fonction-publique.pdf",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-146",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Selon la loi n°081-2015/CNT, l'exclusion temporaire de fonctions d'un fonctionnaire ne peut dépasser :",
+  "choix": [
+   "un an",
+   "30 jours",
+   "6 mois",
+   "8 jours"
+  ],
+  "reponse": 1,
+  "explication": "L'exclusion temporaire est limitée à 30 jours.",
+  "source": "https://www.asce-lc.bf/wp-content/uploads/2023/11/LOI-n%C2%B0081-2015-portant-statut-de-la-fonction-publique.pdf",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-147",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Selon la loi n°081-2015/CNT, quelle est la durée du congé annuel avec traitement pour onze mois de service ?",
+  "choix": [
+   "30 jours consécutifs",
+   "15 jours consécutifs",
+   "45 jours consécutifs",
+   "60 jours consécutifs"
+  ],
+  "reponse": 0,
+  "explication": "L'article 53 prévoit trente jours consécutifs.",
+  "source": "https://www.asce-lc.bf/wp-content/uploads/2023/11/LOI-n%C2%B0081-2015-portant-statut-de-la-fonction-publique.pdf",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-148",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Selon la loi n°081-2015/CNT, quel droit n'est pas reconnu au fonctionnaire stagiaire ?",
+  "choix": [
+   "Le droit au traitement",
+   "Le droit de grève",
+   "Le droit à la vie",
+   "Le droit à la protection de la santé"
+  ],
+  "reponse": 1,
+  "explication": "L'article 34 exclut la grève pendant le stage.",
+  "source": "https://www.asce-lc.bf/wp-content/uploads/2023/11/LOI-n%C2%B0081-2015-portant-statut-de-la-fonction-publique.pdf",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-149",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Laquelle de ces catégories de personnels est exclue du champ de la loi n°081-2015/CNT ?",
+  "choix": [
+   "Les magistrats",
+   "Les agents titularisés de catégorie C",
+   "Les agents titularisés de catégorie E",
+   "Les fonctionnaires titularisés de catégorie A"
+  ],
+  "reponse": 0,
+  "explication": "Magistrats, militaires et enseignants-chercheurs relèvent de textes propres.",
+  "source": "https://www.asce-lc.bf/wp-content/uploads/2023/11/LOI-n%C2%B0081-2015-portant-statut-de-la-fonction-publique.pdf",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-150",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Laquelle de ces lettres désigne la catégorie la plus élevée dans la loi n°081-2015/CNT ?",
+  "choix": [
+   "La catégorie E",
+   "La catégorie P",
+   "La catégorie C",
+   "La catégorie D"
+  ],
+  "reponse": 1,
+  "explication": "Les catégories sont P, A, B, C, D et E.",
+  "source": "https://www.asce-lc.bf/wp-content/uploads/2023/11/LOI-n%C2%B0081-2015-portant-statut-de-la-fonction-publique.pdf",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-151",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Lequel de ces événements entraîne la cessation définitive des fonctions d'un fonctionnaire ?",
+  "choix": [
+   "La disponibilité",
+   "La démission",
+   "Le congé annuel",
+   "Le détachement"
+  ],
+  "reponse": 1,
+  "explication": "Retraite, démission, licenciement, révocation ou décès.",
+  "source": "https://www.asce-lc.bf/wp-content/uploads/2023/11/LOI-n%C2%B0081-2015-portant-statut-de-la-fonction-publique.pdf",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-152",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Le devoir de neutralité impose à l'agent public :",
+  "choix": [
+   "de refuser certains usagers",
+   "de militer activement pour son parti pendant les heures de service et dans son bureau",
+   "de n'avoir aucune opinion",
+   "de ne pas faire prévaloir ses opinions dans l'exercice de ses fonctions"
+  ],
+  "reponse": 3,
+  "explication": "Il garantit l'égalité des usagers.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-153",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La corruption d'un agent public consiste notamment à :",
+  "choix": [
+   "percevoir son salaire",
+   "prendre un congé régulier accordé par son supérieur hiérarchique dans les formes prévues",
+   "solliciter ou accepter un avantage pour accomplir ou ne pas accomplir un acte de sa fonction",
+   "suivre une formation"
+  ],
+  "reponse": 2,
+  "explication": "C'est une infraction qui atteint la probité publique.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-154",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Les droits civils et politiques comprennent notamment :",
+  "choix": [
+   "le droit de vote et la liberté d'expression",
+   "le droit d'ignorer la loi",
+   "le droit de frauder",
+   "le droit de se faire justice soi-même"
+  ],
+  "reponse": 0,
+  "explication": "Ils protègent la personne et sa participation à la vie publique.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-155",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Le droit à l'éducation et le droit à la santé sont rangés parmi :",
+  "choix": [
+   "les droits économiques, sociaux et culturels",
+   "les impôts indirects",
+   "les peines accessoires prononcées au pénal",
+   "les sûretés réelles"
+  ],
+  "reponse": 0,
+  "explication": "Ils appellent une action positive de l'État.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-156",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Une liberté publique peut être limitée :",
+  "choix": [
+   "dans les conditions prévues par la loi et de façon proportionnée",
+   "jamais, même par la loi",
+   "à la simple volonté d'un agent public, sans aucun texte ni motif",
+   "uniquement par un commerçant"
+  ],
+  "reponse": 0,
+  "explication": "L'ordre public et les droits d'autrui peuvent justifier des limites.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-157",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La nationalité est :",
+  "choix": [
+   "l'âge légal",
+   "la langue que la personne parle le plus souvent à la maison avec sa famille",
+   "le lien juridique qui rattache une personne à un État",
+   "le lieu de travail"
+  ],
+  "reponse": 2,
+  "explication": "Elle ouvre des droits et impose des devoirs.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-158",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Un casier judiciaire recense :",
+  "choix": [
+   "les dettes qu'une personne n'a pas encore payées",
+   "les condamnations pénales prononcées contre une personne",
+   "ses notes scolaires",
+   "ses vaccinations"
+  ],
+  "reponse": 1,
+  "explication": "Des bulletins en sont délivrés selon les besoins.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-159",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Le témoin est la personne qui :",
+  "choix": [
+   "rapporte au juge ce qu'elle a constaté",
+   "prononce la sentence au nom du tribunal",
+   "est poursuivie",
+   "rédige la loi"
+  ],
+  "reponse": 0,
+  "explication": "Son témoignage est un mode de preuve.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-160",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La caution est :",
+  "choix": [
+   "l'acte de décès",
+   "le juge des dettes",
+   "le créancier principal qui réclame le remboursement",
+   "la personne qui s'engage à payer si le débiteur ne paie pas"
+  ],
+  "reponse": 3,
+  "explication": "Le cautionnement est une sûreté personnelle.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-161",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "L'hypothèque est une sûreté qui porte :",
+  "choix": [
+   "sur une personne",
+   "sur un salaire uniquement",
+   "sur un immeuble",
+   "sur un droit de vote"
+  ],
+  "reponse": 2,
+  "explication": "Elle garantit le paiement d'une créance.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-162",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le créancier est :",
+  "choix": [
+   "le témoin du contrat",
+   "celui à qui une prestation est due",
+   "le notaire",
+   "celui qui est tenu de payer la dette"
+  ],
+  "reponse": 1,
+  "explication": "Le débiteur est celui qui doit.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-163",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Être solidaire d'une dette avec d'autres codébiteurs signifie que le créancier peut :",
+  "choix": [
+   "réclamer le paiement seulement au codébiteur le plus pauvre",
+   "ne rien réclamer",
+   "réclamer le double à chacun",
+   "réclamer la totalité à l'un d'eux"
+  ],
+  "reponse": 3,
+  "explication": "Celui qui paie se retourne contre les autres pour leur part.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-164",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "L'Organisation internationale du Travail a notamment pour mission de :",
+  "choix": [
+   "juger les crimes de guerre",
+   "fixer le taux de change",
+   "organiser les élections nationales des États",
+   "élaborer des normes internationales du travail"
+  ],
+  "reponse": 3,
+  "explication": "Ses normes prennent la forme de conventions et recommandations.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-165",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Le droit constitutionnel étudie principalement :",
+  "choix": [
+   "la tenue de la comptabilité des entreprises commerciales et industrielles",
+   "les contrats de vente",
+   "les maladies professionnelles",
+   "l'organisation et le fonctionnement des pouvoirs de l'État"
+  ],
+  "reponse": 3,
+  "explication": "Il traite des institutions politiques et des libertés.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-166",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Un règlement se distingue de la loi parce qu'il émane en principe :",
+  "choix": [
+   "d'une autorité exécutive ou administrative",
+   "d'un tribunal statuant sur un litige",
+   "du seul Parlement",
+   "d'un syndicat"
+  ],
+  "reponse": 0,
+  "explication": "Décrets et arrêtés sont des actes réglementaires ou individuels.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-167",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "L'initiative des lois désigne :",
+  "choix": [
+   "le droit d'annuler un jugement",
+   "le contrôle des comptes",
+   "le droit de proposer un texte de loi",
+   "la publication d'un décret"
+  ],
+  "reponse": 2,
+  "explication": "Elle appartient généralement à l'exécutif et aux parlementaires.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-168",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Un « projet de loi » émane en principe :",
+  "choix": [
+   "d'un député",
+   "d'un juge",
+   "d'un simple citoyen",
+   "du gouvernement"
+  ],
+  "reponse": 3,
+  "explication": "Le texte d'origine parlementaire est appelé proposition de loi.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-169",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Une « proposition de loi » est un texte présenté :",
+  "choix": [
+   "par un préfet",
+   "par un tribunal",
+   "par un ou plusieurs membres de l'assemblée législative",
+   "par le gouvernement seul, sans qu'aucun député n'en soit l'auteur"
+  ],
+  "reponse": 2,
+  "explication": "Elle se distingue du projet de loi.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-170",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Une amnistie a pour effet :",
+  "choix": [
+   "de créer une nouvelle infraction",
+   "d'effacer le caractère délictueux de certains faits en vertu de la loi",
+   "d'alourdir les peines déjà prononcées par les tribunaux contre les auteurs de ces faits",
+   "de confisquer les biens"
+  ],
+  "reponse": 1,
+  "explication": "Elle est décidée par la loi.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-171",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La grâce accordée par le chef de l'État :",
+  "choix": [
+   "supprime définitivement la loi pénale qui a servi à condamner la personne, pour tous les citoyens",
+   "dispense de tout ou partie de l'exécution de la peine, sans effacer la condamnation",
+   "efface la condamnation",
+   "rejuge l'affaire"
+  ],
+  "reponse": 1,
+  "explication": "Elle se distingue de l'amnistie.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-172",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "Le sursis est une mesure qui :",
+  "choix": [
+   "supprime le procès",
+   "accorde une indemnité financière au condamné",
+   "double la peine",
+   "suspend l'exécution d'une peine sous conditions"
+  ],
+  "reponse": 3,
+  "explication": "Une nouvelle infraction peut le faire tomber.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-173",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La détention préventive ou provisoire intervient :",
+  "choix": [
+   "à la place de toute enquête, pour punir immédiatement le suspect",
+   "sur décision d'un particulier",
+   "avant le jugement définitif, à titre exceptionnel",
+   "après l'exécution de la peine"
+  ],
+  "reponse": 2,
+  "explication": "La personne reste présumée innocente.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-174",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La garde à vue est :",
+  "choix": [
+   "une peine de prison définitive",
+   "une mesure de retenue d'un suspect par la police judiciaire pendant l'enquête",
+   "un mode de divorce",
+   "une sanction disciplinaire infligée à un agent public par son supérieur"
+  ],
+  "reponse": 1,
+  "explication": "Elle est limitée dans le temps et contrôlée par le parquet.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-175",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La responsabilité pénale vise à :",
+  "choix": [
+   "réparer seulement un dommage privé",
+   "fixer un salaire",
+   "sanctionner l'auteur d'une infraction",
+   "établir un acte de naissance"
+  ],
+  "reponse": 2,
+  "explication": "La responsabilité civile, elle, vise la réparation.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-176",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "Le quasi-délit civil désigne :",
+  "choix": [
+   "un contrat écrit",
+   "un impôt local",
+   "un crime grave commis avec préméditation",
+   "un fait dommageable causé sans intention de nuire"
+  ],
+  "reponse": 3,
+  "explication": "Il engage la responsabilité par négligence ou imprudence.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-177",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "L'enrichissement sans cause oblige celui qui en profite à :",
+  "choix": [
+   "indemniser la personne qui s'est appauvrie",
+   "dissoudre sa société",
+   "payer une amende au maire",
+   "conserver la totalité de l'avantage sans rien devoir à personne"
+  ],
+  "reponse": 0,
+  "explication": "C'est une source d'obligations.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-178",
+  "matiere": "droit",
+  "niveaux": [
+   "BAC"
+  ],
+  "question": "La gestion d'affaires est le fait :",
+  "choix": [
+   "de gérer utilement l'affaire d'autrui sans en avoir été chargé",
+   "de frauder un créancier",
+   "de diriger une société par actions en vertu d'un mandat des associés",
+   "de juger un commerçant"
+  ],
+  "reponse": 0,
+  "explication": "C'est un quasi-contrat.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-179",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "La mise en demeure est :",
+  "choix": [
+   "l'acte par lequel un créancier somme son débiteur d'exécuter",
+   "une donation",
+   "un jugement pénal qui condamne le débiteur à une peine d'amende",
+   "un titre de propriété"
+  ],
+  "reponse": 0,
+  "explication": "Elle précède souvent l'action en justice.",
+  "source": "",
+  "verifie_le": "2027-01-01"
+ },
+ {
+  "id": "droit-180",
+  "matiere": "droit",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "question": "L'huissier de justice, ou commissaire de justice, est notamment chargé :",
+  "choix": [
+   "de voter les lois",
+   "de signifier les actes et d'exécuter les décisions de justice",
+   "de plaider au nom de l'État devant toutes les juridictions pénales",
+   "de prononcer les divorces"
+  ],
+  "reponse": 1,
+  "explication": "Il assure la signification et l'exécution.",
   "source": "",
   "verifie_le": "2027-01-01"
  }
