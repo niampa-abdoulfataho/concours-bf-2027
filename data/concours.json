@@ -15,7 +15,9 @@
   ],
   "nb_questions": 50,
   "duree_min": 90,
-  "indicatif": true
+  "indicatif": true,
+  "categorie": "Concours généraux",
+  "base_liste": "Regroupement : 21 concours de niveau BEPC en 2026, https://fr.allafrica.com/stories/202605220422.html"
  },
  {
   "id": "bac",
@@ -33,7 +35,9 @@
   ],
   "nb_questions": 50,
   "duree_min": 90,
-  "indicatif": true
+  "indicatif": true,
+  "categorie": "Concours généraux",
+  "base_liste": "Regroupement : concours de niveau BAC en 2026, https://fr.allafrica.com/stories/202605220422.html"
  },
  {
   "id": "enaref",
@@ -53,7 +57,9 @@
   ],
   "nb_questions": 50,
   "duree_min": 90,
-  "indicatif": true
+  "indicatif": true,
+  "categorie": "Finances, douanes et économie",
+  "base_liste": "Devenue IFPB, cycles B (BAC) et C (BEPC). Listes de sites privés, https://kamerpower.com/fr/liste-concours-directs-session-2019-2020-burkina-faso ; https://www.bfprepaconcours.com/pages/concours-directs-et-professionnels-2027/quels-concours-avec-mon-diplome-.html"
  },
  {
   "id": "enam",
@@ -73,7 +79,9 @@
   ],
   "nb_questions": 50,
   "duree_min": 90,
-  "indicatif": true
+  "indicatif": true,
+  "categorie": "Administration et justice",
+  "base_liste": "Greffiers 2026, https://faso7.com/2026/07/24/burkina-faso-le-ministere-de-la-justice-lance-les-epreuves-des-concours-de-recrutement-de-60-greffiers-et-secretaires/ ; niveaux BEPC et BAC estimés"
  },
  {
   "id": "ens",
@@ -92,7 +100,9 @@
   ],
   "nb_questions": 50,
   "duree_min": 90,
-  "indicatif": true
+  "indicatif": true,
+  "categorie": "Enseignement et éducation",
+  "base_liste": "Regroupement. Professeurs des écoles 2026, https://burkinamedia.com/burkina-faso-les-inscriptions-aux-concours-directs-de-la-fonction-publique-2026-debutent-le-11-mai/ ; ENEP, https://kamerpower.com/fr/concours-enep-burkina-concours-direct-enep/"
  },
  {
   "id": "sante",
@@ -112,6 +122,1488 @@
   ],
   "nb_questions": 50,
   "duree_min": 90,
-  "indicatif": true
+  "indicatif": true,
+  "categorie": "Santé",
+  "base_liste": "Regroupement. Listes de sites privés, https://kamerpower.com/fr/liste-concours-directs-session-2019-2020-burkina-faso ; https://www.bfprepaconcours.com/pages/concours-directs-et-professionnels-2027/quels-concours-avec-mon-diplome-.html"
+ },
+ {
+  "id": "ifpb-cycle-b",
+  "nom": "IFPB (ex-ENAREF), cycle B",
+  "niveaux": [
+   "BAC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "fin",
+   "droit"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Finances, douanes et économie",
+  "base_liste": "Liste de site privé (sessions 2025 et 2026 mêlées), https://kamerpower.com/fr/liste-concours-directs-session-2019-2020-burkina-faso"
+ },
+ {
+  "id": "ifpb-cycle-c",
+  "nom": "IFPB (ex-ENAREF), cycle C",
+  "niveaux": [
+   "BEPC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "fin",
+   "droit"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Finances, douanes et économie",
+  "base_liste": "Listes de sites privés, https://kamerpower.com/fr/liste-concours-directs-session-2019-2020-burkina-faso ; https://www.bfprepaconcours.com/pages/concours-directs-et-professionnels-2027/quels-concours-avec-mon-diplome-.html"
+ },
+ {
+  "id": "douanes-controleurs",
+  "nom": "Contrôleurs des douanes",
+  "niveaux": [
+   "BAC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "fin",
+   "droit"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Finances, douanes et économie",
+  "base_liste": "Liste de site privé (sessions 2025 et 2026 mêlées), https://kamerpower.com/fr/liste-concours-directs-session-2019-2020-burkina-faso ; paramilitaires 2025, https://kamerpower.com/fr/burkina-concours-directs-paramilitaires-eaux-et-forets-douane-securite-penitentiaire"
+ },
+ {
+  "id": "douanes-assistants",
+  "nom": "Assistants des douanes",
+  "niveaux": [
+   "BEPC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "fin",
+   "droit"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Finances, douanes et économie",
+  "base_liste": "Ouverture 2026, https://campusmedias.com/emploi-concours/burkina-faso-ouverture-du-concours-direct-paramilitaire-de-la-douane-session-2026/ ; niveau BEPC non confirmé par cette page"
+ },
+ {
+  "id": "affaires-economiques-assistants",
+  "nom": "Assistants des affaires économiques",
+  "niveaux": [
+   "BAC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "fin",
+   "droit"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Finances, douanes et économie",
+  "base_liste": "Liste de site privé (sessions 2025 et 2026 mêlées), https://kamerpower.com/fr/liste-concours-directs-session-2019-2020-burkina-faso"
+ },
+ {
+  "id": "affaires-economiques-adjoints",
+  "nom": "Adjoints des affaires économiques",
+  "niveaux": [
+   "BEPC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "fin",
+   "droit"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Finances, douanes et économie",
+  "base_liste": "Listes de sites privés, https://kamerpower.com/fr/liste-concours-directs-session-2019-2020-burkina-faso ; https://www.bfprepaconcours.com/pages/concours-directs-et-professionnels-2027/quels-concours-avec-mon-diplome-.html"
+ },
+ {
+  "id": "enam-greffiers",
+  "nom": "Greffiers et secrétaires des greffes et parquets (ENAM)",
+  "niveaux": [
+   "BEPC",
+   "BAC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "droit"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Administration et justice",
+  "base_liste": "Concours 2026, https://faso7.com/2026/07/24/burkina-faso-le-ministere-de-la-justice-lance-les-epreuves-des-concours-de-recrutement-de-60-greffiers-et-secretaires/ ; niveau requis non attesté"
+ },
+ {
+  "id": "adjoints-administratifs",
+  "nom": "Adjoints administratifs",
+  "niveaux": [
+   "BEPC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "droit"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Administration et justice",
+  "base_liste": "Liste de site privé (sessions 2025 et 2026 mêlées), https://kamerpower.com/fr/liste-concours-directs-session-2019-2020-burkina-faso"
+ },
+ {
+  "id": "adjoints-secretariat",
+  "nom": "Adjoints de secrétariat",
+  "niveaux": [
+   "BEPC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "droit"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Administration et justice",
+  "base_liste": "Listes de sites privés, https://kamerpower.com/fr/liste-concours-directs-session-2019-2020-burkina-faso ; https://www.bfprepaconcours.com/pages/concours-directs-et-professionnels-2027/quels-concours-avec-mon-diplome-.html"
+ },
+ {
+  "id": "secretaires-direction",
+  "nom": "Secrétaires de direction",
+  "niveaux": [
+   "BAC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "droit"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Administration et justice",
+  "base_liste": "Liste de site privé (sessions 2025 et 2026 mêlées), https://kamerpower.com/fr/liste-concours-directs-session-2019-2020-burkina-faso"
+ },
+ {
+  "id": "affaires-etrangeres-secretaires",
+  "nom": "Secrétaires des affaires étrangères",
+  "niveaux": [
+   "BAC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "droit"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Administration et justice",
+  "base_liste": "Liste de site privé (sessions 2025 et 2026 mêlées), https://kamerpower.com/fr/liste-concours-directs-session-2019-2020-burkina-faso"
+ },
+ {
+  "id": "chancellerie-adjoints",
+  "nom": "Adjoints de chancellerie",
+  "niveaux": [
+   "BEPC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "droit"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Administration et justice",
+  "base_liste": "Listes de sites privés, https://kamerpower.com/fr/liste-concours-directs-session-2019-2020-burkina-faso ; https://www.bfprepaconcours.com/pages/concours-directs-et-professionnels-2027/quels-concours-avec-mon-diplome-.html"
+ },
+ {
+  "id": "grh-assistants",
+  "nom": "Assistants en gestion des ressources humaines",
+  "niveaux": [
+   "BAC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "droit"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Administration et justice",
+  "base_liste": "Liste de site privé (sessions 2025 et 2026 mêlées), https://kamerpower.com/fr/liste-concours-directs-session-2019-2020-burkina-faso"
+ },
+ {
+  "id": "grh-adjoints",
+  "nom": "Adjoints en gestion des ressources humaines",
+  "niveaux": [
+   "BEPC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "droit"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Administration et justice",
+  "base_liste": "Listes de sites privés, https://kamerpower.com/fr/liste-concours-directs-session-2019-2020-burkina-faso ; https://www.bfprepaconcours.com/pages/concours-directs-et-professionnels-2027/quels-concours-avec-mon-diplome-.html"
+ },
+ {
+  "id": "travail-controleurs",
+  "nom": "Contrôleurs du travail",
+  "niveaux": [
+   "BAC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "droit"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Administration et justice",
+  "base_liste": "Liste de site privé (sessions 2025 et 2026 mêlées), https://kamerpower.com/fr/liste-concours-directs-session-2019-2020-burkina-faso"
+ },
+ {
+  "id": "droits-humains-attaches",
+  "nom": "Attachés en droits humains",
+  "niveaux": [
+   "BAC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "droit"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Administration et justice",
+  "base_liste": "Liste de site privé (sessions 2025 et 2026 mêlées), https://kamerpower.com/fr/liste-concours-directs-session-2019-2020-burkina-faso"
+ },
+ {
+  "id": "emploi-assistants",
+  "nom": "Assistants en emploi et formation professionnelle",
+  "niveaux": [
+   "BAC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "droit"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Administration et justice",
+  "base_liste": "Liste de site privé (sessions 2025 et 2026 mêlées), https://kamerpower.com/fr/liste-concours-directs-session-2019-2020-burkina-faso"
+ },
+ {
+  "id": "professeurs-ecoles",
+  "nom": "Professeurs des écoles (ENEP)",
+  "niveaux": [
+   "BEPC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "ped"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Enseignement et éducation",
+  "base_liste": "Concours 2026, https://burkinamedia.com/burkina-faso-les-inscriptions-aux-concours-directs-de-la-fonction-publique-2026-debutent-le-11-mai/ ; niveau BEPC selon https://kamerpower.com/fr/concours-enep-burkina-concours-direct-enep/ (session incertaine)"
+ },
+ {
+  "id": "ceg-eps",
+  "nom": "Professeurs certifiés des CEG, option EPS",
+  "niveaux": [
+   "BAC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "ped"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Enseignement et éducation",
+  "base_liste": "Liste de site privé (sessions 2025 et 2026 mêlées), https://kamerpower.com/fr/liste-concours-directs-session-2019-2020-burkina-faso"
+ },
+ {
+  "id": "ceg-ids",
+  "nom": "Professeurs certifiés des CEG à former à l'IDS",
+  "niveaux": [
+   "BAC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "ped"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Enseignement et éducation",
+  "base_liste": "Liste de site privé (sessions 2025 et 2026 mêlées), https://kamerpower.com/fr/liste-concours-directs-session-2019-2020-burkina-faso"
+ },
+ {
+  "id": "maitres-eps",
+  "nom": "Maîtres d'EPS",
+  "niveaux": [
+   "BAC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "ped"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Enseignement et éducation",
+  "base_liste": "Liste de site privé (sessions 2025 et 2026 mêlées), https://kamerpower.com/fr/liste-concours-directs-session-2019-2020-burkina-faso"
+ },
+ {
+  "id": "attaches-education",
+  "nom": "Attachés d'éducation",
+  "niveaux": [
+   "BAC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "ped"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Enseignement et éducation",
+  "base_liste": "Liste de site privé (sessions 2025 et 2026 mêlées), https://kamerpower.com/fr/liste-concours-directs-session-2019-2020-burkina-faso"
+ },
+ {
+  "id": "assistants-education",
+  "nom": "Assistants d'éducation",
+  "niveaux": [
+   "BEPC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "ped"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Enseignement et éducation",
+  "base_liste": "Liste de site privé (sessions 2025 et 2026 mêlées), https://kamerpower.com/fr/liste-concours-directs-session-2019-2020-burkina-faso"
+ },
+ {
+  "id": "attaches-scolaire",
+  "nom": "Attachés d'administration scolaire et universitaire",
+  "niveaux": [
+   "BAC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "ped"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Enseignement et éducation",
+  "base_liste": "Liste de site privé (sessions 2025 et 2026 mêlées), https://kamerpower.com/fr/liste-concours-directs-session-2019-2020-burkina-faso"
+ },
+ {
+  "id": "attaches-intendance",
+  "nom": "Attachés d'intendance scolaire et universitaire",
+  "niveaux": [
+   "BAC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "ped"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Enseignement et éducation",
+  "base_liste": "Liste de site privé (sessions 2025 et 2026 mêlées), https://kamerpower.com/fr/liste-concours-directs-session-2019-2020-burkina-faso"
+ },
+ {
+  "id": "jeunes-enfants",
+  "nom": "Éducateurs de jeunes enfants",
+  "niveaux": [
+   "BAC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "ped"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Enseignement et éducation",
+  "base_liste": "Liste de site privé (sessions 2025 et 2026 mêlées), https://kamerpower.com/fr/liste-concours-directs-session-2019-2020-burkina-faso"
+ },
+ {
+  "id": "petite-enfance-adjoints",
+  "nom": "Adjoints d'encadrement de la petite enfance",
+  "niveaux": [
+   "BEPC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "ped"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Enseignement et éducation",
+  "base_liste": "Liste de site de préparation, session 2026, https://www.bfprepaconcours.com/pages/concours-directs-et-professionnels-2027/quels-concours-avec-mon-diplome-.html"
+ },
+ {
+  "id": "education-specialisee-attaches",
+  "nom": "Attachés d'éducation spécialisée",
+  "niveaux": [
+   "BAC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "ped"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Enseignement et éducation",
+  "base_liste": "Liste de site privé (sessions 2025 et 2026 mêlées), https://kamerpower.com/fr/liste-concours-directs-session-2019-2020-burkina-faso"
+ },
+ {
+  "id": "education-specialisee-adjoints",
+  "nom": "Adjoints ou moniteurs en éducation spécialisée",
+  "niveaux": [
+   "BEPC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "ped"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Enseignement et éducation",
+  "base_liste": "Listes de sites privés, https://kamerpower.com/fr/liste-concours-directs-session-2019-2020-burkina-faso ; https://www.bfprepaconcours.com/pages/concours-directs-et-professionnels-2027/quels-concours-avec-mon-diplome-.html"
+ },
+ {
+  "id": "jeunesse-instructeurs",
+  "nom": "Instructeurs de jeunesse et d'éducation permanente",
+  "niveaux": [
+   "BAC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "ped"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Enseignement et éducation",
+  "base_liste": "Liste de site privé (sessions 2025 et 2026 mêlées), https://kamerpower.com/fr/liste-concours-directs-session-2019-2020-burkina-faso"
+ },
+ {
+  "id": "jeunesse-animateurs",
+  "nom": "Animateurs de jeunesse, emploi et formation professionnelle",
+  "niveaux": [
+   "BEPC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "ped"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Enseignement et éducation",
+  "base_liste": "Liste de site de préparation, session 2026, https://www.bfprepaconcours.com/pages/concours-directs-et-professionnels-2027/quels-concours-avec-mon-diplome-.html"
+ },
+ {
+  "id": "formation-technique-agents",
+  "nom": "Agents techniques en formation technique et professionnelle",
+  "niveaux": [
+   "BEPC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "ped"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Enseignement et éducation",
+  "base_liste": "Liste de site de préparation, session 2026, https://www.bfprepaconcours.com/pages/concours-directs-et-professionnels-2027/quels-concours-avec-mon-diplome-.html"
+ },
+ {
+  "id": "infirmiers",
+  "nom": "Infirmiers et infirmières d'État",
+  "niveaux": [
+   "BAC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "san",
+   "sci"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Santé",
+  "base_liste": "Liste de site privé (sessions 2025 et 2026 mêlées), https://kamerpower.com/fr/liste-concours-directs-session-2019-2020-burkina-faso"
+ },
+ {
+  "id": "sages-femmes",
+  "nom": "Sages-femmes et maïeuticiens d'État",
+  "niveaux": [
+   "BAC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "san",
+   "sci"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Santé",
+  "base_liste": "Liste de site privé (sessions 2025 et 2026 mêlées), https://kamerpower.com/fr/liste-concours-directs-session-2019-2020-burkina-faso"
+ },
+ {
+  "id": "electroradiologie",
+  "nom": "Manipulateurs d'État en électroradiologie",
+  "niveaux": [
+   "BAC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "san",
+   "sci"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Santé",
+  "base_liste": "Liste de site privé (sessions 2025 et 2026 mêlées), https://kamerpower.com/fr/liste-concours-directs-session-2019-2020-burkina-faso"
+ },
+ {
+  "id": "kinesitherapeutes",
+  "nom": "Masseurs-kinésithérapeutes",
+  "niveaux": [
+   "BAC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "san",
+   "sci"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Santé",
+  "base_liste": "Liste de site privé (sessions 2025 et 2026 mêlées), https://kamerpower.com/fr/liste-concours-directs-session-2019-2020-burkina-faso"
+ },
+ {
+  "id": "orthoprothesistes",
+  "nom": "Orthoprothésistes d'État",
+  "niveaux": [
+   "BAC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "san",
+   "sci"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Santé",
+  "base_liste": "Liste de site privé (sessions 2025 et 2026 mêlées), https://kamerpower.com/fr/liste-concours-directs-session-2019-2020-burkina-faso"
+ },
+ {
+  "id": "pharmacie-preparateurs",
+  "nom": "Préparateurs d'État en pharmacie",
+  "niveaux": [
+   "BAC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "san",
+   "sci"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Santé",
+  "base_liste": "Liste de site privé (sessions 2025 et 2026 mêlées), https://kamerpower.com/fr/liste-concours-directs-session-2019-2020-burkina-faso"
+ },
+ {
+  "id": "biomedical",
+  "nom": "Technologistes biomédicaux",
+  "niveaux": [
+   "BAC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "san",
+   "sci"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Santé",
+  "base_liste": "Liste de site privé (sessions 2025 et 2026 mêlées), https://kamerpower.com/fr/liste-concours-directs-session-2019-2020-burkina-faso"
+ },
+ {
+  "id": "genie-sanitaire",
+  "nom": "Techniciens d'État en génie sanitaire",
+  "niveaux": [
+   "BAC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "san",
+   "sci"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Santé",
+  "base_liste": "Liste de site privé (sessions 2025 et 2026 mêlées), https://kamerpower.com/fr/liste-concours-directs-session-2019-2020-burkina-faso"
+ },
+ {
+  "id": "gestionnaires-hopitaux",
+  "nom": "Gestionnaires des hôpitaux et des services de santé",
+  "niveaux": [
+   "BAC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "san",
+   "sci"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Santé",
+  "base_liste": "Liste de site privé (sessions 2025 et 2026 mêlées), https://kamerpower.com/fr/liste-concours-directs-session-2019-2020-burkina-faso"
+ },
+ {
+  "id": "sante-communautaire",
+  "nom": "Agents ou adjoints de santé communautaire",
+  "niveaux": [
+   "BEPC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "san",
+   "sci"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Santé",
+  "base_liste": "Listes de sites privés, https://kamerpower.com/fr/liste-concours-directs-session-2019-2020-burkina-faso ; https://www.bfprepaconcours.com/pages/concours-directs-et-professionnels-2027/quels-concours-avec-mon-diplome-.html"
+ },
+ {
+  "id": "hygiene-hospitaliere",
+  "nom": "Techniciens d'hygiène hospitalière",
+  "niveaux": [
+   "BEPC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "san",
+   "sci"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Santé",
+  "base_liste": "Listes de sites privés, https://kamerpower.com/fr/liste-concours-directs-session-2019-2020-burkina-faso ; https://www.bfprepaconcours.com/pages/concours-directs-et-professionnels-2027/quels-concours-avec-mon-diplome-.html"
+ },
+ {
+  "id": "police-sous-officiers",
+  "nom": "Élèves sous-officiers de police",
+  "niveaux": [
+   "BAC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "droit"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Police et paramilitaires",
+  "base_liste": "Concours 2026, https://burkinamedia.com/burkina-faso-lancement-dun-concours-direct-de-recrutement-de-2-000-eleves-sous-officiers-de-police/ (écrit : dissertation et résumé, pas de QCM)"
+ },
+ {
+  "id": "penitentiaire-assistants",
+  "nom": "Assistants de la garde de sécurité pénitentiaire",
+  "niveaux": [
+   "BEPC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "droit"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Police et paramilitaires",
+  "base_liste": "Liste de site privé (sessions 2025 et 2026 mêlées), https://kamerpower.com/fr/liste-concours-directs-session-2019-2020-burkina-faso ; paramilitaires 2025, https://kamerpower.com/fr/burkina-concours-directs-paramilitaires-eaux-et-forets-douane-securite-penitentiaire"
+ },
+ {
+  "id": "penitentiaire-controleurs",
+  "nom": "Contrôleurs de la garde de sécurité pénitentiaire",
+  "niveaux": [
+   "BAC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "droit"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Police et paramilitaires",
+  "base_liste": "Paramilitaires 2025, https://kamerpower.com/fr/burkina-concours-directs-paramilitaires-eaux-et-forets-douane-securite-penitentiaire ; niveau BAC estimé"
+ },
+ {
+  "id": "eaux-forets-controleurs",
+  "nom": "Contrôleurs des eaux et forêts",
+  "niveaux": [
+   "BAC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "sci",
+   "droit"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Police et paramilitaires",
+  "base_liste": "Concours 2026, https://afriqueemplois.com/post/31273 ; niveau selon https://kamerpower.com/fr/liste-concours-directs-session-2019-2020-burkina-faso"
+ },
+ {
+  "id": "eaux-forets-assistants",
+  "nom": "Assistants des eaux et forêts",
+  "niveaux": [
+   "BEPC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "sci",
+   "droit"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Police et paramilitaires",
+  "base_liste": "Liste de site privé (sessions 2025 et 2026 mêlées), https://kamerpower.com/fr/liste-concours-directs-session-2019-2020-burkina-faso ; paramilitaires 2025, https://kamerpower.com/fr/burkina-concours-directs-paramilitaires-eaux-et-forets-douane-securite-penitentiaire"
+ },
+ {
+  "id": "agriculture-techniciens",
+  "nom": "Techniciens supérieurs d'agriculture",
+  "niveaux": [
+   "BAC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "sci"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Agriculture, environnement et technique",
+  "base_liste": "Liste de site privé (sessions 2025 et 2026 mêlées), https://kamerpower.com/fr/liste-concours-directs-session-2019-2020-burkina-faso"
+ },
+ {
+  "id": "agriculture-agents",
+  "nom": "Agents techniques d'agriculture",
+  "niveaux": [
+   "BEPC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "sci"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Agriculture, environnement et technique",
+  "base_liste": "Listes de sites privés, https://kamerpower.com/fr/liste-concours-directs-session-2019-2020-burkina-faso ; https://www.bfprepaconcours.com/pages/concours-directs-et-professionnels-2027/quels-concours-avec-mon-diplome-.html"
+ },
+ {
+  "id": "elevage-techniciens",
+  "nom": "Techniciens supérieurs d'élevage",
+  "niveaux": [
+   "BAC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "sci"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Agriculture, environnement et technique",
+  "base_liste": "Liste de site privé (sessions 2025 et 2026 mêlées), https://kamerpower.com/fr/liste-concours-directs-session-2019-2020-burkina-faso"
+ },
+ {
+  "id": "elevage-agents",
+  "nom": "Agents techniques d'élevage et de santé animale",
+  "niveaux": [
+   "BEPC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "sci"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Agriculture, environnement et technique",
+  "base_liste": "Listes de sites privés, https://kamerpower.com/fr/liste-concours-directs-session-2019-2020-burkina-faso ; https://www.bfprepaconcours.com/pages/concours-directs-et-professionnels-2027/quels-concours-avec-mon-diplome-.html"
+ },
+ {
+  "id": "halieutique-agents",
+  "nom": "Agents techniques halieutes",
+  "niveaux": [
+   "BEPC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "sci"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Agriculture, environnement et technique",
+  "base_liste": "Liste de site de préparation, session 2026, https://www.bfprepaconcours.com/pages/concours-directs-et-professionnels-2027/quels-concours-avec-mon-diplome-.html"
+ },
+ {
+  "id": "environnement-techniciens",
+  "nom": "Techniciens supérieurs de l'environnement",
+  "niveaux": [
+   "BAC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "sci"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Agriculture, environnement et technique",
+  "base_liste": "Liste de site privé (sessions 2025 et 2026 mêlées), https://kamerpower.com/fr/liste-concours-directs-session-2019-2020-burkina-faso"
+ },
+ {
+  "id": "environnement-agents",
+  "nom": "Agents techniques de l'environnement",
+  "niveaux": [
+   "BEPC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "sci"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Agriculture, environnement et technique",
+  "base_liste": "Liste de site privé (sessions 2025 et 2026 mêlées), https://kamerpower.com/fr/liste-concours-directs-session-2019-2020-burkina-faso"
+ },
+ {
+  "id": "hydraulique-techniciens",
+  "nom": "Techniciens supérieurs de l'hydraulique et de l'équipement rural",
+  "niveaux": [
+   "BAC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "sci"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Agriculture, environnement et technique",
+  "base_liste": "Liste de site privé (sessions 2025 et 2026 mêlées), https://kamerpower.com/fr/liste-concours-directs-session-2019-2020-burkina-faso"
+ },
+ {
+  "id": "genie-civil-techniciens",
+  "nom": "Techniciens supérieurs en génie civil",
+  "niveaux": [
+   "BAC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "sci"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Agriculture, environnement et technique",
+  "base_liste": "Liste de site privé (sessions 2025 et 2026 mêlées), https://kamerpower.com/fr/liste-concours-directs-session-2019-2020-burkina-faso"
+ },
+ {
+  "id": "genie-civil-agents",
+  "nom": "Agents techniques en génie civil",
+  "niveaux": [
+   "BEPC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "sci"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Agriculture, environnement et technique",
+  "base_liste": "Listes de sites privés, https://kamerpower.com/fr/liste-concours-directs-session-2019-2020-burkina-faso ; https://www.bfprepaconcours.com/pages/concours-directs-et-professionnels-2027/quels-concours-avec-mon-diplome-.html"
+ },
+ {
+  "id": "transport-agents",
+  "nom": "Agents techniques en transport",
+  "niveaux": [
+   "BEPC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "sci"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Agriculture, environnement et technique",
+  "base_liste": "Liste de site de préparation, session 2026, https://www.bfprepaconcours.com/pages/concours-directs-et-professionnels-2027/quels-concours-avec-mon-diplome-.html"
+ },
+ {
+  "id": "action-sociale-educateurs",
+  "nom": "Éducateurs sociaux",
+  "niveaux": [
+   "BAC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "droit"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Social, culture et communication",
+  "base_liste": "Liste de site privé (sessions 2025 et 2026 mêlées), https://kamerpower.com/fr/liste-concours-directs-session-2019-2020-burkina-faso"
+ },
+ {
+  "id": "action-sociale-adjoints",
+  "nom": "Adjoints sociaux (affaires sociales)",
+  "niveaux": [
+   "BEPC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "droit"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Social, culture et communication",
+  "base_liste": "Listes de sites privés, https://kamerpower.com/fr/liste-concours-directs-session-2019-2020-burkina-faso ; https://www.bfprepaconcours.com/pages/concours-directs-et-professionnels-2027/quels-concours-avec-mon-diplome-.html"
+ },
+ {
+  "id": "education-feminine-controleurs",
+  "nom": "Contrôleurs d'éducation féminine",
+  "niveaux": [
+   "BAC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "droit"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Social, culture et communication",
+  "base_liste": "Liste de site privé (sessions 2025 et 2026 mêlées), https://kamerpower.com/fr/liste-concours-directs-session-2019-2020-burkina-faso"
+ },
+ {
+  "id": "encadrement-feminin-agents",
+  "nom": "Agents d'encadrement féminin",
+  "niveaux": [
+   "BEPC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "droit"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Social, culture et communication",
+  "base_liste": "Liste de site privé (sessions 2025 et 2026 mêlées), https://kamerpower.com/fr/liste-concours-directs-session-2019-2020-burkina-faso"
+ },
+ {
+  "id": "culture-assistants",
+  "nom": "Assistants des affaires culturelles",
+  "niveaux": [
+   "BAC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "droit"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Social, culture et communication",
+  "base_liste": "Liste de site privé (sessions 2025 et 2026 mêlées), https://kamerpower.com/fr/liste-concours-directs-session-2019-2020-burkina-faso"
+ },
+ {
+  "id": "culture-animateurs",
+  "nom": "Animateurs des affaires culturelles",
+  "niveaux": [
+   "BEPC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "droit"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Social, culture et communication",
+  "base_liste": "Liste de site privé (sessions 2025 et 2026 mêlées), https://kamerpower.com/fr/liste-concours-directs-session-2019-2020-burkina-faso"
+ },
+ {
+  "id": "musee-techniciens",
+  "nom": "Techniciens supérieurs de musée",
+  "niveaux": [
+   "BAC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "droit"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Social, culture et communication",
+  "base_liste": "Liste de site privé (sessions 2025 et 2026 mêlées), https://kamerpower.com/fr/liste-concours-directs-session-2019-2020-burkina-faso"
+ },
+ {
+  "id": "tourisme-techniciens",
+  "nom": "Techniciens supérieurs des services touristiques",
+  "niveaux": [
+   "BAC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "droit"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Social, culture et communication",
+  "base_liste": "Liste de site privé (sessions 2025 et 2026 mêlées), https://kamerpower.com/fr/liste-concours-directs-session-2019-2020-burkina-faso"
+ },
+ {
+  "id": "cinema-techniciens",
+  "nom": "Techniciens supérieurs du cinéma et de l'audiovisuel",
+  "niveaux": [
+   "BAC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "droit"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Social, culture et communication",
+  "base_liste": "Liste de site privé (sessions 2025 et 2026 mêlées), https://kamerpower.com/fr/liste-concours-directs-session-2019-2020-burkina-faso"
+ },
+ {
+  "id": "stic-assistants",
+  "nom": "Assistants en sciences et techniques de l'information et de la communication",
+  "niveaux": [
+   "BAC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "droit"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Social, culture et communication",
+  "base_liste": "Liste de site privé (sessions 2025 et 2026 mêlées), https://kamerpower.com/fr/liste-concours-directs-session-2019-2020-burkina-faso"
+ },
+ {
+  "id": "stic-agents",
+  "nom": "Agents techniques des sciences de l'information et de la communication",
+  "niveaux": [
+   "BEPC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "droit"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Social, culture et communication",
+  "base_liste": "Liste de site de préparation, session 2026, https://www.bfprepaconcours.com/pages/concours-directs-et-professionnels-2027/quels-concours-avec-mon-diplome-.html"
+ },
+ {
+  "id": "archivistique-adjoints",
+  "nom": "Adjoints en archivistique",
+  "niveaux": [
+   "BEPC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "droit"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Social, culture et communication",
+  "base_liste": "Liste de site de préparation, session 2026, https://www.bfprepaconcours.com/pages/concours-directs-et-professionnels-2027/quels-concours-avec-mon-diplome-.html"
+ },
+ {
+  "id": "bibliotheconomie-adjoints",
+  "nom": "Adjoints en bibliothéconomie",
+  "niveaux": [
+   "BEPC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "droit"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Social, culture et communication",
+  "base_liste": "Liste de site de préparation, session 2026, https://www.bfprepaconcours.com/pages/concours-directs-et-professionnels-2027/quels-concours-avec-mon-diplome-.html"
+ },
+ {
+  "id": "documentation-adjoints",
+  "nom": "Adjoints en documentation",
+  "niveaux": [
+   "BEPC"
+  ],
+  "matieres": [
+   "cg",
+   "fr",
+   "math",
+   "psy",
+   "actu",
+   "droit"
+  ],
+  "nb_questions": 50,
+  "duree_min": 90,
+  "indicatif": true,
+  "categorie": "Social, culture et communication",
+  "base_liste": "Liste de site de préparation, session 2026, https://www.bfprepaconcours.com/pages/concours-directs-et-professionnels-2027/quels-concours-avec-mon-diplome-.html"
  }
 ]
